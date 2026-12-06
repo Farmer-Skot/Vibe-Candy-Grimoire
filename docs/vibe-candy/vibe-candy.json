@@ -1,40 +1,40 @@
 {
  "title": "Vibe Candy: an A–Z encyclopedia",
- "generated": "2026-12-04T18:14-08:00",
+ "generated": "2026-12-06T07:41-08:00",
  "counts": {
-  "flavors": 188,
-  "chips": 2592,
-  "unique_chips": 2592,
+  "flavors": 199,
+  "chips": 2865,
+  "unique_chips": 2865,
   "letters": {
    "A": 8,
-   "B": 8,
+   "B": 9,
    "C": 7,
-   "D": 9,
+   "D": 10,
    "E": 8,
    "F": 8,
-   "G": 7,
-   "H": 11,
+   "G": 8,
+   "H": 13,
    "I": 7,
    "J": 5,
-   "K": 6,
+   "K": 7,
    "L": 6,
    "M": 10,
    "N": 6,
    "O": 6,
-   "P": 11,
+   "P": 12,
    "Q": 6,
-   "R": 8,
-   "S": 12,
+   "R": 9,
+   "S": 13,
    "T": 9,
    "U": 5,
    "V": 5,
-   "W": 6,
+   "W": 8,
    "X": 5,
    "Y": 4,
    "Z": 5
   }
  },
- "schema": "id, letter, name, family, gloss, rule, glyphs, chips, kin, source, status (new|existing), dreamt (new only), growth (append-only chip batches: dreamt, page, added), steg (decode key: method, key, chips[chip, method, params, hidden, reading, echo, source]; decode with tools/vc_steg.py)",
+ "schema": "id, letter, name, family, gloss, rule, glyphs, chips, kin, source, status (new|existing), dreamt (new only), growth (append-only chip batches: dreamt, page, added)",
  "flavors": [
   {
    "id": "vc-A-005",
@@ -306,7 +306,19 @@
     "[.^.:.^.:*^/*:*^.:.:.:.^.:.^.:*^*:.^./:*:.:.^*:*/^.:*^.:*^*:.^.:/*:.:*:*^*:.^*^.^.:*^*:.^.]",
     "[_,_\"_,_,_,_\"_\"',','\"_\"_,_,'\"_\"_,'\"_~,_\"_\"_,_,_,',_,',_\"',_\"'\"~_,'\"','\"',_\"',_,_\"_,]",
     "[.,_'^_',_.^_.,*',_'^~_.^*'^_',_.,*',_.^*.,*.,_.^*.^_.^*.]",
-    "['..''.....'..'.'..''..'../'..''..'''..'../..'.'.'...'...'..'..]"
+    "['..''.....'..'.'..''..'../'..''..'''..'../..'.'.'...'...'..'..]",
+    "[',_'^_.,_.^_.^*.,*.,*.,_'^_.^_~.,*'^_'^*.,*.^*.,_'^~_'^_.^*.,_~.,*'^_.^_.,_.,_',_.^*.,*']",
+    "['..''..'''..'../'.''..'''.'...'.'.'./.'...'..'./.''.'..'..'.'.'..'..'...'/...''.'''..''.'..'..]",
+    "[_.^.^.^._._.^._.^.^*_._*^*_.^.~_*^*_._*_*~_.^*_.^*^._*_*^._.^*]",
+    "[!',.,.!'!.!.!.,/',.,',',.,',.!.,.!.,/.,.,.,.!',.,.,.,',.,.!',']",
+    "[--=--=-=-=--=--=---===---~---==-----==---~----=--=----==--=----==-==--=-~-------==-------=----==-=]",
+    "[',_'^_',_.,*',*'^_.,~*.^_.,*',*.^_.,*.^_',_',_',_.^*.,*.,_',_',_',]",
+    "['..''..'''.'...'..'./.'...'..'./.''....'.....''.'...'..''.....'..''.'....'''..''.']",
+    "[_.^*_._._.^._.^._.^*_.^._.^*_*~_*^*^._._.^._.^*_.^*^*_._]",
+    "[,.!.!.!.!','!',','!.,.!.,',.,'/,'!.,.!.,.,'!.!.,.!']",
+    "[=-==--=----=-==---==~=--=--===-=-=---=-==]",
+    "[.^*:.:*^*:*:.:*:*^.^.^.:.:*^.^.:*^./:.:*^.:*:.^.^*:]",
+    "[',_\"_,',_,_\"_\"',_\"_,_\"','\"_,'\"~','\"_,_,_,',_\"',_,',_,'\"',_\"_,',_,'\"_,',]"
    ],
    "kin": [
     "Base64 Seed Packets",
@@ -314,7 +326,52 @@
    ],
    "source": "dream 2026-12-04-ascii/dream-001 | ASCII steganography: Bacon's biliteral cipher, 26-letter form (a=00000 … z=11001): low glyphs are Bacon 'a', high glyphs are Bacon 'b', five glyphs a letter, a wave or slash between words; the hidden line is a real Skot lyric",
    "status": "new",
-   "dreamt": "2026-12-04T18:10-08:00"
+   "dreamt": "2026-12-04T18:10-08:00",
+   "growth": [
+    {
+     "dreamt": "2026-12-05T02:05-08:00",
+     "page": "2026-12-05/growth-vc-B-008",
+     "added": 12
+    }
+   ]
+  },
+  {
+   "id": "vc-B-009",
+   "letter": "B",
+   "name": "Balanced Ternary Scales",
+   "family": "ascii-steganography",
+   "gloss": "Every letter sits on a three-pan scale, too little, just right, too much, which is how soup gets seasoned and how the cosmos keeps its books",
+   "rule": "balanced ternary, three trits a letter, most significant first, value = alphabet index minus 14 (a =",
+   "glyphs": "",
+   "chips": [
+    "[+-.-+.-..++++..---++-]",
+    "[-_^--^___--_]",
+    "[,',:::::'',,,''',,]",
+    "[><<==>=><<>=<>><<<]",
+    "[||\\||/\\\\\\|\\//|||\\\\/\\\\\\||/\\\\||||/||/\\/||]",
+    "[+-.---..+]",
+    "[^_-_^-_^^^__^^^_^^^__^^^--__--_-__^^^_-___^_-_^^--^---]",
+    "[',,,'':,',:::::',:''''::,,,',:,,',':,:::''',,]",
+    "[><<<>=<<<<=<==>>==><<>>>><<><==>><==><=<<><>=]",
+    "[\\\\/||\\\\/\\\\\\\\|\\\\/\\\\\\///||\\\\\\////\\/////\\\\|||]",
+    "[-.+.-+---+-.+++.-+-..----.+]",
+    "[-^^--^^_^---_-_^^^_-^_____^_--]",
+    "[,,::'','',',,':',:'''::':'',,,:::,',,::]",
+    "[=><<====>=><=<><==>>>><=<>=<==>><>>>><<><==>><<<>><]",
+    "[\\\\//||\\//\\\\\\/\\\\\\/|\\\\\\/\\\\\\//]",
+    "[.-...+.++-..++++-.-+.---.-+]",
+    "[---_^^-----^^-__--]",
+    "[:'','',,:''',,:,''',:]",
+    "[<<=<<<<<<<<<]",
+    "[\\|//||\\//\\/////|/\\\\/\\||//||]"
+   ],
+   "kin": [
+    "Tricolon Trinity Chants",
+    "Tai Xuan Tetragram Scrolls"
+   ],
+   "source": "dream 2026-12-05/dream-005 | ASCII steganography: balanced ternary, three trits a letter, most significant first, value = alphabet index minus 14 (a =",
+   "status": "new",
+   "dreamt": "2026-12-05T02:05-08:00"
   },
   {
    "id": "vc-B-005",
@@ -863,6 +920,42 @@
    "dreamt": "2026-11-25T02:05-08:00"
   },
   {
+   "id": "vc-D-010",
+   "letter": "D",
+   "name": "Density Ramp Blooms",
+   "family": "ascii-steganography",
+   "gloss": "Every letter gets a shade on the pencil ramp, a is a dusting of pollen and z is a fistful of wet compost, then the line folds open like a flower",
+   "rule": "each letter is the glyph at its alphabet index in a 26-step light-to-dark ramp (period, apostrophe, backtick, comma, caret, colon, double quote, semicolon, tilde, hyphen, underscore, plus, less-than, greater-than, bang, question mark, pipe, slash, backslash, asterisk, equals, hash, percent, ampersand, dollar, at), a middle dot for a space, then the line mirrored with no axis so it reads the same both ways; read the left half",
+   "glyphs": "·",
+   "chips": [
+    "[`!+,·<!\\\\\\\\!<·,+!`]",
+    "[:+!%^/·<~>,,>~<·/^%!+:]",
+    "[;.>,\\·~>·*;^·^./*;;*/.^·^;*·>~·\\,>.;]",
+    "[/!`_\\·./^·<$·:/~^>,\\\\,>^~/:·$<·^/.·\\_`!/]",
+    "[~·.<·*;^·:/!\"\"!/:·^;*·<.·~]",
+    "[*~>$·=>~#^/\\^\\\\^\\/^#~>=·$>~*]",
+    "[*;^·%.*^/·/^<^<'^/\\\\/^'<^<^/·/^*.%·^;*]",
+    "[*;~\\·~\\·>!*·%!/__/!%·*!>·\\~·\\~;*]",
+    "[<!/>~>\"·,^%%^,·\">~>/!<]",
+    "[*.\\*^·*;^·:~/^^/~:·^;*·^*\\.*]",
+    "[\"./,^>·?./*$$*/.?·>^,/.\"]",
+    "[$!=/·'/^.*;;*.^/'·/=!$]",
+    "[^#^/$·<!/>~>\"·.·>^%·.//~#.++.#~//.·%^>·.·\">~>/!<·$/^#^]",
+    "[`.++~>\"·:.~*;·;!<^^<!;·;*~.:·\">~++.`]",
+    "[?!*.*!!*.*!?]",
+    "[>.\\*=/*~=<<=~*/=*\\.>]",
+    "['./^·:^^*·~>·*;^·,~/**/~,·^;*·>~·*^^:·^/.']",
+    "[~*·`.//~^\\·%;.*·/!\\^^\\!/·*.;%·\\^~//.`·*~]"
+   ],
+   "kin": [
+    "Unary Furrow Tallies",
+    "Mirror Byte Bilaterals"
+   ],
+   "source": "dream 2026-12-05/dream-007 | ASCII steganography: each letter is the glyph at its alphabet index in a 26-step light-to-dark ramp (period, apostrophe, backtick, comma, caret, colon, double quote, semicolon, tilde, hyphen, underscore, plus, less-than, greater-than, bang, question mark, pipe, slash, backslash, asterisk, equals, hash, percent, ampersand, dollar, at), a middle dot for a space, then the line mirrored with no axis so it reads the same both ways; read the left half",
+   "status": "new",
+   "dreamt": "2026-12-05T02:05-08:00"
+  },
+  {
    "id": "vc-D-004",
    "letter": "D",
    "name": "Dew Point Matins",
@@ -948,7 +1041,19 @@
     "[--.,.-,..,.-*-.,..,-.,.--]",
     "[---'--/.--.'.'.-.'..'.--'..'-.'-.-'.-..'.|.'..-.'-.-'.-'..'--.'..'.-.'.'.--./--'---]",
     "[..-._.-.._.-_-/.-.._._.-_..-.@.-.._-._._..-./-_-._..-._.-..]",
-    "[.-.'---'..-'-.'-..~..-.'.-'-.-.'.|.'.-.-'-.'.-..~..-'.-'-..'---'.-.]"
+    "[.-.'---'..-'-.'-..~..-.'.-'-.-.'.|.'.-.-'-.'.-..~..-'.-'-..'---'.-.]",
+    "[-'.-'-'.'.-.'.../....'---'.-..'-../--'-.--/....'.'.-'.-.'-|-'.-.'-.'.'..../--.-'--/..-'..-.'---'..../...'.-.'.'-'-.'-]",
+    "[-.--'---'..-~.-.'..'...'.~.-'--.'.-'..'-.|.-'..'-.'.--'-.~.'...'..'.-.~-..'---'--.-]",
+    "[-'..'-.'-.--~..-'-.'..'...-'.'.-.'...'.'...|...'.'...'.-.'.'-...'..'.-'-..~--.-'.-'..'-]",
+    "[-,....,..,.../..,.../--,.,-..,..,-,.-,-,..,---,-.*.-,---,..,-,-.,-,..,..-,.,--/...,../...,..,....,-]",
+    "[--.'.-'.-.'-..'.'-./.--.'.-'.-.'-'-.--|--.-'-'.-.'-.'.--./.-'.'..-'.-.'-.'.--]",
+    "[..-._.-.._---_.--_._.-./--_.._-._-..@..-_.-_.._--/.-._._--._---_..-._.-..]",
+    "[--'---'.-.'-.'..'-.'--.~-..'.'.--|--.'.'..-~.--'.-'..'.-'.-.'---'--]",
+    "[...,..,.-..,.,-.,-/.--,.-,-,-.-.,....,.,.-.,...*...,.-.,.,....,.-.-,-,-.,--./-,.-,.,..-.,..,...]",
+    "[-...'.-..'.-'-.-.'-.-/.-'.../...'..'-.|.-'..'.../...'-./-.-'.-.-'-.'..-.'...-]",
+    "[-_.-._.._--_--_.._-._--./..-._._-._-._._.-..@..-._._.-_.-_._.-../.--_.-_.._--_--_.._.-._-]",
+    "[--'-.--~..-.'..'-.'--.'.'.-.'...~-..'.-'-.'-.-.'.|.'.-.-'.-'-.'..-~...'.-.'.'.--'.-'..'.-..~--.-'--]",
+    "[.-/.-.'..'...'-.-'-.--/-...'.-'.-..'.-..'.'-|-'.'..-.'..-.'-.'...-/--.-'-.-'...'..'.-./-.]"
    ],
    "kin": [
     "Wetland Frog Mantras",
@@ -956,7 +1061,14 @@
    ],
    "source": "dream 2026-12-04-ascii/dream-004 | ASCII steganography: International Morse in ASCII . and -, letters split by a tick, comma or underscore and words by / or ~, then an axis glyph and the whole string reversed into a palindrome; read the left wing, and the right wing read in its own direction is the echo",
    "status": "new",
-   "dreamt": "2026-12-04T18:10-08:00"
+   "dreamt": "2026-12-04T18:10-08:00",
+   "growth": [
+    {
+     "dreamt": "2026-12-05T02:05-08:00",
+     "page": "2026-12-05/growth-vc-D-007",
+     "added": 12
+    }
+   ]
   },
   {
    "id": "vc-D-008",
@@ -1751,6 +1863,42 @@
    "dreamt": "2026-12-04T18:10-08:00"
   },
   {
+   "id": "vc-G-008",
+   "letter": "G",
+   "name": "Gray Code Ripples",
+   "family": "ascii-steganography",
+   "gloss": "Gray code only flips one switch at a time, like a pond rippling one ring outward, the calmest way anybody ever counted to twenty-six",
+   "rule": "5-bit reflected Gray code of each letter's alphabet index (a=1 … z=26, Gray = n XOR n>>1), one glyph for 0 and one for 1, five glyphs a letter, a different mark between words",
+   "glyphs": "",
+   "chips": [
+    "[.'.''.'...''.'.''.'.]",
+    "[~~^~^^^~^^~^~~~~~^~~]",
+    "[--==---======--]",
+    "[_|_|__|_______|_|_||]",
+    "[,;;,,,,,,;,;,,;,,;;,;;,;,/,;;,;,;,,;/;;;;,,;;,,,,;;;/,,;;;,,,,;;;,;;;;;;,,;;,,]",
+    "[''''..''....'''/''.'..''....'''..'''''...]",
+    "[~~^~^~^~^~~^~~~^^^~~~~^^^^^~^^|~^~^^~^^~^~^~~^~~^^~]",
+    "[==-=-==---=====--==-==-=-]",
+    "[||____|___||||_____|||||__|___~_|_|__||_|__|_|__|||]",
+    "[,,,;,,;,;,,,,,;,;,,;,;;;,,,;;;;;,;;]",
+    "[..'...'....'.....''./.'.''.'...''.''.'..'.''.'.'..'..'..]",
+    "[~~^~^~^^~^~~^^^~^~^~~~^^~^^~^~|~^~~~~~^~^|~~^~~~^~~~~^~^~~~^^~]",
+    "[===---==-=-=-=---==-/==-=--=---=====-=-=-]",
+    "[|_|_|_|___|||||||_||~_||____|||____|||_||||||_~___||__|||____|||||_]",
+    "[;;,;,,;,,,,;,;,,,,,;,;,,;;;;;;,;,;;]",
+    "[..'.'..'''.'..'.'..'..'''.'.'.]",
+    "[^^~^^~~~~^~~^^~~^^~^^^~^~~^^~~]",
+    "[====--==----===/===---=---==-==-===-/-==-===-=-/-=--=--======-=--=====-==/--==--=----=--=--===]"
+   ],
+   "kin": [
+    "Bacon's Biliteral Furrows",
+    "Zeckendorf Sunflower Codes"
+   ],
+   "source": "dream 2026-12-05/dream-006 | ASCII steganography: 5-bit reflected Gray code of each letter's alphabet index (a=1 … z=26, Gray = n XOR n>>1), one glyph for 0 and one for 1, five glyphs a letter, a different mark between words",
+   "status": "new",
+   "dreamt": "2026-12-05T02:05-08:00"
+  },
+  {
    "id": "vc-H-008",
    "letter": "H",
    "name": "Hairy Ball Cowlick Theorems",
@@ -1872,6 +2020,81 @@
    "source": "dream 2026-11-29/dream-004 | ectomycorrhizal fungi wrap a tree's root tips in a hyphal mantle and grow between the root's outer cells in a lattice called the Hartig net, named for the 19th-century German forest biologist Theodor Hartig; the tree trades sugars for the fungus's nitrogen and phosphorus",
    "status": "new",
    "dreamt": "2026-11-29T02:00-08:00"
+  },
+  {
+   "id": "vc-H-012",
+   "letter": "H",
+   "name": "Helix Rung Ladders",
+   "family": "ascii-steganography",
+   "gloss": "A little ladder where every rung holds hands with its one true partner, A with T and C with G, more loyal than any tomato cage I ever owned",
+   "rule": "8-bit ASCII of one word in base 4 (A=00 C=01 G=10 T=11), each base drawn beside its Watson-Crick partner as a two-glyph rung, so the chip is a little ladder of bonded pairs; read the first glyph of every rung",
+   "glyphs": "",
+   "chips": [
+    "[<>><)(<><>><)()(<>)(())(<>)(())(]",
+    "[()}{{}}{()}{{}{}())(}{}{()}{{})(())(()()]",
+    "[{}}{><<>{}}{><><{}}{<>{}{}}{><{}]",
+    "[*..**..**.-++-.**..*-+-+*..**.-+]",
+    "[^__^_^/\\^_\\/_^^_^_\\//\\/\\^__^_^/\\^__^/\\^_]",
+    "[<>)(())(<>><<><><>><<><><>><<>()]",
+    "[())(()}{())({}()())()(()())({}()]",
+    "[{}><{}<>{}}{<>{}{}}{><><]",
+    "[*..*-+-+*..*-+*.]",
+    "[^_\\//\\/\\^__^\\/\\/^_\\/^_/\\^__^/\\^_^_\\/^_/\\^__^\\/\\/]",
+    "[<>><<>><<>><<><><>><)(><<>><)(><<>><<><><>><)(()]",
+    "[()}{{})(())({}()())((){}())()(()()}{{}}{())()({}]",
+    "[{}><<>><{}}{><><{}}{><<>{}}{<>{}{}}{><}{{}><{}{}{}}{><{}]",
+    "[*..*.*+-*.-+*.*.*..*-+*.*.-+*.*.*.-++--+]",
+    "[^__^/\\\\/^__^\\/\\/^__^\\/^_^_\\//\\/\\^__^\\/\\/^_\\//\\\\/^_\\/^_/\\]",
+    "[<>)(()><<>><><()<>><><<><>)(><><<>><)()(<>><)(<><>><<><>]",
+    "[())((){}())(()()()}{()}{]",
+    "[{}}{><}{{}}{<>{}{}><<>><{}><{}<>{}><{}{}{}><<>}{{}><{}<>{}}{}{{}{}><{}{}{}}{><{}]",
+    "[*.-+*.+-*..*+-*.*.-+*.+-*..**.*.*.-++-.**.-++--+]",
+    "[^_\\//\\\\/^__^^_^_^__^^_^_^__^\\//\\^_\\/_^^_]",
+    "[<>><())(<>><)(()<>><()<><>><)(><<>><><)(<>><<><><>)(()><]"
+   ],
+   "kin": [
+    "Ribosome Reading Frames",
+    "Mirror Byte Bilaterals"
+   ],
+   "source": "dream 2026-12-05/dream-002 | ASCII steganography: 8-bit ASCII of one word in base 4 (A=00 C=01 G=10 T=11), each base drawn beside its Watson-Crick partner as a two-glyph rung, so the chip is a little ladder of bonded pairs; read the first glyph of every rung",
+   "status": "new",
+   "dreamt": "2026-12-05T02:05-08:00"
+  },
+  {
+   "id": "vc-H-013",
+   "letter": "H",
+   "name": "Honeycomb Wall Cells",
+   "family": "ascii-steganography",
+   "gloss": "Every letter is a wax cell with some walls built and some left open, and the northwest wall always stays open because that is the door the bees use",
+   "rule": "one hexagonal cell per letter: the letter's place (a=1 … z=26, space=0) in six bits, one bit per wall going clockwise from the northwest (NW / N ‾ NE \\ SE / S _ SW \\), a built wall drawn as itself and an open wall as a dot, comma or tick; the NW bit is always 0 so every cell keeps a door",
+   "glyphs": "‾",
+   "chips": [
+    "[..\\.....\\/_\\..\\/_..../.\\.‾\\..\\]",
+    "[,,\\/_,,,,/,\\,,,,_\\,‾,/,,,,,,,\\,‾,,_,]",
+    "['‾''''''\\/_\\''\\/''''\\/'''''/'\\''\\/_']",
+    "[.‾...\\.‾./.\\.../.\\.../.\\..\\/_.]",
+    "[,,,/_,,,\\/,,,,\\/_\\,‾,/_\\,,,/,\\,‾,,_,,,,,,,,,\\/,\\,,\\,,\\,,\\/_,,,,/,,]",
+    "['''/_'''\\/''''\\/_\\'‾'/_\\'''/'\\'‾''_'''''''''''_'''\\/_\\'''/'''‾\\''\\]",
+    "[.‾./_\\.../.\\.........._...\\/...../.\\..\\/_..../.............\\..\\/_..../.........‾./...../.\\..\\/_..../..]",
+    "[,,\\,,,,,,,,\\,,\\/_,,,,/,,,‾,,_\\,,,,,,,,\\,,\\,,\\/_,,,,,,,,‾,/,,,,\\,,,,,,/,\\,,,,,,,,,/,\\,,,,,\\,‾,,_,,‾,/,,,,\\,,,]",
+    "['‾'/''''\\'''''\\''\\'‾''_\\''''''''\\''\\'‾''_\\''''''''\\/_'''\\/_\\'‾'/'''''''''‾'/_\\''\\/_\\'‾''_'''\\'_\\]",
+    "[.‾./....\\..\\..\\/_..‾\\..\\.......‾./.\\..\\/_...\\..\\.‾./_..../.\\.‾.._..‾.._\\.../.\\.‾.._\\]",
+    "[,,\\/_,,,,,,\\,‾,,_\\,‾,/,,,‾,/,\\,‾,,_,,‾,/,,,,\\,,\\,‾,/,\\,,\\/,\\]",
+    "[''''_''‾''_'''\\''\\'''/_\\''\\''''‾'/''''''''''\\/_\\'‾''_''''''\\''\\/_''''/_\\'''/'\\]",
+    "[.‾.._...\\/_\\.‾./.\\..\\/_..../.........../_......\\...._\\.../.\\]",
+    "[,,,/_,,,\\/,,,,,,,\\,‾,/,,,,,,,,,,\\/,,,,,/,\\,,,,,\\,,,/_,]",
+    "['‾'/'''''''\\'‾''_\\'‾'/'''''/'\\'''''''‾'/''''\\''''''/'\\'''''''''/_'''\\''\\'‾''_''''/'\\]",
+    "[.../_\\.....\\.‾.._..../...../.\\..\\/_........‾.........\\.‾.._..‾./...‾\\..\\]",
+    "[,‾,,_\\,,,/,\\,,,/,\\,,\\/,,,‾\\,,\\]",
+    "[''\\/'\\''\\/_\\'‾''_'''\\/_'''\\''\\''\\/_''''/_\\'''''''''/'''''/'\\'‾'/_\\]"
+   ],
+   "kin": [
+    "Queen Swarm Quorums",
+    "Yellowjacket Paper Cathedrals"
+   ],
+   "source": "dream 2026-12-06/dream-003 | ASCII steganography: one hexagonal cell per letter: the letter's place (a=1 … z=26, space=0) in six bits, one bit per wall going clockwise from the northwest (NW / N ‾ NE \\ SE / S _ SW \\), a built wall drawn as itself and an open wall as a dot, comma or tick; the NW bit is always 0 so every cell keeps a door",
+   "status": "new",
+   "dreamt": "2026-12-06T02:10-08:00"
   },
   {
    "id": "vc-H-010",
@@ -2611,6 +2834,44 @@
    ]
   },
   {
+   "id": "vc-K-007",
+   "letter": "K",
+   "name": "Knit Purl Swatch Hymns",
+   "family": "ascii-steganography",
+   "gloss": "Knit one row there and one row back, hold the swatch up to the window, and the sheep are still in the wool saying baaa",
+   "rule": "one knitting row per letter: the letter's 7-bit ASCII with a knit stitch for 1 and a purl stitch for 0, rows worked back and forth like flat knitting (row 1 right to left, row 2 left to right, and so on), a mark between rows",
+   "glyphs": "",
+   "chips": [
+    "[|----||/||-|||-/--|--||/-|-----/--|-|||/||-|---/|-|--||/-|-----/||--|||/||-|---/|-|--||/||--|-|/----|||]",
+    "[~^~~~^^|^^~~~~^|^~~~~^^|^^~~~~^]",
+    "[,,;,;;;/;;,;,,,/;,;,,;;/,;,,,,,/;;,,;;;/;;,;,,,/;,;,,;;/;;,,;,;/,,,,;;;]",
+    "[===.===|==.====|====.==|==.==..]",
+    "[---|-||/||-||||/|-|--||/-|-----/|--|-||/||-|||-/-----|-/||-|---/|----||/||-|||-/--|--||]",
+    "[^^~~~^^|^^~^^^^|~~^^~^^|^^~~^~~|~~~~~^~|^^~^^~^|^^^^~^^|^^^~~^^|^^~~^^^]",
+    "[,,;,;;;/;;,;,,,/;,;,,;;/,;,,,,,/;;;,;;;/;;,,,,;/;,,;;;;/,;,,,,,/,,;,;;;/;;,;,,,/;,;,,;;/,;,,,,,/;;;,;;;/;;,,,,;/;,,;;;;]",
+    "[==..===|==.=..=|..==.==|==..=.=|.===.==|==...==|=.=..==|.=.....|.=...==|===..=.|=.=..==|==....=|==.=.==|===..==]",
+    "[|--||||/||-||||/|-|-|||/|||--|-/-----|-/||---|-/-|--|||/||--|-|/|----||/|||-|--/---|-||]",
+    "[^~^^~^^|^^~^^^^|~^~~^^^|^^~^^^~|^~~^~^^|^^~^^^~|^^^~~^^|~^~~~~~|~~^~~^^|^^~~^~^|^^^~^^^]",
+    "[;,,,,;;/,;,,,,,/,;,,;;;/;;,;,,;/;;,,;;;/;;,;,;;/;,,;;;;/,;,,,,,/,;,,,;;/;;,,,,;/,,;;,;;/;;,;;,,/;,;,,;;/;;;,;,,]",
+    "[===..==|==....=|.=..===|==..=..|=.=..==|==.===.|.....=.|===....|=....==|===..=.|..=.===|====..=]",
+    "[--|-|||/||-|--|/-|||-||/||||--|/-----|-/|||-|-|/-|||-||/||-|--|/-||-|||/||--|-|/-|--|||/|||--||/|-|--||/|||--||]",
+    "[~~^^~^^|^^~^~~^|^^~^~^^|^^~~^~^|~~~~~^~|^^~^^^^|~~^^~^^|^^~~^~~|~~~~~^~|^^~~~^~|^~~~~^^|^^^~~^~|^^~^~^^]",
+    "[,,,,;;;/;;,;;;;/,,;,;;;/;;,,,,;/,,;,;;;/;;,;;;;/,,,,,;,/;;,;;,,/;,,;,;;/;;,,;;,/;,;,,;;]",
+    "[..=.===|===..=.|=..=.==|==.==.=|=.==.==|==.=..=|.===.==|==..===|.....=.|==..==.|=.=..==|==.===.|.===.==|==..=.=|..==.==]",
+    "[-||--||/||-||--/||||-||/|||-|||/|-|--||/|||--|-/-----|-/||-||-|/|--|-||/||-|||-/--|--||]",
+    "[~^~~~^^|^^~~~~^|~^~~^^^|^^~~^~^|~~~~~^~|^^~~^^~|^~^~~^^|^^~~^~^|~~^~^^^]",
+    "[;;;,;;;/;;,;,,;/,,;;,;;/;;,,;,,/,,,,,;,/;;;,,;;/;;;;,;;/;;;,;,;/,,;;,;;]",
+    "[.=..===|==.=..=|.=...==|.=.....|.=...==|==.=..=|..=.===]"
+   ],
+   "kin": [
+    "Jacquard Punch Card Weavings",
+    "Retting Flax Linen Matins"
+   ],
+   "source": "dream 2026-12-06/dream-002 | ASCII steganography: one knitting row per letter: the letter's 7-bit ASCII with a knit stitch for 1 and a purl stitch for 0, rows worked back and forth like flat knitting (row 1 right to left, row 2 left to right, and so on), a mark between rows",
+   "status": "new",
+   "dreamt": "2026-12-06T02:10-08:00"
+  },
+  {
    "id": "vc-K-005",
    "letter": "K",
    "name": "Knowledge Cutoff Starlight",
@@ -2725,7 +2986,19 @@
     "[╲╲╱╱╱╱╲╱╲╱╱╱╱╱╲╲╲╱╱╲╱╲╲╱╲╱╱╲╲╲╲╱╱╲╲╲╲╱╲╱╲╲╲╲╲╲╱╱╲╱╲╱╱╱╱╱╲╲╱╱╱╲╱╲╲╱╱╱╱╲╲╲╱╲╲╱╱╲╲╱╲╲╱╱╲╲╱╱╲╱╲╲╲╲╱╲╱╱]",
     "[╲╲╱╱╲╲╱╲╲╱╲╲╱╱╲╲╱╲╲╲╲╲╲╲╱╲╲╲╲╲╱╱╲╱╲╲╲╲╱╱╲╱╱╲╱╱╱╱╱╲╲╱╲╲╱╲╲╲╱╲╱╱╲╲╲╱╲╲╲╱╲╲╱╱╲╱╱]",
     "[╲╲╱╲╲╱╲╲╲╲╲╱╱╲╲╲╱╱╱╲╲╲╲╱╱╲╱╲╲╲╱╲╲╱╱╲╲╱╲╱╱╲╲╲╲╱╲╱╲╲╲╱╲╲╱╲]",
-    "[╲╲╲╱╱╲╲╲╲╱╲╲╱╱╲╲╱╲╲╲╲╲╲╲╱╱╱╱╱╲╱╱╱╱╱╲╲╱╱╱╲╱╲╲╱╱╱╱╲╲╲╲╱╱╲╱╲╲╱╲╲╲╲╲╲╲╱╱╱╲╲╲╲╱╲╱╲╲╲╱╱╲╱╲]"
+    "[╲╲╲╱╱╲╲╲╲╱╲╲╱╱╲╲╱╲╲╲╲╲╲╲╱╱╱╱╱╲╱╱╱╱╱╲╲╱╱╱╲╱╲╲╱╱╱╱╲╲╲╲╱╱╲╱╲╲╱╲╲╲╲╲╲╲╱╱╱╲╲╲╲╱╲╱╲╲╲╱╱╲╱╲]",
+    "[╲╲╲╲╱╱╲╲╲╱╲╲╲╲╲╲╲╱╲╱╲╱╲╱╱╱╱╱╲╲╲╱╱╲╱╲╲╱╲╱╱╲╲╲╲╱╱╲╲╲╲╱╱╲╱╲╱╲╱╱╱╱╱╲╲╱╱╱╱╲╲╲╱╱╲╲╲╲╲╱╱╱╱╲╲╲╱╲╱╱╲╲╲╱╲╲╲╱]",
+    "[╲╲╱╱╲╲╲╲╲╱╱╱╱╲╲╲╲╱╱╲╱╲╲╱╱╲╱╱╲╲╱╱╲╱╲╲╲╱╲╲╲╱╱╲╱╱╱╱╱╲╲╲╱╱╱╱╲╲╱╱╱╱╲╲╲╲╱╱╲╱╲╲╲╱╲╱╱╲╲╲╲╱╱╲]",
+    "[╲╲╱╲╲╱╲╲╲╱╲╲╲╲╲╲╲╱╱╲╱╲╲╱╲╲╲╱╲╲╱╲╱╱╲╲╲╱╲╲╲╱╲╲╱╱╲╲╲╱╲╱╱╱╱╱╲╲╱╱╲╱╱╲╲╱╱╲╱╲╲╲╲╱╲╲╲]",
+    "[╲╲╲╱╱╲╲╲╲╱╲╱╱╲╲╲╱╲╲╱╱╲╲╱╱╲╱╲╲╲╱╲╲╲╱╲╲╲╱╲╱╱╱╲╱╱╱╱╱╲╲╲╱╲╲╲╲╲╱╱╱╱╲╲╲╲╱╲╱╱╲╲╱╱╱╲╲╲╲╱╲╱╱╱╲╲╱╱╲╱╲╲╲╲╱╱╲╱╲╲╲╱╱╲╲]",
+    "[╲╲╱╱╱╲╱╲╲╱╲╲╱╱╲╲╱╱╱╱╲╲╲╱╱╱╲╲╲╲╱╲╱╲╲╱╲╱╱╱╱╱╲╲╱╱╱╱╲╲╲╲╱╱╲╲╱╲╱╱╱╱╱╲╲╲╱╱╲╲╲╲╱╲╱╱╲╲╲╱╲╲╲╱]",
+    "[╲╲╲╱╱╲╱╲╲╱╲╲╲╲╲╲╲╱╲╱╲╲╲╱╲╲╲╱╲╲╱╱╲╱╱╱╲╱╱╱╱╱╲╲╱╱╲╲╱╲╲╱╱╱╱╲╲╲╱╱╱╲╲╲╲╱╱╲╱╲]",
+    "[╲╲╲╱╲╱╱╲╲╲╱╱╲╱╲╲╱╲╱╱╲╲╲╱╲╲╱╲╲╲╱╲╲╱╲╲╲╱╲╱╱╲╲╲╱╲╲╲╱╲╲╱╱╲╲╲╱╲╱╱╱╱╱╲╲╱╱╲╲╱╲╲╱╱╲╱╲╲╲╱╲╲╲╱╲╲╱╲╲╲╱╲╲╱╱╲╱╲╲╲╱╲╲╱╱]",
+    "[╲╲╲╱╱╱╱╲╲╱╲╲╲╲╲╲╲╱╲╱╱╲╲╱╱╱╱╲╲╲╲╱╲╱╱╲╲╱╲╲╲╲╱╲╱╱╱╱╱╲╲╱╲╲╱╱╲╲╱╲╱╱╲╲╲╱╱╲╲╱╲╲╱╱╲╱╲]",
+    "[╲╲╲╱╱╲╲╲╲╲╱╱╱╱╲╲╲╱╲╱╲╲╲╱╱╲╱╱╲╲╲╱╱╲╲╱╲╱╱╱╱╱╲╲╱╲╲╱╱╲╲╱╲╲╲╲╲╲╲╱╲╲╱╲╲╱╱╲╱╲]",
+    "[╲╲╱╱╲╲╱╲╲╱╱╲╱╲╲╲╱╲╲╲╱╲╲╱╲╲╲╱╲╲╱╱╲╱╲╲╲╱╲╲╱╱]",
+    "[╲╲╲╱╱╲╱╲╲╱╱╱╱╲╲╲╱╱╲╱╱╲╲╱╲╱╱╲╲╲╲╱╱╲╲╲╲╱╲╱╱╱]",
+    "[╲╲╱╲╲╲╱╲╲╱╱╱╱╲╲╲╲╱╱╲╲╲╲╲╱╲╱╱╲╲╲╱╲╱╲╲╲╲╱╱╲╱╲╲╲╱╲╱╱╲╲╱╲╱╱╲╲╲╲╱╲╱╲╲╲╱╲╲╱╲]"
    ],
    "kin": [
     "Kolam Threshold Knots",
@@ -2733,7 +3006,14 @@
    ],
    "source": "dream 2026-12-04-ascii/dream-009 | ASCII steganography: 7-bit ASCII bits drawn as Truchet maze tiles, ╱ for 0 and ╲ for 1 (the old 10 PRINT maze); seven tiles a character, spaces included",
    "status": "new",
-   "dreamt": "2026-12-04T18:10-08:00"
+   "dreamt": "2026-12-04T18:10-08:00",
+   "growth": [
+    {
+     "dreamt": "2026-12-05T02:05-08:00",
+     "page": "2026-12-05/growth-vc-L-006",
+     "added": 12
+    }
+   ]
   },
   {
    "id": "vc-L-001",
@@ -2994,7 +3274,19 @@
     "[~***~*~~~**~~~~*~**~****%****~**~*~~~~**~~~*~***~]",
     "['::'::::'::'::':&:'::'::'::::'::']",
     "[-+++--+--++-+----++-+--+-++++-+--++-++++-++-++-+-++--+-+|+-+--++-+-++-++-++++-++--+-++++-+--+-++----+-++--+--+++-]",
-    "[.:::..::.::..:.:.::..:.:.::.::...::::..:|:..::::...::.::.:.:..::.:.:..::.::..:::.]"
+    "[.:::..::.::..:.:.::..:.:.::.::...::::..:|:..::::...::.::.:.:..::.:.:..::.::..:::.]",
+    "[-==--==--==--=-=-==-===--==-===--==--=-=-==-==--@--==-==-=-=--==--===-==--===-==-=-=--==--==--==-]",
+    "[,;;;,,;,,;;,,,,;,;;,,;,,,;;,;,,;,;;;,,;;,;;,;,,,#,,,;,;;,;;,,;;;,;,,;,;;,,,;,,;;,;,,,,;;,,;,,;;;,]",
+    "[~**~~*~~~**~~*~*~***~***%***~***~*~*~~**~~~*~~**~]",
+    "[':::''::':::''''':::':':'::'':''':::''::&::'':::''':''::':':':::''''':::'::'':::']",
+    "[-++-+++--++-+--+-++-+++--++-++++-+++-++--++--+-+|+-+--++--++-+++-++++-++--+++-++-+--+-++--+++-++-]",
+    "[.::...:..::....:.::....:.::....:|:....::.:....::.:....::..:...::.]",
+    "[.:::..::.::.::::.::.::...::....:.::.:::..:::.:.:.::.::.:|:.::.::.:.:.:::..:::.::.:....::...::.::.::::.::.::..:::.]",
+    "[,;;,,;;,,;;,,;,;,;;;,,;,,;;,;;;,#,;;;,;;,,;,,;;;,;,;,,;;,,;;,,;;,]",
+    "[_^^^__^__^^_^^^^_^^_^^^^_^^^_^__!__^_^^^_^^^^_^^_^^^^_^^__^__^^^_]",
+    "[~**~~*~~~**~*~~*~***~~*~~***~*~~%~~*~***~~*~~***~*~~*~**~~~*~~**~]",
+    "[':::''::'::'':':'::'':':'::'':''&'':''::':':''::':':''::'::'':::']",
+    "[-++-++---++-+--+-++---++-++-+----++--+-+-++-+++-|-+++-++-+-+--++----+-++-++---++-+--+-++---++-++-]"
    ],
    "kin": [
     "Bytefield Lacework",
@@ -3002,7 +3294,14 @@
    ],
    "source": "dream 2026-12-04-ascii/dream-002 | ASCII steganography: 8-bit ASCII of one word, one glyph for 0 and one for 1, then an axis glyph, then the same bits reversed, so the whole chip is a palindrome; read the left wing (every lowercase byte opens with the same 011 heartbeat)",
    "status": "new",
-   "dreamt": "2026-12-04T18:10-08:00"
+   "dreamt": "2026-12-04T18:10-08:00",
+   "growth": [
+    {
+     "dreamt": "2026-12-05T02:05-08:00",
+     "page": "2026-12-05/growth-vc-M-010",
+     "added": 12
+    }
+   ]
   },
   {
    "id": "vc-M-008",
@@ -3644,6 +3943,48 @@
    "source": "dream 2026-11-27/dream-007 | Pascal's triangle with odd entries marked: the odd numbers draw the Sierpinski triangle; rows computed in code (▲ = odd, · = even)",
    "status": "new",
    "dreamt": "2026-11-27T02:05-08:00"
+  },
+  {
+   "id": "vc-P-012",
+   "letter": "P",
+   "name": "Periodic Soil Assay",
+   "family": "ascii-steganography",
+   "gloss": "I mailed the garden to the soil lab and it came back as atomic numbers, turns out moss is molybdenum and two sulfurs holding hands",
+   "rule": "a garden word spelled in chemical element symbols (moss = Mo S S), each element written as its atomic number in shift-row glyphs (1! 2@ 3# 4$ 5% 6^ 7& 8* 9( 0) ), one small punctuation mark between elements",
+   "glyphs": "",
+   "chips": [
+    "[$@.!^.!^]",
+    "[#'^'@'&]",
+    "[!&:*:@#:^*]",
+    "[%-*-&-((]",
+    "[^&,!),#(]",
+    "[#.@^]",
+    "[&$'*%'^*]",
+    "[&&:*:&]",
+    "[#%-%#-!)]",
+    "[@^,*^,!^]",
+    "[*$.!%.!%.#(]",
+    "[@&'^@'&^]",
+    "[!^:*$:&%]",
+    "[@$-*-!%]",
+    "[&#,*]",
+    "[##.!]",
+    "[!^'($'!!)]",
+    "[^&:!%:!^]",
+    "[$-((]",
+    "[@&,&$,!^]",
+    "[$@.*.&]",
+    "[**'$(]",
+    "[!^:(@:&]",
+    "[!^-(@-&-&-#(]"
+   ],
+   "kin": [
+    "Septenary Metal Vespers",
+    "Munsell Soil Chroma Psalms"
+   ],
+   "source": "dream 2026-12-05/dream-003 | ASCII steganography: a garden word spelled in chemical element symbols (moss = Mo S S), each element written as its atomic number in shift-row glyphs (1! 2@ 3# 4$ 5% 6^ 7& 8* 9( 0) ), one small punctuation mark between elements",
+   "status": "new",
+   "dreamt": "2026-12-05T02:05-08:00"
   },
   {
    "id": "vc-P-009",
@@ -4341,6 +4682,42 @@
    "dreamt": "2026-12-04T18:10-08:00"
   },
   {
+   "id": "vc-R-009",
+   "letter": "R",
+   "name": "Roman Tally Furrows",
+   "family": "ascii-steganography",
+   "gloss": "Fence-post counting the way the legions did it, a pipe for one, a little roof for five, a crossroads for ten, and the furrow spells the song",
+   "rule": "each letter's alphabet index (a=1 … z=26) as a canonical Roman numeral drawn I = |, V = ^ (a V upside down), X = + (an X turned a quarter), one mark between letters and another between words",
+   "glyphs": "",
+   "chips": [
+    "[||.|.+^|||.^/^|.^.^.++]",
+    "[+^|||:+^:|||:+|:+|+~|:+^|||:^~+|||:++^~^|:+^|||:|+:^:+|^:|^:+|+]",
+    "[|||'+^'+||'|^_+|||'+^'+|+'+|+]",
+    "[^|||-+^-^/|+-+|^/^|||-|-+|^-|^]",
+    "[++.^|||.^/++|||.|.++^/++.^|||.^/++|||.|.++^]",
+    "[+|||:+^:+^|||:+|^:|+:+|^:^||~|^:^:++|||]",
+    "[^|'|+'^'+||'|^'+|+_+^'^|_^||'+^'+||'|^]",
+    "[|+/|-+|||/++-^|||-^/^|-+^|||-+^-^||]",
+    "[^|.+||.+^.++|||.^.+^|||/||.+^.|^.++^]",
+    "[+|+:+^|:++|:|^:+|+~+||:+^:++||:^]",
+    "[+|+'|+'+||'^'+|^'|||'^_||'+^|||'^'|'+|'+|+]",
+    "[^|||-|-+|^-|^-+|+/++-+^/++-^|||-^/+^|-+||-+^-++|||]",
+    "[+^|.+||.^.|.+|+.^/++.+^|||.++^/|.^||.|.|+.+|^]",
+    "[++^:+^:++|:+^|||~||:+^|||:^:|:++:^|||]",
+    "[||'+||'|'|||'+|_|'+|+_+|+'|+'+|^]",
+    "[++-|+-+|^-++^/++|-+|^-|+-++||-^-+^|||-+|+-^-+|+]",
+    "[|^.^.++|||]",
+    "[+|+:^:^:+||:++^]"
+   ],
+   "kin": [
+    "Rod Numeral Seed Counts",
+    "Unary Furrow Tallies"
+   ],
+   "source": "dream 2026-12-05/dream-004 | ASCII steganography: each letter's alphabet index (a=1 … z=26) as a canonical Roman numeral drawn I = |, V = ^ (a V upside down), X = + (an X turned a quarter), one mark between letters and another between words",
+   "status": "new",
+   "dreamt": "2026-12-05T02:05-08:00"
+  },
+  {
    "id": "vc-R-007",
    "letter": "R",
    "name": "Rubber Duck Confessional",
@@ -4622,6 +4999,42 @@
    "source": "dream 2026-11-28/dream-007 | the Seven Bridges of Königsberg: in 1736 Leonhard Euler proved no walk could cross each of the seven bridges exactly once, because all four land masses touched an odd number of bridges (3, 3, 3 and 5); this founded graph theory",
    "status": "new",
    "dreamt": "2026-11-28T02:00-08:00"
+  },
+  {
+   "id": "vc-S-013",
+   "letter": "S",
+   "name": "Shift-Row Multitap Hymns",
+   "family": "ascii-steganography",
+   "gloss": "Thumb it out on the old flip phone like a rosary, three taps for hello, and the shift row rains little @@ and && hailstones that sing my lyrics back",
+   "rule": "phone multi-tap with every key drawn as its US-keyboard shift glyph (2@ 3# 4$ 5% 6^ 7& 8* 9( ), one glyph per press, a pause glyph only between two letters on the same key, and ) for the 0 key's space; the line is a real Skot lyric",
+   "glyphs": "",
+   "chips": [
+    "[*@*##&&&_&&&&)$$^^^%%%#)^((()$$##@&&&*]",
+    "[$$@^^#&&&&)$$$^^)*$$##)##@&&&*$$]",
+    "[&&&^^^@@@%%&&&&)@&&&##)^((()###&&&$$$##^^#&&&&]",
+    "[*$$##)(@*##&&&)&&&##^##^@@##&&&~&&&&]",
+    "[@@@^^^%%%#)^_^^^&&&&_&&&&]",
+    "[$$$)@^)*$$##)###&&&^^^$]",
+    "[$^^^.^^^#)^.^^^&&&^^$$$^^$)*^^^)*$$##)&&&&**^^]",
+    "[*$$~$$$&&&&)$$$&&&&)@@@%%%@^^%%##&&&)$^^^&&&&~&##%%%]",
+    "[@@@_@^^)$$$)$##*)@)&&&##@@^^^_^^^*]",
+    "[###%%%^^^(##&&&)^$$$^^#]",
+    "[*$$##)#&&&((()@@@&&&##.##%%)&&&&$$$^^$&&&&]",
+    "[(##)@@%%%##^^#)@^^#)*##^^#]",
+    "[##***##&&&((()#@((()@@##$_$$$^^&&&&)@$@$$$^^]",
+    "[$$$*)(@$$$*&&&&)$$$^^)*$$##)&&&^^^-^^^*&&&&]",
+    "[$@&&&#.##^^)&@&&&*((()^^^.^^)*$$##)^^^.^^##]",
+    "[*@&&&&*##)*$$##)###$$$&&&##]",
+    "[^_^^^&&&^^$$$^^$)#_##(]",
+    "[($$$%%%#)&&&&^^^**%%%]"
+   ],
+   "kin": [
+    "Vesper Knock Tap Codes",
+    "Unary Furrow Tallies"
+   ],
+   "source": "dream 2026-12-05/dream-001 | ASCII steganography: phone multi-tap with every key drawn as its US-keyboard shift glyph (2@ 3# 4$ 5% 6^ 7& 8* 9( ), one glyph per press, a pause glyph only between two letters on the same key, and ) for the 0 key's space; the line is a real Skot lyric",
+   "status": "new",
+   "dreamt": "2026-12-05T02:05-08:00"
   },
   {
    "id": "vc-S-001",
@@ -5439,6 +5852,41 @@
    "dreamt": "2026-11-25T11:20-08:00"
   },
   {
+   "id": "vc-W-007",
+   "letter": "W",
+   "name": "Warp and Weft Twills",
+   "family": "ascii-steganography",
+   "gloss": "Two words woven on one loom, one riding the warp and one the weft, so cold and moss lie in the same cloth like a blanket for a stone",
+   "rule": "two same-length words woven together: glyphs 1, 3, 5 … carry the first word's 8-bit ASCII in one glyph pair, glyphs 2, 4, 6 … carry the second word's in another pair; pull the threads apart to read both",
+   "glyphs": "",
+   "chips": [
+    "[.-:=:=.-.=.=:-:=.-:=:=.-:=:=:=:=.-:=:=.=:-:-.=.=.-:=:=.=.-:-.=.=]",
+    "[',^;^;',',';^;',',^;^;',',';',^;',^;^;^,',';^,';',^;^;';',^;',^,]",
+    "[_~|*|*_~_*|*|~_~_~|*|*_~|~|*_~_*_~|*|*_~_~_~_~|*_~|*|*|~_~|*_*_~]",
+    "[.-o+o+o+.-o-o+o+.-o+o+.-o+.+.+o+.-o+o+.+o-o+.-.+.-o+o+.-.+o+.-.-]",
+    "[.-:=:=:-.-.-:=.-.-:=:=.-:=.-.-:=.-:=:=.=.-.=:-.-]",
+    "[',^;^;^;',^;';';',^;^;',^,',',';',^;^;';';^,',^;]",
+    "[_~|*|*_*|~_*|~|~_~|*|*_~|*|~|~|~_~|*|*|~_~_~|~_*_~|*|*_~_*|*_~|~]",
+    "[.-o+o+o+.-o-.-.-.-o+o+.-.+.+.+o+.-o+o+o+.-o+.-.-.-o+o+.-.-o-.-o+.-o+o+o+.-.+o-.-.-o+o+o-.+.+o+o+]",
+    "[.-:=:=:-.-.=:=.-.-:=:=.-.-.=.-:=.-:=:=.-.=:=.=.-.-:=:=.-:=.=.=:-.-:=:=:-.-.=:-:=.-:=:=.-:=.=.-.-]",
+    "[',^;^;^;',^,',',',^;^;',^;^;^;^;',^;^;';^,^;',^,',^;^;',',',',^;',^;^;^;',^;',',',^;^;',^;^;^;^;]",
+    "[_~|*|*_*_~|~|*|*_~|*|*_~|*|*|*_*_~|*|*_*|~|~|~|~_~|*|*|~_*_~|~|~_~|*|*_~|*_~_~|*_~|*|*|~_~_~|~|*]",
+    "[.-o+o+.+o-.-.+.+.-o+o+o+o-.-.-o-.-o+o+o-.+.+.+.+.-o+o+.+o-.-.+.-.-o+o+.-.-.+.-o+]",
+    "[.-:=:=.=.-:=.=:=.-:=:=.-.-.-.-:=.-:=:=:=.-.=:-.-.-:=:=:-.-:=.-.=.-:=:=.=:-.-.=.-]",
+    "[',^;^;^,',';^,^,',^;^;^,',^;',^;',^;^;';^,^;^;';]",
+    "[_~|*|*_~|~|*_*|~_~|*|*_~|~|*|~|*_~|*|*|*_~_~|*|~_~|*|*|~_*_*|*|~]",
+    "[.-o+o+o-.+.+o-.-.-o+o+.-o-o+o-o+.-o+o+.-o-o-o-o+.-o+o+o-.-o+.+.-]",
+    "[.-:=:=:=.-.-:=:=.-:=:=.-.=:=.=:=.-:=:=.-.=:-.-:=.-:=:=.-.=:=.-.-]"
+   ],
+   "kin": [
+    "Jacquard Punch Card Weavings",
+    "Bacon's Biliteral Furrows"
+   ],
+   "source": "dream 2026-12-05/dream-008 | ASCII steganography: two same-length words woven together: glyphs 1, 3, 5 … carry the first word's 8-bit ASCII in one glyph pair, glyphs 2, 4, 6 … carry the second word's in another pair; pull the threads apart to read both",
+   "status": "new",
+   "dreamt": "2026-12-05T02:05-08:00"
+  },
+  {
    "id": "vc-W-003",
    "letter": "W",
    "name": "Wedge Clay Ledgers",
@@ -5534,6 +5982,45 @@
    "source": "dream 2026-11-28/dream-002 | whale fall: when a whale dies and sinks to the deep sea floor its body feeds an ecosystem for years to decades, first scavengers like hagfish and sleeper sharks, then worms and crabs, then sulfur-loving bacteria; Osedax bone-eating worms were found on a whale fall in Monterey Canyon in 2002",
    "status": "new",
    "dreamt": "2026-11-28T02:00-08:00"
+  },
+  {
+   "id": "vc-W-008",
+   "letter": "W",
+   "name": "Wheel of the Year Octaves",
+   "family": "ascii-steganography",
+   "gloss": "Eight spokes, eight feasts, and every letter is two sabbats holding hands, so the whole alphabet fits on the wheel and it keeps turning whether I bake bread or not",
+   "rule": "each letter's place (a=1 … z=26) as two octal digits, each digit a sabbat in turning order (0 Yule #, 1 Imbolc ;, 2 Ostara =, 3 Beltane ^, 4 Litha *, 5 Lammas %, 6 Mabon ~, 7 Samhain +), a pipe, slash or dot between words; the sabbats hide their own names in it",
+   "glyphs": "",
+   "chips": [
+    "[^;=%;*#%]",
+    "[;;;%#=;+;*#^]",
+    "[;+=^=*#;==#;]",
+    "[#=#%;*=*#;;~#%]",
+    "[;*;;=*;##;]",
+    "[;*#;;%;%#;=^]",
+    "[;%#;#=;+;~]",
+    "[=^#;;%;##;;;;~]",
+    "[=*;##%.=+;##%#%;*.=*=%==;~=^]",
+    "[#=;*#%=^=^#%#*|#=#%]",
+    "[;%#%====^;/;%#%#%=*]",
+    "[#%=~#%==^;.#*#;^;.#=#%#+;;;~=^.#;#+#;;;;~]",
+    "[^;;+=%|==;;=^#%|#;#+#;;;;~]",
+    "[;;=*/=+#;;;=*=^/;;;~/=*;##%/==;+;+=*=^]",
+    "[#+;+;+#*.;%;+==;~;;;~#+.=*;+.=*;##%.=^=%;~]",
+    "[#^#;;*;*;;;~#+|#~#;;;=*;#|;#;+;%#%]",
+    "[=*;##%/=+#;=*#%==/==#%;%#%;%#=#%===^]",
+    "[;;;~.=*;#;;=^.=#;*#;#^#%.=+#%.=^;##;=##%.=*;+#+#%=*;##%==]",
+    "[#~;;#%;*#*=^|;+#~|#+;+;*#*]",
+    "[=*;##%/=+;+==;^/;;=^/;~#%=~#%==/#*;+;~#%]",
+    "[=^#%#%;*^;]"
+   ],
+   "kin": [
+    "Full Moon Almanac Rounds",
+    "Gnomon Shadow Hours"
+   ],
+   "source": "dream 2026-12-06/dream-001 | ASCII steganography: each letter's place (a=1 … z=26) as two octal digits, each digit a sabbat in turning order (0 Yule #, 1 Imbolc ;, 2 Ostara =, 3 Beltane ^, 4 Litha *, 5 Lammas %, 6 Mabon ~, 7 Samhain +), a pipe, slash or dot between words; the sabbats hide their own names in it",
+   "status": "new",
+   "dreamt": "2026-12-06T02:10-08:00"
   },
   {
    "id": "vc-W-005",
@@ -6010,7 +6497,19 @@
     "[@''@'@@'@'''@@@'@'@@@@@''''@@''''''@@'''''@@]",
     "[*....*****..*.**.*.*.**......**...*.**.*.*.***...**......**.....**]",
     "[@,@@@,,,@@,,,@,@@,@,@,@@@,,@,,@@,,,,@@,,,,,,@@,@,@@,@,@@@,,,@@@,,,,@@,@,@@]",
-    "[-#-#-##----##---###--#--##-#----#####-#---##]"
+    "[-#-#-##----##---###--#--##-#----#####-#---##]",
+    "[.*.**.*...***.*.***.**...***....***..*..**...*.****.*.*.***...**.*...**]",
+    "[#--###---##---###-#-###-###--#-###--#--##-#---###--###--#--##-#-##-#---###-#-###-##]",
+    "[_*_**_*___**_*___***_***__*__**_____**_*___**___*_***____***___***____**_*_**]",
+    "[.%%...%.%%%...%%.%.%%....%%.%.%.%%%..%..%%.%...%%...%.%%%%%....%%.%.%%...%%]",
+    "['''@'@@'@'''@@''''''@@@''''@@@'@@@''@''@@@''@@@@''@@'''@@]",
+    "[*..***.*.****.*.*.***..*..***.*.**...*****..**]",
+    "[,,,,,@@,@,,,@@,,,@,@@@,,,,@@@,,,@@@,,,,@@,@,@@@,,@,,@@@,@@,,,@@,@,,,,@@]",
+    "[*__*_**___**___***_*_***_*___**]",
+    "[.%.%.%%%...%%%....%%%.%...%%%..%..%%......%%%....%%%...%%%.....%%...%%...%.%%%..%.%%...%%%..%.%%]",
+    "[@'@'''@@'@'''@@''''''@@@''@''@@'''@'@@@'''@@@''@'@@'''@@@''@''@@@@'@'@@@@@'''@@@''''@@]",
+    "[*.*...**.*...**......**...*.***..*..**....**...****...*.**.*.*.***..*..**.**...****.*.*.**]",
+    "[,@,@,@@,,,,@@,,,@@@,,@,,@@@,@@,,,@,@@@,@,,,@@@,,@,,@@,,@@,,,@,@@,,,@@,,,@@,,@,@@@,,@,,@@@,,@,@@@,,,@@@,,,,@@,@,@@@,,@,@@]"
    ],
    "kin": [
     "Phyllotaxis Spiral Psalms",
@@ -6018,7 +6517,14 @@
    ],
    "source": "dream 2026-12-04-ascii/dream-011 | ASCII steganography: Fibonacci coding of the letter's place (a=1 … z=26, space 27): Zeckendorf bits low to high for 1 2 3 5 8 13 21 plus a closing 1, so each letter ends in the only pair of 1-glyphs it contains",
    "status": "new",
-   "dreamt": "2026-12-04T18:10-08:00"
+   "dreamt": "2026-12-04T18:10-08:00",
+   "growth": [
+    {
+     "dreamt": "2026-12-06T02:10-08:00",
+     "page": "2026-12-06/growth-vc-Z-005",
+     "added": 12
+    }
+   ]
   },
   {
    "id": "vc-Z-004",
