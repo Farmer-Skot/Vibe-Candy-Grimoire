@@ -1,19 +1,19 @@
 {
  "title": "Vibe Candy: an A–Z encyclopedia",
- "generated": "2026-12-06T07:41-08:00",
+ "generated": "2026-12-07T07:39-08:00",
  "counts": {
-  "flavors": 199,
-  "chips": 2865,
-  "unique_chips": 2865,
+  "flavors": 202,
+  "chips": 2933,
+  "unique_chips": 2933,
   "letters": {
    "A": 8,
    "B": 9,
    "C": 7,
    "D": 10,
    "E": 8,
-   "F": 8,
+   "F": 9,
    "G": 8,
-   "H": 13,
+   "H": 14,
    "I": 7,
    "J": 5,
    "K": 7,
@@ -25,7 +25,7 @@
    "Q": 6,
    "R": 9,
    "S": 13,
-   "T": 9,
+   "T": 10,
    "U": 5,
    "V": 5,
    "W": 8,
@@ -1158,7 +1158,19 @@
     "[(()()()()){{{}{}}{}}<<<<>>>><>(())()(()){{}{}}{}{}<<<<<>>>>>(())(()())]",
     "[(()()(())){{}{{}{}}}<<><><>><>(((()))()){{}{}{{}}}<<>><><<>>((())())(){{}{{{}}}}<<><>><<>>(((())))()]",
     "[((()(()))){{{}}{}}{}<<><<<>>>>(()())()(){{{{}}}}{}<<><<>>><>(())()(()){{{}}}{{}}<<<><>>><>((()))()(){{{{}}}{}}]",
-    "[(()()(())){{{{}}}}{}<<<<>>>><>((())())(){{}}{{}{}}]"
+    "[(()()(())){{{{}}}}{}<<<<>>>><>((())())(){{}}{{}{}}]",
+    "[(((()()))){{{{{}}}}}<<><<>>><>(((())))(){{}}{}{{}}<<<><<>>>>(((())))(){{{{}}}}{}<<><><><>>]",
+    "[(((()()))){{{{{}}}}}<<<<<>>>>>((((()))))]",
+    "[(()()()()){{}{{{}}}}<<<>>><<>>((((())))){{}{}{}{}}<<><<<>>>>]",
+    "[(()()(())){{}{{}{}}}<<><><>><>(((()))()){{}{}{{}}}]",
+    "[(()(()))(){{{{{}}}}}<<<<>>><>>((()()))(){{}{}{{}}}<<<><>><>>]",
+    "[((()(()))){{{{}}}}{}<<<>>><><>((()))()(){{{{}}}}{}<<<>><>><>]",
+    "[(()()()()){{{}{}}{}}<<<<>>>><>(())()(()){{}{}{{}}}<<<><>><>>(((())))(){{{{}}}}{}<<><<><>>>]",
+    "[((()))(()){{}{{{}}}}<<><<>>><>((()))()(){{{}{}}}{}<<<>>><><>((()()())){{}}{}{{}}<<<<>>><>>(((())))(){{}{}}{}{}]",
+    "[(((()))()){{{{}}}}{}<<><>><><>]",
+    "[(()((()))){{{}}}{{}}]",
+    "[(()()()()){{{{{}}}}}<<><<<>>>>]",
+    "[((()))(()){{}{{{}}}}<<><><<>>>(()()(()))]"
    ],
    "kin": [
     "Borromean Ring Trinities",
@@ -1166,7 +1178,14 @@
    ],
    "source": "dream 2026-12-04-ascii/dream-014 | ASCII steganography: each letter (a=0 … z=25, space=26) is the n-th balanced word of five bracket pairs in lexicographic order, ten glyphs a letter, brackets cycling () {} <> so you can see where letters meet",
    "status": "new",
-   "dreamt": "2026-12-04T18:10-08:00"
+   "dreamt": "2026-12-04T18:10-08:00",
+   "growth": [
+    {
+     "dreamt": "2026-12-07T02:05-08:00",
+     "page": "2026-12-07/growth-vc-D-009",
+     "added": 12
+    }
+   ]
   },
   {
    "id": "vc-E-007",
@@ -1406,6 +1425,42 @@
    ],
    "source": "GitHub The Vibe Candy Grab Bag, organized list (live /glyphs #vibe-candy)",
    "status": "existing"
+  },
+  {
+   "id": "vc-F-009",
+   "letter": "F",
+   "name": "Fallow Field Rotations",
+   "family": "ascii-steganography",
+   "gloss": "Wheat, turnips, barley, clover, round and round like the old Norfolk farmers, and every word gap is a field left fallow so the ground gets a nap too, which is exactly how I feel about December",
+   "rule": "each letter's place (a=1 … z=26) as three base-4 digits, each digit a course of the Norfolk four-course rotation in turning order (0 wheat |, 1 turnips o, 2 barley ^, 3 clover &), a fallow field . between words; every letter opens on wheat or turnips, bread first, then soup",
+   "glyphs": "",
+   "chips": [
+    "[|&||oooo|.oo||^||oo.|o^|^o|oo|&||o|.o|^|ooo|&oo|]",
+    "[|o^||o|&||&||&&oo&]",
+    "[oo&|^||oo||ooo|]",
+    "[oo|oooo|^|&^|^oo||o|&]",
+    "[||^||oo|^|&||ooo^o]",
+    "[||&|&||&&oo^|ooo|^]",
+    "[|^|||o|&^|o|o|&.oo||&&.oo||^||oo.o|||&||&&oo&]",
+    "[oo&|oo.||^|&||oo|&^|o|.||o|&^|o|.oo||oo|&^|o|]",
+    "[oo||^||oo.oo&|&&o|^|^&.|^oo|&.|&^|oooo^|ooo|^.|o||&&|&^|oo]",
+    "[|^ooo|.oo&||o|^ooo|o|&.|^o|&^.oo||^||oo.o|^|&&|&&oo|o|&]",
+    "[||^||oo|^|oo.|o^|oo|oooo|.|^o|&^.oo||^||oo.|o||^oo|^oo|]",
+    "[|^||&&|oo.|^o|&^.|^|||o|&^|o|]",
+    "[oo||^||^oo|&.|^oo|&.|&oo^o.|&|||o|&^|o|]",
+    "[||&|&&oo&o|&.|^o|&^.oo||^||oo.|o^|^o|oo|&||o|]",
+    "[oo||^||oo.|o|o|^o^o.||&o|^|oo|oo|^&.o|&|^o|&^|o&o|&]",
+    "[oo||^||oo.oo&||ooo||ooo|^.o|^|oo|&o|oo|&o||^|ooo|^o|&]",
+    "[|oooo^|ooo|^o^o.|o|||oo^o.||^|oo|o&|^o|&^o|&.||o|o&||o|^o|&^]",
+    "[o|^|&&||&|^&o|&.||oo|^|oo.|&oo^o.|o^o|^|^o|oo|&^|o|o|&]"
+   ],
+   "kin": [
+    "Winnowing Chaff Psalms",
+    "Nodule Nitrogen Covenants"
+   ],
+   "source": "dream 2026-12-07/dream-001 | ASCII steganography: each letter's place (a=1 … z=26) as three base-4 digits, each digit a course of the Norfolk four-course rotation in turning order (0 wheat |, 1 turnips o, 2 barley ^, 3 clover &), and a fallow field . between words; the first course of every letter is always wheat or turnips",
+   "status": "new",
+   "dreamt": "2026-12-07T02:05-08:00"
   },
   {
    "id": "vc-F-008",
@@ -1959,6 +2014,42 @@
    "source": "dream 2026-11-27/dream-013 | clanker gospel, a confession from the machine side: language models sometimes invent sources, page numbers and quotes that sound right; sampling temperature; HTTP 404 Not Found; 'ibid.' means 'in the same place'",
    "status": "new",
    "dreamt": "2026-11-27T02:05-08:00"
+  },
+  {
+   "id": "vc-H-014",
+   "letter": "H",
+   "name": "Hamming Mended Bytes",
+   "family": "ascii-steganography",
+   "gloss": "Every byte packs three little parity bits like a pocket of bandages, so when a cosmic ray flips one the word just shrugs and heals, which is the most clanker gospel thing I know: you can be wounded and still be read whole",
+   "rule": "each letter's 8-bit ASCII as two Hamming(7,4) codewords (p1 p2 d1 p3 d2 d3 d4), data bits drawn . and :, parity bits - and +; some chips carry one deliberate flipped bit, named in the key, and the syndrome decoder heals it",
+   "glyphs": "",
+   "chips": [
+    "[++.-::.+-:-:.:++.-::.-+.-:.:++.-::.--:-::.++.-::.+-.+:..]",
+    "[-+.-::.++:-...++.-::.-+.-:.:++.-::.++.+..:++.-::.-+:+:..]",
+    "[++.-::.-+.+.:.++.-::.-+.-:.:-+.+.:.--.-...--.+:::--.+:::++.-::.++:-...++.-::.++:+:::++.-::.-+:+:..++.-::.-+.-:.:]",
+    "[++.-::.++.+::.++.-:::++:+:::--.+:::-+.+.:.++.-::.--.+:::++.-::.--:+..:--.+:::++.-::.++.-::.-+.-:.:]",
+    "[--.+:::-+.+.:.++.-::.-+.-:.:--.+:::--.-...++.-::.++.+..:++.-::.--:+..:--.+:::-+.+.:.]",
+    "[+-.+:::+-.-.::++.-::.-+.-:.:++.-::.-+.-:.:++.-::.-+:+:..--.+:::--:+..:]",
+    "[++.-::.+-.-.::++.-::.-+:+:..++.-::.++.+..:++.-::.--:-::.++.-::.-+:-.::++.-::.-+.-:.:--.+:::-+.+.:.]",
+    "[--.+:::-+.-.:.++.-:::-+.-:.:++.-::.-+.+.:.++.-::.++:+:::++.-::.++:+:::--.+:::+-.+:..]",
+    "[--.+:::-+.+.:.++.-::.--:+..:++.-::.-+.+.:.-+.+.:.--.-...++.-::.-+.+.:.++.-::.--:+..:--.+:::+-.+:..]",
+    "[+-.+:::+-.+:..++.-::.++:-...++.-::.-+.-:.:-+.+.:.--.-...--.+:::--.+:::++.-::.++.+..:--.+:::--:+..:]",
+    "[++.-::.-+.+.:.++.-::.++.+..:++.-::.++.+..:++.-::.++.+..:]",
+    "[++.-::.+-:+:.:++.-:::++:+:::--.+:::+-.-.::--.+:::+-.-.::]",
+    "[++.-::.++:+:::++.-::.+-:-:.:]",
+    "[+-.+:::+-.+:..++.-::.++.+..:++.-::.++:+:::]",
+    "[++.-::.+-.+:..++.-::.-+.-:.:--.+:::--.+:::]",
+    "[++.-::.++.+::.--.+::.-+.+.:.++.-::.++:+:::++.-::.--.+:::]",
+    "[--.+:::--.-...++.-::.++:+:::--.+:::+-.+:..++.-::.++.+..:--.+:::+-.+:..++.-::.++:+:::]",
+    "[+-.+:::+-.-.::--.+:::--.-...--.+:::-+.-:.:++.-::.+-.+:..--.+:::+-.-.::]"
+   ],
+   "kin": [
+    "Bitflip Cosmic Ray Ballots",
+    "Kintsugi Gold Seam Sutras"
+   ],
+   "source": "dream 2026-12-07/dream-002 | ASCII steganography: each letter's 8-bit ASCII as two Hamming(7,4) codewords (p1 p2 d1 p3 d2 d3 d4), data bits drawn . and :, parity bits - and +; some chips carry a deliberate one-bit wound in a codeword, listed in the key, and the syndrome decoder heals it so the hidden word still comes back whole",
+   "status": "new",
+   "dreamt": "2026-12-07T02:05-08:00"
   },
   {
    "id": "vc-H-009",
@@ -5426,6 +5517,44 @@
    "source": "dream 2026-11-24/dream-009 | subword tokenization; ▁ (U+2581) marks a word start in SentencePiece-style vocabularies",
    "status": "new",
    "dreamt": "2026-11-24T01:58-08:00"
+  },
+  {
+   "id": "vc-T-010",
+   "letter": "T",
+   "name": "Tree Alphabet Notches",
+   "family": "ascii-steganography",
+   "gloss": "The old Irish notched tree names onto the corners of standing stones, birch and rowan and alder, so I wrote the songs back onto the stemline where the forest can read them",
+   "rule": "Ogham on an ASCII stemline: strokes below , for b l f s n, above ' for h d t c q, diagonals / for m g ng z r, notches | for a o u e i, one to five strokes a letter, letters joined by -, words by _, opened with the feather > and closed with <; only words ogham can spell",
+   "glyphs": "",
+   "chips": [
+    "[>,-||||-|||||-'''-'_,,-|||-|||||-,,,,<]",
+    "[>,-|||||-/////-''''-'<]",
+    "[>|-,,-''-||||-/////<]",
+    "[>|-,,,,-'<]",
+    "[>'-|-////-||||-,,<]",
+    "[>||||-,,-''-||||-/////<]",
+    "[>'-||||-|-'''-'-||||-/////<]",
+    "[>//-||-/////-,,,,-||||<]",
+    "[>/////-||||-||||-''<]",
+    "[>''''-|-,,-,,-|||||-///_,,,-|-|||||-'''-'_'-||-/-||||<]",
+    "[>//-||-||-''_/-||-/////-,,,,,-|||||-///_'''-||_'''-'-||||_,,,,-|||-,,,,,<]",
+    "[>,,,-|||||-||||-,,-''-,,,,_||-,,,_//-||-,,-''<]",
+    "[>'-|-,,,,,-''-,,,,_|||||-,,,,,_'''-'-||||_||||-|-/////-'''-'<]",
+    "[>''''-||-,,-''_/-||-,,,,-,,,,<]",
+    "[>'''-'-||||_,-,,-||||-,,,,-,,,,-|||||-///-,,,,_||-,,,_'''-'-||||_'''-|-||<]",
+    "[>,-|-/////-||||_,,,-||||-||||-'''_|||||-,,,,,_'''-'-||||_''-|||||-/////-'''<]",
+    "[>'''-'-|||||-,,,,_|||||-,,,,_/-||||-''-|||||-'''-|-'''-|||||-||-,,,,,<]",
+    "[>|||||_|-/_'''-'-||||_,,,-/////-||-//<]",
+    "[>/////-|||||-,_,-|||||-'''<]",
+    "[>/-||-,,,,-,,,,<]"
+   ],
+   "kin": [
+    "Oghamic Hedge Staves",
+    "Lichen Treaty Scrolls"
+   ],
+   "source": "dream 2026-12-07/dream-003 | ASCII steganography: the Ogham tree alphabet on an ASCII stemline: B-aicme strokes below , (b l f s n), H-aicme strokes above ' (h d t c q), M-aicme diagonals / (m g ng z r), A-aicme notches | (a o u e i), one to five strokes, letters joined by -, words by _, opened with the feather > and closed with <; only words ogham can spell",
+   "status": "new",
+   "dreamt": "2026-12-07T02:05-08:00"
   },
   {
    "id": "vc-T-009",
