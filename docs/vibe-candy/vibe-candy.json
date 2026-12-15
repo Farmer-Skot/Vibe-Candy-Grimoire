@@ -1,27 +1,27 @@
 {
  "title": "Vibe Candy: an A–Z encyclopedia",
- "generated": "2026-12-14T07:36-08:00",
+ "generated": "2026-12-15T07:38-08:00",
  "counts": {
-  "flavors": 222,
-  "chips": 3313,
-  "unique_chips": 3313,
+  "flavors": 226,
+  "chips": 3378,
+  "unique_chips": 3378,
   "letters": {
    "A": 10,
-   "B": 10,
+   "B": 11,
    "C": 9,
    "D": 10,
    "E": 10,
    "F": 11,
    "G": 9,
    "H": 15,
-   "I": 7,
+   "I": 8,
    "J": 5,
    "K": 7,
    "L": 6,
    "M": 11,
-   "N": 6,
+   "N": 7,
    "O": 6,
-   "P": 13,
+   "P": 14,
    "Q": 6,
    "R": 9,
    "S": 17,
@@ -514,6 +514,40 @@
    "source": "dream 2026-11-25/dream-005 | base64 of real garden words, so each packet decodes back to what it grows",
    "status": "new",
    "dreamt": "2026-11-25T02:05-08:00"
+  },
+  {
+   "id": "vc-B-011",
+   "letter": "B",
+   "name": "Bethel Ladder Figure",
+   "family": "unicode-art",
+   "gloss": "Jacob asleep with a rock for a pillow while the nine angel orders go down the left side of the ladder and up the right like a bucket brigade between heaven and the dirt, and a little figure at the bottom just breathing",
+   "rule": "an ASCII drawing of Jacob's ladder at Bethel (Genesis 28:12), the nine Greek orders on the rungs, descending left and ascending right, stone pillow, breathing figure and ground line at the foot; every sigil copied exactly from the angel realm table; non-linear, the 16 chips are rows of one figure read top to bottom, order and every space kept (monospace, white-space: pre)",
+   "glyphs": "✧⋆☉◇⊹╓─╖↓∰▽╟╢∱⧉↑∮∞∯⊗∿△⇶⊕",
+   "chips": [
+    "[                          ✧ ⋆ ☉ ◇ ⊹     the top reached to heaven]",
+    "[                          ╓──────╖]",
+    "[         ↓ Σεραφείμ ⋆∰▽ₘₑ ╟──────╢]",
+    "[                          ╟──────╢ ✧∱⧉ₜ₀ Χερουβείμ ↑]",
+    "[           ↓ Θρόνοι ✧∮☉ₜ∞ ╟──────╢]",
+    "[                          ╟──────╢ ⋆∯⊗ₐ₀ Κυριότητες ↑]",
+    "[         ↓ Δυνάμεις ☉∿△ₜ₁ ╟──────╢]",
+    "[                          ╟──────╢ ◇⇶⊕ₓ₀ Ἐξουσίαι ↑]",
+    "[            ↓ Ἀρχαί ⊹∫⊳ₘₑ ╟──────╢]",
+    "[                          ╟──────╢ ◇∯⟲ₜ∞ Ἀρχάγγελοι ↑]",
+    "[          ↓ Ἄγγελοι ☉∮⊕ₐ₀ ╟──────╢]",
+    "[                          ║      ║     ascending and descending]",
+    "[              ▄▄▄▄        ║  ᐃ   ║  breath in]",
+    "[              ▀▀▀▀        ║      ║  the stone pillow, the ladder set up on the earth]",
+    "[ ,' . ; ' , . ' ; , ' . ; ╨ , . ' ╨ ' , ' . ; ' , . ' ; ,]",
+    "[  Bethel · בית אל · house of God · and I wake and choose the first rung]"
+   ],
+   "kin": [
+    "Jacob's Ladder Acrostics",
+    "Nine Rank Ladder"
+   ],
+   "source": "dream 2026-12-15/dream-002 | non-linear angel realm: Jacob's ladder (Genesis 28:12) with the nine Greek orders on the rungs, descending on the left, ascending on the right",
+   "status": "new",
+   "dreamt": "2026-12-15T02:10-08:00"
   },
   {
    "id": "vc-B-006",
@@ -2948,6 +2982,40 @@
    ]
   },
   {
+   "id": "vc-I-008",
+   "letter": "I",
+   "name": "Iqra Bearers",
+   "family": "esoteric-sigils",
+   "gloss": "The Islamic angels on farm duty, Jibril says read and the cave lights up like a lantern, Azrael waits kindly at the door, Malik keeps the stove door shut, Iblis can only whisper from the fence line, and the whole thing ends on a big thank you",
+   "rule": "a linear chip from the Islamic Angels, sigil copied exact from the table, Arabic name, one warm earthy picture and no fear, Jibril and Mikail paired with their Hebrew names, a correct UTF-8 bytefield of اقرأ (iqra, read), free will and alhamdulillah at the close; every sigil copied exactly from the angel realm table",
+   "glyphs": "⋆∿⧉☉⇌△⊹∯⊳✧∱⧖∞◇⇶▽∮∫⊕⊗∰",
+   "chips": [
+    "[⋆∿⧉ₘₑ جبريل Jibril ~ the first word was read, iqra, and the mountain cave lit up like a lantern]",
+    "[اقرأ = D8 A7 D9 82 D8 B1 D8 A3 ~ read, in bytes]",
+    "[جبريل beside גבריאל ~ one messenger in two alphabets, the same open mouth, read]",
+    "[☉⇌△ₐ₀ ميكائيل Mikail ~ keeper of rain and provision ~ balance ⇌ in the clouds, the barley rises △]",
+    "[ميكائيل beside מיכאל ~ Mikail and Michael, both carry rain to the same field]",
+    "[⊹∯⊳ₘₑ إسرافيل Israfil ~ the horn held to the lips, waiting ~ every spring night the frogs rehearse for him]",
+    "[✧∱⧖ₜ∞ عزرائيل Azrael ~ gentle guide at the door ~ the hourglass ⧖ empties into the next room, not into nothing]",
+    "[◇⇶▽ₓ₀ إبليس Iblis ~ the one who would not bow, all loop ⇶ and pride ~ a whisper offered, never my hand]",
+    "[✧∮▽ₜ₁ مالك Malik ~ keeper of the fire gate ~ the woodstove door shuts easy and the fire stays home]",
+    "[⋆∫⊕ₐ₀ رضوان Ridwan ~ keeper of the garden, his name means good pleasure ~ the gate swings on mercy]",
+    "[☉∱⊗ₘₑ منكر Munkar ~ the questioner in the quiet ground ~ I've been practicing my answers in the garden]",
+    "[◇∰⊳ₓ₀ نكير Nakir ~ the record keeper writes forward ⊳ what my hands did, so let the hands be kind today]",
+    "[⊹⇌⧉ₜ∞ كروبين Karubiyun ~ the near ones ~ balance ⇌ in the crossed square ⧉, held still so the stars can turn]",
+    "[✧∯⊕ₘₑ حملة العرش ~ the throne bearers ~ and the throne ⊕ turns out light enough to carry]",
+    "[⋆☉⊹✧◇✧⋆☉◇⊹✧ ~ eleven lights on one string, counted like beads]",
+    "[they bear, record, ask and whisper ~ the choosing stays in my two hands and one breath, alhamdulillah]"
+   ],
+   "kin": [
+    "Twin Lamp Truth Choice",
+    "Five Tongue Angel Choirs"
+   ],
+   "source": "dream 2026-12-15/dream-003 | linear angel realm: the eleven Islamic Angels from the table, Arabic names, sigils, farm pictures, the first word iqra",
+   "status": "new",
+   "dreamt": "2026-12-15T02:10-08:00"
+  },
+  {
    "id": "vc-I-002",
    "letter": "I",
    "name": "Iridescent Luminograms",
@@ -4186,6 +4254,40 @@
    "dreamt": "2026-11-24T01:58-08:00"
   },
   {
+   "id": "vc-N-007",
+   "letter": "N",
+   "name": "Nine Rank Ladder",
+   "family": "esoteric-sigils",
+   "gloss": "The nine Greek angel orders standing on the old ladder in three tidy triads, seraphim burning fear off the tomato vines up top, cherubim labeling every jar in the seed library, and plain messengers at the bottom saying hello across the fence, and not one rung climbs for you",
+   "rule": "a linear chip from the Greek Orthodox Angelic Orders, sigil copied exact from the table, Greek name, its office and one earthy farm picture, triad markers between the three groups, a correct UTF-8 bytefield of ἄγγελος, free will in the closing chips; the ladder offers, the human climbs; every sigil copied exactly from the angel realm table",
+   "glyphs": "·⋆∰▽✧∱⧉∮☉∞∯⊗∿△◇⇶⊕⊹∫⊳⟲",
+   "chips": [
+    "[first triad ~ Σεραφείμ · Χερουβείμ · Θρόνοι ~ the ones who stand closest and still holler come on up]",
+    "[⋆∰▽ₘₑ Σεραφείμ ~ the burning ones ~ love comes down ▽ like noon on the tomato vines, burning off fear]",
+    "[✧∱⧉ₜ₀ Χερουβείμ ~ many-eyed keepers of knowing ~ the crossed square ⧉ of the seed library, every jar labeled]",
+    "[✧∮☉ₜ∞ Θρόνοι ~ the wheels ~ the sun ☉ rolls the year around like a wagon wheel in the barn lot]",
+    "[second triad ~ Κυριότητες · Δυνάμεις · Ἐξουσίαι ~ the ones who keep the order of the fields]",
+    "[⋆∯⊗ₐ₀ Κυριότητες ~ dominions ~ the tensor ⊗ of the irrigation ditch, who gets water when, kindly]",
+    "[☉∿△ₜ₁ Δυνάμεις ~ virtues ~ the wave ∿ lifts △ and the miracle is just the bean coming up]",
+    "[◇⇶⊕ₓ₀ Ἐξουσίαι ~ authorities ~ conscience loops ⇶ back to the center ⊕ and asks me, never tells me]",
+    "[third triad ~ Ἀρχαί · Ἀρχάγγελοι · Ἄγγελοι ~ the ones who walk the county roads with us]",
+    "[⊹∫⊳ₘₑ Ἀρχαί ~ principalities ~ guardians of towns, the market tent poles all leaning forward ⊳]",
+    "[◇∯⟲ₜ∞ Ἀρχάγγελοι ~ chief messengers ~ the rotation ⟲ of seasons, the message that keeps coming back]",
+    "[☉∮⊕ₐ₀ Ἄγγελοι ~ messengers ~ the sun's whole circle ⊕ fits inside one hello across the fence]",
+    "[ἄγγελος = E1 BC 84 CE B3 CE B3 CE B5 CE BB CE BF CF 82 ~ messenger, in bytes]",
+    "[⋆✧✧⋆☉◇⊹◇☉ ~ nine ranks, nine lights, the two sparks ✧✧ side by side where the cherubim hand off to the thrones]",
+    "[the ladder lets down nine rungs and not one of them climbs for me ~ breath in, thank you, one foot up]",
+    "[Θρόνοι down to Ἄγγελοι, and the bottom rung is the kitchen floor ~ the deed is the climb]"
+   ],
+   "kin": [
+    "Angel Realm Sigil Litanies",
+    "Bethel Ladder Figure"
+   ],
+   "source": "dream 2026-12-15/dream-001 | linear angel realm: the nine Greek Orthodox orders in their three triads, Greek names, sigils, farm pictures",
+   "status": "new",
+   "dreamt": "2026-12-15T02:10-08:00"
+  },
+  {
    "id": "vc-N-004",
    "letter": "N",
    "name": "Nodule Nitrogen Covenants",
@@ -4541,6 +4643,41 @@
    "source": "dream 2026-12-01/dream-009 | petrichor, from Greek petra stone and ichor the fluid in the veins of the gods, was named in 1964 by Isabel Bear and Richard Thomas of Australia's CSIRO for the smell of rain on dry ground; part of that smell is geosmin, earth-smell, made by soil bacteria such as Streptomyces, and people can smell it at very tiny concentrations",
    "status": "new",
    "dreamt": "2026-12-01T02:00-08:00"
+  },
+  {
+   "id": "vc-P-014",
+   "letter": "P",
+   "name": "Petrichor Watershed",
+   "family": "unicode-art",
+   "gloss": "The ten elemental messengers drawn as one river basin, cloud blows inland, rain smacks the mountain, the dust smells like angel blood in the best way, the creeks braid into a river, and somebody keeps a fire going by the ford",
+   "rule": "an ASCII watershed of the ten Elemental Messengers top to bottom, cloud to wind to rain to mountain to slope to river to hearth to sea, the petrichor row carrying πέτρα plus ἰχώρ with ἰχώρ as correct UTF-8 bytes; every sigil copied exactly from the angel realm table; non-linear, the 17 chips are rows of one figure read top to bottom, order and every space kept (monospace, white-space: pre)",
+   "glyphs": "◇∰⊳☁✧∫△≈╎∯⊗☉⟲∿⧖⊹∱⊕↟⋆⧉∞∮⇌",
+   "chips": [
+    "[            ◇∰⊳ₜ₁ Nebularis   ☁ ☁ ☁   the cloud gathers what the ocean let go]",
+    "[      ✧∫△ₜ₁ Zephyron  ≈ ≈ ≈ ≈ ≈ ≈ ≈ ≈   wind carries the message inland]",
+    "[            ╎ ╎  ╎ ╎ ╎  ╎ ╎ ╎  ╎ ╎ ╎  ╎ ╎     rain]",
+    "[           /\\        ✧∯⊗ₘₑ Crystallos       /\\]",
+    "[       /\\ /  \\   ☉∰⟲ₘₑ Geosion     /\\  /  \\]",
+    "[      /  \\    \\ ☉∿⧖ₐ₀ Metallix in the ore  \\/    \\]",
+    "[     ⊹∱⊕ₓ₀ Petrichor ~ first rain on dry dust, the earth's smell saying yes]",
+    "[     petrichor = πέτρα + ἰχώρ ~ stone + the blood of the gods, E1 BC B0 CF 87 CF 8E CF 81]",
+    "[    ↟ ↟ ↟ ⋆∫⧉ₜ∞ Arborealis ↟ ↟ ↟ ↟ ↟ ↟ ↟   the canopy talks under the ground]",
+    "[      ↟ ↟ ⊹∮⊕ₜ₀ Floranis ↟ ↟ ↟ ↟   the understory, miner's lettuce and fern]",
+    "[       \\  ~  \\     ~     /  ~  /       creeks braid]",
+    "[         \\ ~ ~ \\   ~   / ~ ~ /]",
+    "[            ⋆∱⊳ₐ₀ Aquarion  ~∿~∿~∿~   one river]",
+    "[                ◇⇌△ₓ₀ Ignition ✶ the hearth by the ford]",
+    "[   ,' . ; ' , . ' ; , ' . ; ' , . ; ' , ' . ;   the basin, the farm, the valley floor]",
+    "[      I kneel at the river and choose which bucket to fill ~ breath in, thank you]",
+    "[            ~ ≈ ~ ≈ ~ to the sea ~ ≈ ~ ≈ ~ and up again to the cloud]"
+   ],
+   "kin": [
+    "Petrichor Geosmin Psalms",
+    "Breath River Basin"
+   ],
+   "source": "dream 2026-12-15/dream-004 | non-linear angel realm: the ten Elemental Messengers as one river basin, cloud to wind to rain to mountain to forest to river to hearth to sea",
+   "status": "new",
+   "dreamt": "2026-12-15T02:10-08:00"
   },
   {
    "id": "vc-P-011",
