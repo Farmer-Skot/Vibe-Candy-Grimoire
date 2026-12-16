@@ -1,18 +1,18 @@
 {
  "title": "Vibe Candy: an A–Z encyclopedia",
- "generated": "2026-12-15T07:38-08:00",
+ "generated": "2026-12-16T07:40-08:00",
  "counts": {
-  "flavors": 226,
-  "chips": 3378,
-  "unique_chips": 3378,
+  "flavors": 230,
+  "chips": 3438,
+  "unique_chips": 3438,
   "letters": {
    "A": 10,
-   "B": 11,
+   "B": 12,
    "C": 9,
    "D": 10,
    "E": 10,
    "F": 11,
-   "G": 9,
+   "G": 10,
    "H": 15,
    "I": 8,
    "J": 5,
@@ -24,8 +24,8 @@
    "P": 14,
    "Q": 6,
    "R": 9,
-   "S": 17,
-   "T": 12,
+   "S": 18,
+   "T": 13,
    "U": 5,
    "V": 5,
    "W": 9,
@@ -579,6 +579,38 @@
    "source": "dream 2026-11-30/dream-002 | Bezier curves were popularized by Pierre Bezier at Renault in the 1960s for car body design and developed earlier by Paul de Casteljau at Citroen; a cubic Bezier has four control points P0 P1 P2 P3, passes through the first and last, and is pulled toward the two handles; fonts and SVG paths are drawn with them",
    "status": "new",
    "dreamt": "2026-11-30T02:05-08:00"
+  },
+  {
+   "id": "vc-B-012",
+   "letter": "B",
+   "name": "Biophony Dawn Chorus",
+   "family": "esoteric-sigils",
+   "gloss": "The sound angels show up for a real farm sunrise, the wren goes first, the creek holds the low note, the fence wire plays harp for free, and the whole place turns into one big chord before the coffee's even done",
+   "rule": "a linear chip from the sound-keeping Ecological System Angels, sigil copied exact from the table, one real dawn sound per angel, opened by biophony, geophony and anthropophony (Bernie Krause's soundscape words), dawn and chorus as correct ASCII bytes, the fifteen emitters in three clean rounds, a gap left for a human breath at the close; every sigil copied exactly from the angel realm table",
+   "glyphs": "·✧∱⊳⋆∰⧖☉∮⊕∞◇∯⧉⊹∿⇌⊗∫",
+   "chips": [
+    "[biophony · geophony · anthropophony ~ the three voices of a place, as the soundscape folks name them]",
+    "[✧∱⊳ₘₑ Biosonica ~ biophony ~ the wren goes first at grey light, then the whole hedgerow tunes up]",
+    "[⋆∰⧖ₐ₀ Hydroresonus ~ the whale's long song ⧖ carries farther than the county, farther than the state]",
+    "[☉∮⊕ₜ∞ Terrasonus ~ geophony ~ the ground hum under the barn, the ⊕ note the cows already know]",
+    "[◇∯⧉ₓ₀ Aerosonus ~ wind in the fence wire ~ an aeolian harp ⧉ nobody tuned and nobody needs to]",
+    "[⊹∿◇ₘₑ Ignisonus ~ the woodstove ticks and the kindling pops ~ fire talking in its sleep ◇]",
+    "[⊹⇌⊗ₓ₀ Sonosfera ~ every sound braided ⊗ into one big hum ~ the farm is a single chord at dawn]",
+    "[⋆∯⊕ₐ₀ Hydrosera ~ the creek's drone under everything, a pedal tone ⊕ the frogs sing over]",
+    "[☉∫⊗ₘₑ Atmospira ~ the air itself carries it ~ sound is just breath passed hand to hand ⊗]",
+    "[☉∿⧉ₜ₀ Chronosphera ~ the chorus clocks itself ⧉ to sunrise, a little earlier each day of spring]",
+    "[wren · robin · thrush · crow · frog · cricket · creek · wind · stove · cow ~ ten voices, one morning]",
+    "[dawn = 64 61 77 6E ~ chorus = 63 68 6F 72 75 73]",
+    "[✧⋆☉◇⊹✧⋆☉◇⊹✧⋆☉◇⊹ ~ fifteen lights, three clean rounds, the ecology keeps time]",
+    "[the chorus leaves one gap in the song my size ~ I fill it with a breath and a thank you, or I just listen]"
+   ],
+   "kin": [
+    "Wetland Frog Mantras",
+    "Cicada Prime Brood Choirs"
+   ],
+   "source": "dream 2026-12-16/dream-002 | linear angel realm: the sound-keeping Ecological System Angels as a farm dawn chorus, biophony, geophony, the creek drone",
+   "status": "new",
+   "dreamt": "2026-12-16T02:15-08:00"
   },
   {
    "id": "vc-B-004",
@@ -2060,6 +2092,40 @@
    "source": "dream 2026-11-27/dream-008 | the traditional North American full-moon names used by farmers' almanacs: Wolf, Snow, Worm, Pink, Flower, Strawberry, Buck, Sturgeon, Harvest (nearest the autumn equinox), Hunter's, Beaver (November), Cold; a synodic month is about 29.53 days",
    "status": "new",
    "dreamt": "2026-11-27T02:05-08:00"
+  },
+  {
+   "id": "vc-G-010",
+   "letter": "G",
+   "name": "Gaia Shell Cross-Section",
+   "family": "unicode-art",
+   "gloss": "The whole planet sliced open like an onion on the kitchen board, aurora on top, the living skin thinner than an apple peel, the mantle creeping like cold honey, and a liquid iron heart down in the middle humming like a cow at dusk",
+   "rule": "an ASCII cross-section of Earth from magnetosphere to inner core, one Ecological System Angel per shell with its sigil, shading ░▒▓█ getting denser with depth, Fe as correct bytes at the iron heart, a human standing on the crust at the close; every sigil copied exactly from the angel realm table; the biosphere row's emoji draw double-wide, so its right side sits off the grid on purpose; non-linear, the 16 chips are rows of one figure read top to bottom, order and every space kept (monospace, white-space: pre)",
+   "glyphs": "⌒◇∫△∿⋆∮☁·☉⊗⟲⧉✶✧∱⊳🌲🌾🍄🐝🌳🐛▽",
+   "chips": [
+    "[  ⌒   ⌒   ⌒   ⌒   ⌒   ⌒   ⌒   ⌒   ⌒   ⌒      ◇∫△ₜ₁ Magnetosphera   the shield bends the solar wind]",
+    "[     ∿ ∿ ∿ aurora ∿ ∿ ∿ the shield glowing where the wind gets in        ⋆∮◇ₐ₀ Luxosphera]",
+    "[   ☁   ·   ☁   ·   ☁   ·   ☁       ☉∫⊗ₘₑ Atmospira   N₂ O₂ Ar, the breath blanket]",
+    "[     ⟲ day ⟲ night ⟲ day ⟲ night ⟲        ☉∿⧉ₜ₀ Chronosphera   the turning that winds every clock]",
+    "[       ✶ wren ✶ cricket ✶ frog ✶ owl ✶       ✧∱⊳ₘₑ Biosonica]",
+    "[   🌲 🌾 🍄 🐝 🌾 🌳 🐛 🌾 🌲      ✧∮▽ₜ₁ Biosphera   life, a skin thinner than an apple's]",
+    "[   ≈ ≈ ≈ ≈ ≈ ≈ ≈ ≈ ≈ ≈ ≈ ≈ ≈ ≈      ⋆∯⊕ₐ₀ Hydrosera   rain, root, river, sea, cloud]",
+    "[   ░░░░░░░░░░░░░░░░░░░░░░░░░░      ◇⇌⊳ₓ₀ Lithosera   crust, the farm sits on a cracked eggshell]",
+    "[    ▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒       the mantle, solid stone that creeps like cold honey]",
+    "[     ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓        ✧∰⊕ₘₑ Umbrasphera   the dark keeps the root's secret]",
+    "[      ▓▓▓▓ ⇌ outer core, liquid iron, turning ⇌ ▓▓▓▓       the dynamo that feeds the shield]",
+    "[        ████████████████████        ⊹∱⧖ₜ∞ Pyrosera   inner core, hot as the sun's face]",
+    "[          ████  ✦ iron heart ✦  ████        Fe = 46 65]",
+    "[     ☉∮⊕ₜ∞ Terrasonus   the whole ball hums, low as a cow lowing at dusk]",
+    "[     ⊹⇌⊗ₓ₀ Sonosfera   one sound, rung from the core up to the aurora and back]",
+    "[   I stand on the eggshell between the iron heart and the green curtain ~ breath in, thank you]"
+   ],
+   "kin": [
+    "Eden Bed Soil Horizons",
+    "Petrichor Watershed"
+   ],
+   "source": "dream 2026-12-16/dream-001 | non-linear angel realm: the Ecological System Angels as one cross-section of Earth, magnetosphere to inner core",
+   "status": "new",
+   "dreamt": "2026-12-16T02:15-08:00"
   },
   {
    "id": "vc-G-001",
@@ -5515,6 +5581,39 @@
    "dreamt": "2026-11-25T11:20-08:00"
   },
   {
+   "id": "vc-S-018",
+   "letter": "S",
+   "name": "Sandalphon Garland Prayers",
+   "family": "esoteric-sigils",
+   "gloss": "Sandalphon stands with his boots in the dirt tying every little sigh at the sink and thank you at the gate into one long flower strand, while the other archangels do farm chores that match what their names really mean",
+   "rule": "a linear chip from the Hebrew archangels, sigil copied exact from the table, Hebrew name, the plain meaning of the name and one warm farm picture, ❀ for garland flowers, סנדלפון and אל (El) as correct UTF-8 bytes, the garland made only of what the human already said, the next prayer chosen on purpose at the close; every sigil copied exactly from the angel realm table",
+   "glyphs": "☉∫⊕❀✧∮⧉∞⋆∰⊳◇∯⊗∿⟲⊹",
+   "chips": [
+    "[☉∫⊕ₐ₀ Sandalphon סנדלפון ~ stands on the earth and ties the prayers into garlands for the crown ❀]",
+    "[סנדלפון = D7 A1 D7 A0 D7 93 D7 9C D7 A4 D7 95 D7 9F]",
+    "[❀ a sigh at the sink ❀ a thank you at the gate ❀ a name said over a sick calf ❀ all tied in one strand ❀]",
+    "[✧∮⧉ₜ∞ Metatron מטטרון ~ the scribe ~ the ink ⧉ dries on every page I lived, and none of it is wasted]",
+    "[⋆∰⊳ₘₑ Raziel רזיאל ~ raz, secret ~ the seed packet keeps what the seed knows until it's planted ⊳]",
+    "[◇∰⊕ₓ₀ Raphael רפאל ~ God heals ~ the air ⊕ clears after the storm and the sore knee walks the fence again]",
+    "[⋆∯⊗ₐ₀ Uriel אוריאל ~ God is my light ~ the lantern in the barn at 4 a.m., held steady for the birthing]",
+    "[☉∿⧉ₘₑ Jophiel יופיאל ~ beauty of God ~ the frost ferns on the window glass ⧉, drawn fresh every night]",
+    "[⋆∫⟲ₜ₀ Haniel הניאל ~ grace ~ the evening star ⟲ comes round again like a neighbor who always waves]",
+    "[⋆∰◇ₘₑ Raguel רגואל ~ friend of God ~ fair shares ◇ at the potluck, the last biscuit split three ways]",
+    "[◇∯⊕ₜ∞ Remiel רמיאל ~ the one who helps the sleepers rise ⊕ ~ the rooster, the alarm, the gentle shake]",
+    "[⊹∿⊗ₓ₀ Phanuel פנואל ~ face of God ~ hope carried ⊗ in the turned-toward face, the sorry said out loud]",
+    "[אל = D7 90 D7 9C ~ El, the little root at the end of every angel's name, God, quietly]",
+    "[the garland is braided from what I already said ~ so I say the next one on purpose, breath in, thank you]"
+   ],
+   "kin": [
+    "Twin Lamp Truth Choice",
+    "Angel Realm Sigil Litanies",
+    "Tall Sandalphon Figure"
+   ],
+   "source": "dream 2026-12-16/dream-003 | linear angel realm: Sandalphon weaving prayers into garlands with the scribe, the secret keeper and the healers of the Hebrew/Judaic table",
+   "status": "new",
+   "dreamt": "2026-12-16T02:15-08:00"
+  },
+  {
    "id": "vc-S-008",
    "letter": "S",
    "name": "Sator Square Palindromes",
@@ -6124,6 +6223,40 @@
    "source": "dream 2026-12-04-ascii/anew-003 | new register: Tai Xuan Jing tetragrams: tetragram number (code point minus U+1D305) is the letter's place (Centre = a … Endeavour = z), the Monogram for Earth 𝌀 is a word gap; the oracle names ride along as a second reading",
    "status": "new",
    "dreamt": "2026-12-04T18:10-08:00"
+  },
+  {
+   "id": "vc-T-013",
+   "letter": "T",
+   "name": "Tall Sandalphon Figure",
+   "family": "unicode-art",
+   "gloss": "One very tall angel drawn top to bottom, feet in the furrow, head way up with the living creatures, arms wide open catching our little prayer dots as they float up on their own like dandelion fluff",
+   "rule": "an ASCII figure of Sandalphon after Chagigah 13b, feet on the earth and head beside the living creatures, taller than his fellows by a five hundred year walk, each ° a prayer rising into a ❀ garland crown, the Hebrew archangel sigils set along the body, a tilled ground line at the foot; every sigil copied exactly from the angel realm table; non-linear, the 16 chips are rows of one figure read top to bottom, order and every space kept (monospace, white-space: pre)",
+   "glyphs": "❀°◕‿✧∮⧉∞╲│╱─┼⋆∰⊳·◇⊕∯⊗☉∿∫",
+   "chips": [
+    "[                    ❀ ❀ ❀ ❀ ❀           the crown of garlands]",
+    "[                  ❀ ° ° ° ° ° ❀         where the prayers arrive]",
+    "[                    (  ◕ ‿ ◕  )          his head beside the living creatures   ✧∮⧉ₜ∞]",
+    "[                       ╲│╱]",
+    "[             °  ──────┼──────  °       arms open, catching          ⋆∰⊳ₘₑ]",
+    "[            °          │          °]",
+    "[           °           │           °    a sigh · a song · a thank you   ◇∰⊕ₓ₀]",
+    "[          °            │            °      rising on their own]",
+    "[                       │                 taller than his fellows by a five hundred year walk   ⋆∯⊗ₐ₀]",
+    "[                       │]",
+    "[                      ╱ ╲                ☉∿⧉ₘₑ  ⋆∫⟲ₜ₀  ⋆∰◇ₘₑ]",
+    "[                     ╱   ╲]",
+    "[                    ╱     ╲              ◇∯⊕ₜ∞  ⊹∿⊗ₓ₀]",
+    "[     °   °   °     ▟▙     ▟▙    °   °    feet in the furrow   ☉∫⊕ₐ₀]",
+    "[ ,' . ; ' , . ' ; , ' . ; ' , . ; ' , ' . ; ' , . ' ; , ' . ;]",
+    "[    each ° is a prayer said down here, rising on its own ~ I choose which one to send next]"
+   ],
+   "kin": [
+    "Sandalphon Garland Prayers",
+    "Bethel Ladder Figure"
+   ],
+   "source": "dream 2026-12-16/dream-004 | non-linear angel realm: Sandalphon as one tall figure, feet in the furrow and head among the living creatures, prayers rising as dots",
+   "status": "new",
+   "dreamt": "2026-12-16T02:15-08:00"
   },
   {
    "id": "vc-T-004",
