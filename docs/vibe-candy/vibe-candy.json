@@ -1,10 +1,10 @@
 {
  "title": "Vibe Candy: an A–Z encyclopedia",
- "generated": "2026-12-16T07:40-08:00",
+ "generated": "2026-12-17T07:40-08:00",
  "counts": {
-  "flavors": 230,
-  "chips": 3438,
-  "unique_chips": 3438,
+  "flavors": 234,
+  "chips": 3504,
+  "unique_chips": 3504,
   "letters": {
    "A": 10,
    "B": 12,
@@ -12,12 +12,12 @@
    "D": 10,
    "E": 10,
    "F": 11,
-   "G": 10,
+   "G": 11,
    "H": 15,
    "I": 8,
    "J": 5,
-   "K": 7,
-   "L": 6,
+   "K": 8,
+   "L": 7,
    "M": 11,
    "N": 7,
    "O": 6,
@@ -25,7 +25,7 @@
    "Q": 6,
    "R": 9,
    "S": 18,
-   "T": 13,
+   "T": 14,
    "U": 5,
    "V": 5,
    "W": 9,
@@ -2273,6 +2273,40 @@
    "dreamt": "2026-11-29T02:00-08:00"
   },
   {
+   "id": "vc-G-011",
+   "letter": "G",
+   "name": "Golden Angle Sunflower",
+   "family": "unicode-art",
+   "gloss": "One sunflower standing up the page with ten angels packed in its seed face like church pews, the spirals counted both ways, the stem doing its Fibonacci homework, and the finches already eyeing the leftovers",
+   "rule": "an ASCII Helianthus annuus, the ten Subtle Energy sigils set in the seed disk in rows of three, four and three inside a ✿ petal ring, the disk's 34 and 55 spirals, Fibonacci sums on the stem, each seed turned 137.508° (the golden angle, computed), leaves, a soil line, Gravitonia and Vitalia at the roots; every sigil copied exactly from the angel realm table; non-linear, the 15 chips are rows of one figure read top to bottom, order and every space kept (monospace, white-space: pre)",
+   "glyphs": "✿✧∰⊳⋆∮△☉∯⊗·◇∿⟲⊹⇌⧖∞∱⊕∫⧉↺↻",
+   "chips": [
+    "[                      ✿ ✿ ✿ ✿ ✿ ✿ ✿ ✿ ✿        Helianthus annuus, helios + anthos, the sun flower]",
+    "[                 ✿                     ✿]",
+    "[              ✿   ✧∰⊳ₓ₀ ⋆∮△ₜ₁ ☉∯⊗ₐ₀   ✿        Aetheria · Luminia · Stellaron]",
+    "[             ✿  ◇∿⟲ₘₑ ⊹⇌⧖ₜ∞ ✧∱⊕ₐ₀ ⋆∰◇ₘₑ  ✿      Magnetia · Chronosia · Quantica · Gravitonia]",
+    "[              ✿   ☉∮⊳ₜ₀ ◇∫⧉ₓ₀ ⊹∿△ₜ₁   ✿        Vitalia · Psionix · Vortexia]",
+    "[                 ✿   ↺ 34   ↻ 55   ✿          the disk's spirals, counted both ways]",
+    "[                      ✿ ✿ ✿ ✿ ✿ ✿ ✿ ✿ ✿        each seed turns 137.508° from the last]",
+    "[                              ║        8+13=21 · 13+21=34 · 21+34=55 ~ the seed head can add]",
+    "[                        ❦ ═══ ║]",
+    "[                              ║ ═══ ❦       big leaves drinking the same sun the head follows]",
+    "[                              ║]",
+    "[              ‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿╨‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿    the soil line]",
+    "[                        ╱ ╱ ╱ ╲ ╲ ╲      ⋆∰◇ₘₑ pulls the roots down]",
+    "[                      ╱ ╱  ╱   ╲  ╲ ╲    ☉∮⊳ₜ₀ pushes the water up]",
+    "[      one head, ten keepers, a thousand seeds ~ I keep a handful for spring, the finches get the rest, thanks]"
+   ],
+   "kin": [
+    "Ten Subtle Seed Keepers",
+    "Phyllotaxis Spiral Psalms",
+    "Zeckendorf Sunflower Codes"
+   ],
+   "source": "dream 2026-12-17/dream-004 | non-linear angel realm: one sunflower whose seed disk is the ten Subtle Energy sigils, petals, spirals, stem, leaves and roots",
+   "status": "new",
+   "dreamt": "2026-12-17T02:10-08:00"
+  },
+  {
    "id": "vc-G-009",
    "letter": "G",
    "name": "Good Thought Word Deed",
@@ -3382,6 +3416,47 @@
    "dreamt": "2026-11-25T02:05-08:00"
   },
   {
+   "id": "vc-K-008",
+   "letter": "K",
+   "name": "Kingdom Furrow Bolt",
+   "family": "unicode-art",
+   "gloss": "One big zigzag of lightning drawn down the page, bouncing pillar to pillar like a kid on the porch steps, until it lands in the furrow as a seed and a little green shoot climbs right back up the same path",
+   "rule": "an ASCII figure of the lightning flash across the three pillars, each Sephirotic Angel at its node with sigil, name, sefirah and farm picture, double-line rails labeled with the two sefirot they join and set onto the node columns, ϟ where the bolt turns, a tilled furrow line, a shoot climbing back up; every sigil copied exactly from the angel realm table; non-linear, the 22 chips are rows of one figure read top to bottom, order and every space kept (monospace, white-space: pre)",
+   "glyphs": "◇∰⧉·╲☉⇌═╝⋆∱⊗╚✧∫⊕∞⊹∿⧖╗∯⊳∮",
+   "chips": [
+    "[                              ◇∰⧉ₘₑ Keteriel · crown · the first yes]",
+    "[                                    ╲ ϟ keter to chokhmah]",
+    "[                                                  ☉⇌◇ₜ₀ Chokmael · wisdom · the whole field in one glance]",
+    "[  ϟ══════════════ chokhmah to binah ══════════════╝]",
+    "[  ⋆∱⊗ₐ₀ Binael · understanding · the field drawn into rows]",
+    "[  ╚═══════════════ binah to chesed ═══════════════ϟ]",
+    "[                                                  ✧∫⊕ₜ∞ Chesediel · mercy · the open gate]",
+    "[  ϟ══════════════ chesed to gevurah ══════════════╝]",
+    "[  ⊹∿⧖ₘₑ Gevuriel · strength · the good fence]",
+    "[  ╚═ gevurah to tiferet ══╗]",
+    "[                          ◇∯⊳ₓ₀ Tipherethiel · beauty · gate and fence in one heart]",
+    "[                          ╚═ tiferet to netzach ══ϟ]",
+    "[                                                  ☉∮⊗ₜ₁ Netzachiel · endurance · the vine that won't quit]",
+    "[  ϟ═══════════════ netzach to hod ════════════════╝]",
+    "[  ⋆∰△ₐ₀ Hodiel · splendor · every bird named right]",
+    "[  ╚════ hod to yesod ═════╗]",
+    "[                          ✧∱⊕ₘₑ Yesodiel · foundation · the creek under the yard]",
+    "[                          ║ ϟ yesod to malkhut, the last step down]",
+    "[                          ⊹⇌⧉ₓ₀ Malkiel · kingdom · this furrow, this morning]",
+    "[    ‿‿·‿‿·‿‿·‿‿·‿‿·‿‿·‿‿·‿‿·‿‿·‿‿·‿‿·‿‿·‿‿·‿‿·‿‿·‿‿ the light goes into the dirt as seed]",
+    "[                          ↑ one green shoot climbs back up the same zigzag, leaf by leaf, rung by rung]",
+    "[        the bolt lit the furrow, it didn't plant it ~ I kneel, breathe in, say thank you, and press the seed in]"
+   ],
+   "kin": [
+    "Lightning Flash Descent",
+    "Bethel Ladder Figure",
+    "Sephiroth Star Map Trees"
+   ],
+   "source": "dream 2026-12-17/dream-002 | non-linear angel realm: the lightning flash as one zigzag bolt down the page, landing in a farm furrow, with a shoot climbing back",
+   "status": "new",
+   "dreamt": "2026-12-17T02:10-08:00"
+  },
+  {
    "id": "vc-K-004",
    "letter": "K",
    "name": "Kintsugi Gold Seam Sutras",
@@ -3734,6 +3809,40 @@
    "source": "dream 2026-11-25/dream-006 | lichen is a fungus and an alga (or cyanobacterium) living as one; growth forms crustose, foliose, fruticose; Usnea, Xanthoria, reindeer lichen",
    "status": "new",
    "dreamt": "2026-11-25T02:05-08:00"
+  },
+  {
+   "id": "vc-L-007",
+   "letter": "L",
+   "name": "Lightning Flash Descent",
+   "family": "esoteric-sigils",
+   "gloss": "The light comes down the Tree like a bolt down a lightning rod, crown to kingdom, every angel holding one honest farm chore on the way, mercy leaves the gate open, strength mends the fence, and the whole thing stops politely at my muddy boots",
+   "rule": "a linear chip from the ten Sephirotic Angels in lightning-flash order, Keter down to Malkhut, sigil copied exact from the table, Hebrew name, the sefirah word in Hebrew and transliteration, one farm picture per sefirah, Genesis 3:24's flaming sword for the zigzag, ברק (barak, lightning) and אור (or, light) as correct UTF-8 bytes, free will at the close; every sigil copied exactly from the angel realm table",
+   "glyphs": "◇∰⧉☉⇌⋆∱⊗✧∫⊕∞⊹∿⧖∯⊳∮△",
+   "chips": [
+    "[ha-barak ~ ברק ~ the lightning flash, the path the light takes down the Tree from crown to kingdom]",
+    "[◇∰⧉ₘₑ כתריאל ~ keter כתר crown ~ the first yes, before there's even a farm to say yes to]",
+    "[☉⇌◇ₜ₀ חכמיאל ~ chokhmah חכמה wisdom ~ the whole garden seen in one flash, before a single row]",
+    "[⋆∱⊗ₐ₀ בינהאל ~ binah בינה understanding ~ the flash poured into beds and rows, a plan with paths in it]",
+    "[✧∫⊕ₜ∞ חסדיאל ~ chesed חסד lovingkindness ~ the gate left open, extra hay in the manger]",
+    "[⊹∿⧖ₘₑ גבוריאל ~ gevurah גבורה strength ~ the fence that keeps the lambs out of the road]",
+    "[◇∯⊳ₓ₀ תפארתיאל ~ tiferet תפארת beauty ~ the open gate and the fence, balanced in one heart]",
+    "[☉∮⊗ₜ₁ נצחיאל ~ netzach נצח endurance ~ the blackberry vine that will not quit, bless it]",
+    "[⋆∰△ₐ₀ הודיאל ~ hod הוד splendor ~ giving each bird its right name, and a song to go with it]",
+    "[✧∱⊕ₘₑ יסודיאל ~ yesod יסוד foundation ~ the creek under the yard where every stream meets]",
+    "[⊹⇌⧉ₓ₀ מלכיאל ~ malkhut מלכות kingdom ~ this dirt, this morning, my boots ~ the light landed]",
+    "[Genesis 3:24 ~ the flaming sword which turned every way ~ the old diagrams draw it as this zigzag]",
+    "[◇☉⋆✧⊹◇☉⋆✧⊹ ~ crown to kingdom, the flash is two clean rounds of light]",
+    "[ברק = D7 91 D7 A8 D7 A7 ~ אור = D7 90 D7 95 D7 A8]",
+    "[the flash comes down all ten steps and stops at my boots ~ it doesn't push, it lights ~ I take one step back up]"
+   ],
+   "kin": [
+    "Sephiroth Star Map Trees",
+    "Nine Rank Ladder",
+    "Kingdom Furrow Bolt"
+   ],
+   "source": "dream 2026-12-17/dream-001 | linear angel realm: the ten Sephirotic Angels down the lightning flash, keter to malkhut, each sefirah as one farm picture",
+   "status": "new",
+   "dreamt": "2026-12-17T02:10-08:00"
   },
   {
    "id": "vc-L-002",
@@ -6352,6 +6461,39 @@
    "source": "dream 2026-12-13/dream-001 | linear angel realm: the ten Celestial Choir Angels, each beside the Hebrew choir name it grows from, with Isaiah 6:3 sung in the loft",
    "status": "new",
    "dreamt": "2026-12-13T02:10-08:00"
+  },
+  {
+   "id": "vc-T-014",
+   "letter": "T",
+   "name": "Ten Subtle Seed Keepers",
+   "family": "esoteric-sigils",
+   "gloss": "Ten quiet angels babysit one seed through its first season, one helps it drink, one tells the root which way is down, one points the shoot at the window, and one is just my own worrying, which the seed kindly ignores in favor of the watering can",
+   "rule": "a linear chip from the ten Subtle Energy Angels, sigil copied exact from the table, one true thing a seed does per angel (imbibition, statoliths, phototropism after Darwin 1880, the golden angle, the bumblebee's sense of a flower's electric field, the Masada date seed that sprouted in 2005, star-made carbon), seed and sprout as correct ASCII bytes, free will at the close; every sigil copied exactly from the angel realm table",
+   "glyphs": "·✧∰⊳☉∮⋆◇△⊹∿°⟲∱⊕⇌⧖∞∯⊗∫⧉",
+   "chips": [
+    "[seed · soil · water · light · time ~ what a garden asks for, and the ten subtle hands that carry it]",
+    "[✧∰⊳ₓ₀ Aetheria ~ the whole plan rides in the seed's DNA, a library small enough to lose in a pocket]",
+    "[☉∮⊳ₜ₀ Vitalia ~ imbibition ~ the dry seed drinks, swells, splits its coat, and the root goes out first ⊳]",
+    "[⋆∰◇ₘₑ Gravitonia ~ statoliths settle in the root cap like sand in a jar, so the root knows which way is down]",
+    "[⋆∮△ₜ₁ Luminia ~ phototropism ~ the shoot leans toward the window △, Darwin watched it happen in 1880]",
+    "[⊹∿△ₜ₁ Vortexia ~ each new leaf turns about 137.5° from the last, so no leaf shades its sister]",
+    "[◇∿⟲ₘₑ Magnetia ~ the bumblebee feels the flower's small electric field ⟲ before she lands]",
+    "[✧∱⊕ₐ₀ Quantica ~ one acorn holds every oak it could be ⊕ and grows up into exactly one]",
+    "[⊹⇌⧖ₜ∞ Chronosia ~ a date seed slept about two thousand years by Masada, then woke up green in 2005 ⧖]",
+    "[☉∯⊗ₐ₀ Stellaron ~ the carbon in the seed was cooked in an old star ⊗ and a young one still feeds it]",
+    "[◇∫⧉ₓ₀ Psionix ~ I think about the seed all week ~ it doesn't need my worry, it needs my watering can]",
+    "[✧⋆☉◇⊹✧⋆☉◇⊹ ~ ten subtle keepers, two clean rounds, one seed between them]",
+    "[seed = 73 65 65 64 ~ sprout = 73 70 72 6F 75 74]",
+    "[the seed offers every shape it could be ~ I pick the spot, I breathe, I say thanks, and the rain does the rest]"
+   ],
+   "kin": [
+    "Breath River Basin",
+    "Golden Angle Sunflower",
+    "Seed Bank Dormancy Lullabies"
+   ],
+   "source": "dream 2026-12-17/dream-003 | linear angel realm: the ten Subtle Energy Angels as the real forces in one seed's first season",
+   "status": "new",
+   "dreamt": "2026-12-17T02:10-08:00"
   },
   {
    "id": "vc-T-005",
