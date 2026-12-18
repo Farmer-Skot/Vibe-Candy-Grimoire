@@ -1,14 +1,14 @@
 {
  "title": "Vibe Candy: an A–Z encyclopedia",
- "generated": "2026-12-17T07:40-08:00",
+ "generated": "2026-12-18T07:39-08:00",
  "counts": {
-  "flavors": 234,
-  "chips": 3504,
-  "unique_chips": 3504,
+  "flavors": 238,
+  "chips": 3573,
+  "unique_chips": 3573,
   "letters": {
    "A": 10,
    "B": 12,
-   "C": 9,
+   "C": 10,
    "D": 10,
    "E": 10,
    "F": 11,
@@ -20,11 +20,11 @@
    "L": 7,
    "M": 11,
    "N": 7,
-   "O": 6,
+   "O": 7,
    "P": 14,
-   "Q": 6,
+   "Q": 7,
    "R": 9,
-   "S": 18,
+   "S": 19,
    "T": 14,
    "U": 5,
    "V": 5,
@@ -1011,6 +1011,40 @@
    "source": "dream 2026-12-01/dream-002 | language models read a fixed context window of tokens; text past the edge is simply gone, and a 2023 study, Lost in the Middle, found models often use facts at the start and end of a long prompt better than facts buried in the middle",
    "status": "new",
    "dreamt": "2026-12-01T02:00-08:00"
+  },
+  {
+   "id": "vc-C-010",
+   "letter": "C",
+   "name": "Copper Quartz Altar Messengers",
+   "family": "esoteric-sigils",
+   "gloss": "A flat copper shape laid on a quartz point and slipped under a cup of clear water, with the mineral, metal, hearth and plant messengers sitting quietly beside the four Zoroastrian Yazatas while nobody bosses the water around",
+   "rule": "a linear chip pairing ten solid-world Elemental Messengers (Crystallos, Metallix, Aquarion, Geosion, Ignition, Floranis, Arborealis, Zephyron, Nebularis, Petrichor) with the four Zoroastrian Yazatas (Sraosha, Rashnu, Mithra, Vayu) around Skot's copper-on-quartz and copper-under-water practice, plus quartz and copper as correct ASCII bytes, free will at the close; every sigil copied exactly from the angel realm table",
+   "glyphs": "✧∯⊗☉∿⧖⋆∱⊳∰⟲◇⇌△⊹∮⊕∫⧉∞·",
+   "chips": [
+    "[✧∯⊗ₘₑ Crystallos ~ SiO2 quartz, six-sided prism holding winter sun without bragging]",
+    "[☉∿⧖ₐ₀ Metallix ~ copper element 29 laid flat on crystal, warm conductor of quiet intent]",
+    "[⋆∱⊳ₐ₀ Aquarion ~ clear cup of water resting on a flat copper shape, listening before I drink]",
+    "[☉∰⟲ₘₑ Geosion ~ table oak and cellar stone, keeping the whole small altar honest to gravity]",
+    "[◇⇌△ₓ₀ Ignition ~ beeswax stub at 2am, small steady flame three nights before the solstice]",
+    "[⊹∮⊕ₜ₀ Floranis ~ dried mugwort and rosemary twig beside the saucer, summer kept in a pinch]",
+    "[⋆∫⧉ₜ∞ Arborealis ~ grain of the workbench remembering sixty rings of rain and wind]",
+    "[✧∫△ₜ₁ Zephyron · ◇∰⊳ₜ₁ Nebularis ~ draft under the door, mist on the cold pane]",
+    "[⊹∱⊕ₓ₀ Petrichor ~ geosmin waiting in dry clay, ready to sing the minute December rains]",
+    "[◇∯⊕ₓ₀ سروش ~ Sraosha ~ divine hearing, the stillness that lets a small copper shape speak]",
+    "[⊹∿⊳ₘₑ رشنو ~ Rashnu ~ golden balance that weighs intention by the kindness of the next act]",
+    "[✧∫⧉ₜ₁ میثرَ ~ Mithra ~ winter-solstice sun covenant, promise that the short days turn back]",
+    "[⋆∱△ₐ₀ وَیو ~ Vayu ~ breath in the space between cup and lip, between prayer and morning chores]",
+    "[copper shape offers the pattern · quartz holds the focus · my breath and thanks choose the deed]",
+    "[quartz 71 75 61 72 74 7A · copper 63 6F 70 70 65 72 ~ crystal and metal in clean ASCII bytes]"
+   ],
+   "kin": [
+    "Petrichor Watershed",
+    "Good Thought Word Deed",
+    "Quartz Crystal Copper Hearth"
+   ],
+   "source": "dream 2026-12-18/dream-003 | linear angel realm: mineral, metal, earth, fire, and flora Elemental Messengers paired with the four Zoroastrian Yazatas and a copper-on-quartz water altar",
+   "status": "new",
+   "dreamt": "2026-12-18T02:05-08:00"
   },
   {
    "id": "vc-C-009",
@@ -4590,6 +4624,43 @@
    "dreamt": "2026-11-25T11:20-08:00"
   },
   {
+   "id": "vc-O-007",
+   "letter": "O",
+   "name": "Open Book of Raziel",
+   "family": "unicode-art",
+   "gloss": "An open folio spread under Uriel's brass lamp with Truth on the left page, Choice on the right, a double-line spine holding the halves together, and a blank bottom line waiting patiently for today's actual deed",
+   "rule": "an ASCII open book under Uriel's lamp with a double-line spine (╦ ║ ╩), Truth (אמת) and Michael on the left page, Choice (בחירה) and Helel on the right, Metatron and Raziel across the header, ten quiet virtues paired down the leaves, a hanging bookmark, and breath · gratitude · deed at the foot; every sigil copied exactly from the angel realm table; non-linear, the 18 chips are rows of one figure read top to bottom, order and every space kept (monospace, white-space: pre)",
+   "glyphs": "⋆∯⊗·─╦╱║╲│✧∮△∞⇌⧖⧉∰⊳◇∱∫⟲⊕",
+   "chips": [
+    "[                       .  *  ⋆∯⊗ₐ₀  *  .                            ]",
+    "[                     (   Uriel · lamp   )                           ]",
+    "[                       '·.  \\  |  /  .·'                            ]",
+    "[     .─────────────────────────╦─────────────────────────.          ]",
+    "[     ╱  TRUTH · אמת            ║         בחירה · CHOICE  ╲          ]",
+    "[    │  ✧∮△ₜ∞ Michael           ║             Helel ✧⇌⧖ₜ₁  │         ]",
+    "[    │  ✧∮⧉ₜ∞ Metatron · ספר    ║       רז · Raziel ⋆∰⊳ₘₑ  │         ]",
+    "[    │  ─────────────────────── ║ ───────────────────────  │         ]",
+    "[    │  ◇∱△ₓ₀ listen first      ║        warm grace ⋆∫⟲ₜ₀  │         ]",
+    "[    │  ◇∰⊕ₓ₀ mend the air      ║        fair scale ⋆∰◇ₘₑ  │         ]",
+    "[    │  ⊹∱⧖ₘₑ bring the word    ║     morning dream ✧∱⧖ₐ₀  │         ]",
+    "[    │  ◇⇶⊕ₓ₀ wipe the slate    ║        carry hope ⊹∿⊗ₓ₀  │         ]",
+    "[    │  ☉∿⧉ₘₑ margin bloom      ║       awake clear ◇∯⊕ₜ∞  │         ]",
+    "[    │                          ║                          │         ]",
+    "[    │    the page lies open    ║  the pen waits for me    │         ]",
+    "[     ╲─────────────────────────╩─────────────────────────╱          ]",
+    "[                               ║                                    ]",
+    "[                              ╲▽╱   breath · gratitude · deed       ]"
+   ],
+   "kin": [
+    "Sefer Raziel Scribe's Desk",
+    "Twin Lamp Truth Choice",
+    "Lightning Flash Descent"
+   ],
+   "source": "dream 2026-12-18/dream-002 | non-linear angel realm: an open folio under Uriel's lamp, Truth on the left page, Choice on the right, double-line spine and hanging bookmark",
+   "status": "new",
+   "dreamt": "2026-12-18T02:05-08:00"
+  },
+  {
    "id": "vc-O-001",
    "letter": "O",
    "name": "Ouroboric Lullaby Loops",
@@ -5233,6 +5304,43 @@
    "dreamt": "2026-11-25T11:20-08:00"
   },
   {
+   "id": "vc-Q-007",
+   "letter": "Q",
+   "name": "Quartz Crystal Copper Hearth",
+   "family": "unicode-art",
+   "gloss": "A six-sided quartz point stacked on a flat copper plate over a cup of clear water on an oak table, catching Mithra's winter-solstice sunbeam while Geosion holds the cellar floor steady underneath",
+   "rule": "an ASCII altar figure stacking a hexagonal SiO2 quartz point (Crystallos) on a flat copper plate (Metallix) over a cup of clear water (Aquarion) on an oak table (Arborealis) grounded in Geosion, lit by Mithra's solstice beam and attended by Sraosha, Vayu, Ignition, Rashnu, Floranis, Zephyron, and Petrichor; every sigil copied exactly from the angel realm table; non-linear, the 18 chips are rows of one figure read top to bottom, order and every space kept (monospace, white-space: pre)",
+   "glyphs": "✧∫⧉·╲╱◇∯⊕⋆∱△│⊗═╧☉∿⧖⊳⇌⊹╭─",
+   "chips": [
+    "[                         ✧∫⧉ₜ₁  Mithra · solstice beam             ]",
+    "[                              ╲                                     ]",
+    "[                    ╱╲         ╲     ◇∯⊕ₓ₀ listen              ]",
+    "[                   ╱  ╲         ╲                                   ]",
+    "[                  ╱ ✧  ╲     ⋆∱△ₐ₀ breath                          ]",
+    "[                 │  │   │  <- ✧∯⊗ₘₑ Crystallos · SiO2          ]",
+    "[                 │  │   │        hexagonal quartz point             ]",
+    "[                 │  │   │                                           ]",
+    "[           ══════╧══╧═══╧══════   ☉∿⧖ₐ₀ Metallix · flat Cu     ]",
+    "[           ╲    ~  ~  ~  ~    ╱   ⋆∱⊳ₐ₀ Aquarion · clear cup   ]",
+    "[            ╲   ~  ~  ~  ~   ╱    ◇⇌△ₓ₀ Ignition · hearth      ]",
+    "[             ╲______________╱     ⊹∿⊳ₘₑ Rashnu · true scale     ]",
+    "[        ╭────────────────────────╮                                  ]",
+    "[        │  ⋆∫⧉ₜ∞ oak table top  │   ⊹∮⊕ₜ₀ rosemary sprig    ]",
+    "[        ╰───┬────────────────┬───╯                                  ]",
+    "[            │                │    ✧∫△ₜ₁ draft · ⊹∱⊕ₓ₀ clay ]",
+    "[      ══════╧════════════════╧══════  ☉∰⟲ₘₑ Geosion · ground  ]",
+    "[            sit still · lift breath · thank the water · act         ]"
+   ],
+   "kin": [
+    "Copper Quartz Altar Messengers",
+    "Golden Angle Sunflower",
+    "Petrichor Watershed"
+   ],
+   "source": "dream 2026-12-18/dream-004 | non-linear angel realm: a hexagonal quartz crystal on a flat copper plate over a cup of water on an oak table, catching Mithra's solstice sunbeam",
+   "status": "new",
+   "dreamt": "2026-12-18T02:05-08:00"
+  },
+  {
    "id": "vc-Q-005",
    "letter": "Q",
    "name": "Quasicrystal Penrose Carols",
@@ -5847,6 +5955,43 @@
    "source": "dream 2026-11-25/dream-011 | seeds that sleep: dormancy, cold stratification, scarification, the ~2,000-year-old Judean date palm seed sprouted in 2005 (Methuselah), seed vaults",
    "status": "new",
    "dreamt": "2026-11-25T02:05-08:00"
+  },
+  {
+   "id": "vc-S-019",
+   "letter": "S",
+   "name": "Sefer Raziel Scribe's Desk",
+   "family": "esoteric-sigils",
+   "gloss": "Eighteen Hebrew scribes and watchers pull up chairs to the kitchen table around the open book of Raziel, one wipes the slate with a wet sponge, one finds my lost mittens, and Metatron writes down what I actually did instead of my big plans",
+   "rule": "a linear chip from the eighteen Hebrew/Judaic Angels gathered around Sefer Raziel, each given a kitchen-table chore with Hebrew name and exact sigil, Michael holding Truth and Helel laying down Choice while the human hand picks up the pen, plus ספר (sefer), רז (raz), and אמת (emet) as correct UTF-8 bytes; every sigil copied exactly from the angel realm table",
+   "glyphs": "✧∮⧉∞⋆∰⊳◇∱△∯▽∫⟲☉⇌⊕⊹⧖⊗∿⇶·",
+   "chips": [
+    "[sefer raziel ~ ספר רזיאל ~ the open book handed across the garden fence so nobody has to walk alone]",
+    "[✧∮⧉ₜ∞ מטטרון ~ Metatron ~ the scribe who writes down what I actually did, never what I promised]",
+    "[⋆∰⊳ₘₑ רזיאל ~ Raziel ~ keeper of secrets who leaves the margin wide and the inkpot uncapped]",
+    "[◇∱△ₓ₀ צפקיאל ~ Tzaphkiel ~ quiet watcher who listens until the noisy question softens into sense]",
+    "[✧∯▽ₘₑ קפציאל ~ Cassiel ~ keeper of tears and winter solitude, proof that grief is honest weather]",
+    "[⋆∫⟲ₜ₀ הניאל ~ Haniel ~ grace at twilight, the small laugh that loosens a clenched shoulder]",
+    "[☉⇌⊳ₐ₀ כמאל ~ Camael ~ courage that builds a clear latch on the gate without locking out the neighbor]",
+    "[◇∰⊕ₓ₀ רפאל ~ Raphael ~ fresh air through a cracked kitchen window, mending what the night bent]",
+    "[⊹∱⧖ₘₑ גבריאל ~ Gabriel ~ rain-messenger at the porch step, bringing good news before the kettle boils]",
+    "[⋆∯⊗ₐ₀ אוריאל ~ Uriel ~ brass desk lamp in December, warm enough to read small handwriting by]",
+    "[☉∿⧉ₘₑ יופיאל ~ Jophiel ~ beauty in the margins, the stray doodle that turns a chore into a psalm]",
+    "[◇⇶⊕ₓ₀ צדקיאל ~ Zadkiel ~ mercy with a wet sponge, wiping the slate so tomorrow gets clean chalk]",
+    "[⊹∫⊳ₜ₁ חמואל ~ Chamuel ~ finder of lost keys, lost mittens, and the gentler tone I almost forgot]",
+    "[✧∱⧖ₐ₀ ירמיאל ~ Jeremiel ~ early-morning dream journal, pen scratching fast before the vision thins]",
+    "[⋆∰◇ₘₑ רגואל ~ Raguel ~ fair measure on the scale, checking both pans before anyone speaks]",
+    "[◇∯⊕ₜ∞ רמיאל ~ Remiel · ⊹∿⊗ₓ₀ פנואל ~ waking up clear and carrying hope in both pockets]",
+    "[✧∮△ₜ∞ מיכאל holds Truth · ✧⇌⧖ₜ₁ הילל lays down Choice · the human hand picks up the pen]",
+    "[ספר sefer D7 A1 D7 A4 D7 A8 · רז raz D7 A8 D7 96 · אמת emet D7 90 D7 9E D7 AA ~ book, secret, truth]"
+   ],
+   "kin": [
+    "Twin Lamp Truth Choice",
+    "Sandalphon Garland Prayers",
+    "Open Book of Raziel"
+   ],
+   "source": "dream 2026-12-18/dream-001 | linear angel realm: the Hebrew/Judaic scribes, watchers, and dream-keepers gathered around Sefer Raziel, with Michael and Helel holding Truth and Choice",
+   "status": "new",
+   "dreamt": "2026-12-18T02:05-08:00"
   },
   {
    "id": "vc-S-014",
