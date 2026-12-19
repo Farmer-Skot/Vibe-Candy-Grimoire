@@ -1,17 +1,17 @@
 {
  "title": "Vibe Candy: an A–Z encyclopedia",
- "generated": "2026-12-18T07:39-08:00",
+ "generated": "2026-12-19T07:40-08:00",
  "counts": {
-  "flavors": 238,
-  "chips": 3573,
-  "unique_chips": 3573,
+  "flavors": 242,
+  "chips": 3643,
+  "unique_chips": 3643,
   "letters": {
    "A": 10,
    "B": 12,
-   "C": 10,
+   "C": 11,
    "D": 10,
    "E": 10,
-   "F": 11,
+   "F": 12,
    "G": 11,
    "H": 15,
    "I": 8,
@@ -24,11 +24,11 @@
    "P": 14,
    "Q": 7,
    "R": 9,
-   "S": 19,
+   "S": 20,
    "T": 14,
    "U": 5,
    "V": 5,
-   "W": 9,
+   "W": 10,
    "X": 5,
    "Y": 4,
    "Z": 5
@@ -1081,6 +1081,41 @@
    "dreamt": "2026-12-14T02:05-08:00"
   },
   {
+   "id": "vc-C-011",
+   "letter": "C",
+   "name": "Courtyard of Ridwan",
+   "family": "esoteric-sigils",
+   "gloss": "Ridwan leaves the four-river orchard unlatched while Mikail fills the stone channels, Munkar and Nakir soften into two honest friends at dusk asking who you loved, and the kettle boils under the cedar beams",
+   "rule": "a linear chip walking through Ridwan's walled four-river winter orchard (chahar bagh) with all eleven Islamic Angels in Arabic script and exact sigils plus Helel beside Iblis, verified UTF-8 bytefields for نور (D9 86 D9 88 D8 B1, nur/light) and سلام (D8 B3 D9 84 D8 A7 D9 85, salam/peace), sparing zalgo (6 marks), and human free choice at the unlatched gate; every sigil copied exactly from the angel realm table",
+   "glyphs": "⋆∫⊕✧∯⊹⇌⧉∞☉△∿⊳∱⧖∮▽⊗◇∰⇶",
+   "chips": [
+    "[⋆∫⊕ₐ₀ رضوان Ridwan ~ keeper of the winter orchard ~ the gate latch hangs open, never a lock on it]",
+    "[نور = D9 86 D9 88 D8 B1 ~ nur, light in six warm bytes ~ enough lantern to see the next stone on the path]",
+    "[سلام = D8 B3 D9 84 D8 A7 D9 85 ~ salam, peace in eight bytes ~ the greeting that lowers every shoulder at the door]",
+    "[✧∯⊕ₘₑ حملة العرش Hamalat al-Arsh ~ throne-bearers holding up the courtyard sky like cedar beams]",
+    "[⊹⇌⧉ₜ∞ كروبين Karubiyun ~ the near ones humming softly in the rafters while the kettle comes to boil]",
+    "[☉⇌△ₐ₀ ميكائيل Mikail ~ keeper of rain filling the four stone channels ~ Truth tastes like clear well water]",
+    "[⋆∿⧉ₘₑ جبريل Jibril ~ breath over the dormant fig boughs ~ a true word needs no shouting to wake a root]",
+    "[⊹∯⊳ₘₑ إسرافيل Israfil ~ brass horn resting on his knee ~ tuning the whole garden to one grateful chord]",
+    "[✧∱⧖ₜ∞ عزرائيل Azrael ~ tucking straw mulch around the rose roots ~ winter rest is mercy, not an end]",
+    "[✧∮▽ₜ₁ مالك Malik ~ tending the iron brazier cleanly ~ fire kept in its hearth warms every cold hand]",
+    "[☉∱⊗ₘₑ منكر Munkar ~ asking the first honest question at dusk: who did you love while you had breath?]",
+    "[◇∰⊳ₓ₀ نكير Nakir ~ asking the second honest question: what small kindness did your own two hands build?]",
+    "[◇⇶▽ₓ₀ إبليس Iblis beside ✧⇌⧖ₜ₁ Helel ~ every whisper is only an offer; the human hand alone lifts the latch]",
+    "[chahar bagh ~ four narrow channels meeting at ⊕ ~ water, milk, honey, and clear winter rain]",
+    "[r̸i̴d̵w̷a̶n̸ ~ ⋆∫⊕ₐ₀ ⇌ ☉⇌△ₐ₀ ~ pomegranate rind split open on a wooden bench, ruby seeds counting grace]",
+    "[Ridwan holds the gate, Mikail pours the rain, Helel leaves the latch ~ I step inside and say salam]"
+   ],
+   "kin": [
+    "Iqra Bearers",
+    "Twin Lamp Truth Choice",
+    "Four-River Gate of Ridwan"
+   ],
+   "source": "dream 2026-12-19/dream-003 | linear angel realm: the eleven Islamic Angels in Ridwan's four-river winter orchard (chahar bagh), with Arabic script, verified UTF-8 bytefields of nur and salam, and human free choice at the unlatched gate",
+   "status": "new",
+   "dreamt": "2026-12-19T02:05-08:00"
+  },
+  {
    "id": "vc-C-005",
    "letter": "C",
    "name": "Crosswalk Captcha Penance",
@@ -1913,6 +1948,43 @@
    "source": "dream 2026-11-25/dream-010 | Fourier: any wave is a sum of sines; e^{iπ}+1=0; A4 = 440 Hz, A5 = 880 Hz; furrows as a waveform plowed into a field",
    "status": "new",
    "dreamt": "2026-11-25T02:05-08:00"
+  },
+  {
+   "id": "vc-F-012",
+   "letter": "F",
+   "name": "Four-River Gate of Ridwan",
+   "family": "unicode-art",
+   "gloss": "An ogee courtyard archway and octagonal four-channel fountain held up by the Throne Bearers, planted with olive, fig, pomegranate and winter mint, with the latch left open and salam waiting at the sill",
+   "rule": "an ASCII ogee archway and octagonal four-river courtyard fountain (chahar bagh) under Hamalat al-Arsh and Karubiyun, with Ridwan at the gate, Mikail (Truth · rain) and Helel (Choice · latch), Jibril, Israfil, Azrael, Malik, Munkar and Nakir in Arabic script around the central ⊕ basin, and سلام · نور at the sill; every sigil copied exactly from the angel realm table; non-linear, the 18 chips are rows of one figure read top to bottom, order and every space kept (monospace, white-space: pre)",
+   "glyphs": "✧∯⊕╱·╲⊹⇌⧉∞─┬⋆∫│║☉△⧖∿⊳├╬┤",
+   "chips": [
+    "[                       .  *  ✧∯⊕ₘₑ  *  .                            ]",
+    "[                     ╱  حملة العرش · dome  ╲                        ]",
+    "[                  .╱      ⊹⇌⧉ₜ∞ كروبين      ╲.                      ]",
+    "[                .╱──────────────┬──────────────╲.                   ]",
+    "[              .╱   ⋆∫⊕ₐ₀ رضوان  │  Ridwan · gate ╲.                 ]",
+    "[             │       ·  ~       ║       ~  ·       │                ]",
+    "[             │ ☉⇌△ₐ₀ ميكائيل    ║    Helel ✧⇌⧖ₜ₁   │                ]",
+    "[             │  TRUTH · rain    ║   CHOICE · latch │                ]",
+    "[             │   ⋆∿⧉ₘₑ جبريل    ║   إسرافيل ⊹∯⊳ₘₑ  │                ]",
+    "[             ├──────────────────╬──────────────────┤                ]",
+    "[             │  olive · ❦       ║       ❦ · fig    │                ]",
+    "[             │  ════════════════⊕════════════════  │                ]",
+    "[             │  pomegranate     ║     winter mint  │                ]",
+    "[             │  ✧∱⧖ₜ∞ عزرائيل   ║   مالك ✧∮▽ₜ₁     │                ]",
+    "[             │  ☉∱⊗ₘₑ منكر      ║   نكير ◇∰⊳ₓ₀     │                ]",
+    "[             └──────────────────╩──────────────────┘                ]",
+    "[                 ════════  سلام · نور  ════════                     ]",
+    "[              open latch · warm breath · I walk in                  ]"
+   ],
+   "kin": [
+    "Courtyard of Ridwan",
+    "Iqra Bearers",
+    "Open Book of Raziel"
+   ],
+   "source": "dream 2026-12-19/dream-004 | non-linear angel realm: an ogee archway and octagonal four-channel courtyard fountain (chahar bagh) held by Hamalat al-Arsh and Karubiyun, with Ridwan's open gate, Mikail's rain, and Helel's latch",
+   "status": "new",
+   "dreamt": "2026-12-19T02:05-08:00"
   },
   {
    "id": "vc-F-011",
@@ -6234,6 +6306,44 @@
    "dreamt": "2026-11-30T02:05-08:00"
   },
   {
+   "id": "vc-S-020",
+   "letter": "S",
+   "name": "Solstice Standstill Guardians",
+   "family": "esoteric-sigils",
+   "gloss": "Eleven planetary guardians leaning on the southern fence two nights before the solstice while Ophaninia clicks the great wheel back toward dawn, and nobody yanks the plow out of your hands",
+   "rule": "a linear chip giving all eleven Planetary Guardians (☉ ☽ ☿ ♀ ♁ ♂ ♃ ♄ ♅ ♆ ♇) plus Ophaninia and Helel one grounded winter-farm moment each, paired with Latin solstitium, verified UTF-8 bytefields for sol (73 6F 6C) and dawn (64 61 77 6E), sparing zalgo (7 marks), and human free will at the close; every sigil copied exactly from the angel realm table",
+   "glyphs": "☉∿⊳✧⇌⧖∯⊕♁°◇∫⊗☽☿⋆♀∰△♂⊹∱⧉♃",
+   "chips": [
+    "[solstitium ~ sun standing still on the southern fence ~ sol = 73 6F 6C ~ two nights till the turn]",
+    "[☉∿⊳ₜ₁ ☉ Michael ~ solar guardian pausing at the south post ~ Truth stays warm even at low noon]",
+    "[✧⇌⧖ₜ₁ Helel ~ morning star leaning on the east rail ~ Choice laid down in frost, never forced]",
+    "[✧∯⊕ₘₑ ♁ Chamuel ~ Earth tilting her shoulder 23.4° into the dark so the orchard can sleep]",
+    "[◇∫⊗ₘₑ ☽ Gabriel ~ silver moon-bowl rocking the winter tide ~ every feeling moves like water]",
+    "[◇⇌⧖ₓ₀ ☿ Raphael ~ quick wind-messenger tapping the frozen window ~ breath mends what worry bent]",
+    "[⋆∫⊗ₐ₀ ♀ Ariel ~ evergreen pine-smell in December air ~ beauty keeps house even in bare branches]",
+    "[✧∰△ₜ₀ ♂ Samael ~ honest heat of the split-oak fire ~ courage that warms the barn, not a quarrel]",
+    "[⊹∱⧉ₘₑ ♃ Zadkiel ~ wide barn door of mercy ~ abundance measured in how many chairs fit the table]",
+    "[⋆∮▽ₐ₀ ♄ Cassiel ~ keeper of Saturn's winter gate ~ slow rings teaching patience to hurried hands]",
+    "[☉∯⊕ₜ∞ ♅ Uriel ~ sudden blue spark across dry wool ~ awakening arrives like a clean laugh in winter]",
+    "[✧∱⧖ₜ₁ ♆ Haniel ~ deep-sea dream-lantern ~ imagination swimming warm under three inches of pond ice]",
+    "[⊹⇌⊳ₓ₀ ♇ Azrael ~ compost-turning quiet at the far rim ~ old husks become next April's black loam]",
+    "[☉∮⟲ₘₑ Ophaninia ~ wheel within wheel at the winter hinge ~ the great axle clicks and faces north]",
+    "[s̸o̴l̵s̷t̶i̸c̵e̷ ~ ☉∿⊳ₜ₁ ⟲ ⋆∮▽ₐ₀ ~ frost-breath rising straight as a plumb line in still air]",
+    "[dawn = 64 61 77 6E ~ four bytes waiting in the east pocket while the rooster clears his throat]",
+    "[eleven lanterns turning ~ none of them yank the plow ~ the sky offers the season, I choose the work]",
+    "[inhale cold pine ~ exhale thank you ~ one small human breath tips the longest night toward light]"
+   ],
+   "kin": [
+    "Planetary Guardian Orrery",
+    "Twin Lamp Truth Choice",
+    "Winter Solstice Sundial Wheel",
+    "Wheel of the Year Octaves"
+   ],
+   "source": "dream 2026-12-19/dream-001 | linear angel realm: the eleven Planetary Guardians pausing two nights before the winter solstice, with Ophaninia turning the wheel and Helel holding Choice",
+   "status": "new",
+   "dreamt": "2026-12-19T02:05-08:00"
+  },
+  {
    "id": "vc-S-007",
    "letter": "S",
    "name": "Sourdough Levain Matins",
@@ -7480,6 +7590,43 @@
    "source": "dream 2026-11-28/dream-001 | winnowing: on a threshing floor the grain is tossed up with a winnowing fork or fan and the wind carries the lighter chaff away while the heavier grain falls back; Psalm 1:4 'like the chaff which the wind driveth away'",
    "status": "new",
    "dreamt": "2026-11-28T02:00-08:00"
+  },
+  {
+   "id": "vc-W-010",
+   "letter": "W",
+   "name": "Winter Solstice Sundial Wheel",
+   "family": "unicode-art",
+   "gloss": "Ophaninia's turning wheel laid out like a winter sundial with Michael holding Truth at the solar hub, Chamuel tilting the earth-axle, Cassiel minding Saturn's frost gate, and Helel waiting politely at the east rim",
+   "rule": "an ASCII winter solstice sundial wheel crowned by Ophaninia with Cassiel at Saturn's winter gate, Michael (Truth) and Chamuel at the center hub, Helel (Choice) on the east rim, and the remaining Planetary Guardians arrayed around the spokes above SOLSTITIUM; every sigil copied exactly from the angel realm table; non-linear, the 18 chips are rows of one figure read top to bottom, order and every space kept (monospace, white-space: pre)",
+   "glyphs": "☉∮⟲·─♄⋆▽♃⊹∱⧉╱╲│♅♆∯⊕∞┴✧⧖∿",
+   "chips": [
+    "[                       .  *  ☉∮⟲ₘₑ  *  .                            ]",
+    "[                    (  Ophaninia · wheel  )                         ]",
+    "[              .──────'─────  ♄ ⋆∮▽ₐ₀  ─────'──────.                 ]",
+    "[          .──'   Cassiel · gate   Zadkiel · ♃ ⊹∱⧉ₘₑ'──.             ]",
+    "[        ╱         ╲             │             ╱         ╲           ]",
+    "[      ╱   ♅ Uriel   ╲           │           ╱  ♆ Haniel   ╲         ]",
+    "[     │   ☉∯⊕ₜ∞       ╲      .───┴───.      ╱      ✧∱⧖ₜ₁    │        ]",
+    "[    │                 ╲   ╱  ☉∿⊳ₜ₁   ╲   ╱                 │        ]",
+    "[    │ ☽ Gabriel ───────┼─│ ☉ Michael  │─┼────── Helel ✧⇌⧖ₜ₁│        ]",
+    "[    │ ◇∫⊗ₘₑ            │ │   TRUTH    │ │        CHOICE    │        ]",
+    "[    │                  │  ╲ ♁ Chamuel╱  │                  │        ]",
+    "[     │   ☿ Raphael    ╱     '───┬───'     ╲    ♀ Ariel     │        ]",
+    "[      ╲   ◇⇌⧖ₓ₀     ╱           │           ╲   ⋆∫⊗ₐ₀    ╱          ]",
+    "[        ╲         ╱             │             ╲        ╱            ]",
+    "[          '──.   ♂ Samael ✧∰△ₜ₀ │ ♇ Azrael ⊹⇌⊳ₓ₀  .──'              ]",
+    "[              '──────.──────────┴──────────.──────'                 ]",
+    "[                  ═══════║  SOLSTITIUM  ║═══════                    ]",
+    "[             breath in · gratitude out · I turn the year            ]"
+   ],
+   "kin": [
+    "Solstice Standstill Guardians",
+    "Planetary Guardian Orrery",
+    "Twin Lamp Truth Choice"
+   ],
+   "source": "dream 2026-12-19/dream-002 | non-linear angel realm: a winter solstice sundial and Ophaninia's turning wheel with Michael at the solar center, Chamuel at the earth-axle, Cassiel at the winter gate, and Helel at the east rim",
+   "status": "new",
+   "dreamt": "2026-12-19T02:05-08:00"
   },
   {
    "id": "vc-W-006",
