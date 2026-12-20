@@ -1,12 +1,12 @@
 {
  "title": "Vibe Candy: an A–Z encyclopedia",
- "generated": "2026-12-19T07:40-08:00",
+ "generated": "2026-12-20T07:38-08:00",
  "counts": {
-  "flavors": 242,
-  "chips": 3643,
-  "unique_chips": 3643,
+  "flavors": 246,
+  "chips": 3713,
+  "unique_chips": 3713,
   "letters": {
-   "A": 10,
+   "A": 11,
    "B": 12,
    "C": 11,
    "D": 10,
@@ -24,13 +24,13 @@
    "P": 14,
    "Q": 7,
    "R": 9,
-   "S": 20,
+   "S": 21,
    "T": 14,
    "U": 5,
-   "V": 5,
+   "V": 6,
    "W": 10,
    "X": 5,
-   "Y": 4,
+   "Y": 5,
    "Z": 5
   }
  },
@@ -294,6 +294,43 @@
    "source": "dream 2026-12-11-angels/dream-003 | non-linear angel realm: the forest without emerging as text art, canopy and roots woven from the Ecological System Angels and Elemental Messengers",
    "status": "new",
    "dreamt": "2026-12-11T11:45-08:00"
+  },
+  {
+   "id": "vc-A-011",
+   "letter": "A",
+   "name": "Atashkadeh Solstice Fire Bowl",
+   "family": "unicode-art",
+   "gloss": "A bronze Zoroastrian fire chalice burning straight through the longest night under Mithra's dawn star and Asha's flame, with Michael and Helel flanking the embers and Spenta Armaiti warming the ruby seeds below",
+   "rule": "an ASCII bronze Zoroastrian fire-altar chalice (atashkadeh) crowned by Mithra's dawn star and Asha Vahishta's flame, with the Amesha Spenta, Vohu Manah, Haurvatat, Ameretat, Khshathra Vairya and Sraosha around the bowl, Michael (TRUTH) and Helel (CHOICE) flanking the embers, and Spenta Armaiti holding the living winter earth below; every sigil copied exactly from the angel realm table; non-linear, the 18 chips are rows of one figure read top to bottom, order and every space kept (monospace, white-space: pre)",
+   "glyphs": "✧∫⧉·▲│◇⇶△⋆∮☉∿⊳─┴∰⧖☼⟲∞⊹⊗⇌",
+   "chips": [
+    "[                       .  *  ✧∫⧉ₜ₁  *  .                              ]",
+    "[                      (  Mithra · dawn  )                             ]",
+    "[                            .  ▲  .                                   ]",
+    "[                          .  /│\\  .                                   ]",
+    "[                     ◇⇶△ₜ₁  ( ▲ )  Asha Vahishta                      ]",
+    "[                     ⋆∮◇ₜ₀   \\│/   ☉∿⊳ₐ₀                              ]",
+    "[                 Amesha Spenta│Vohu Manah                             ]",
+    "[         .────────────────────┴────────────────────.                  ]",
+    "[        /  ⋆∰⧖ₐ₀ Haurvatat  · ☼ ·  Ameretat ☉∮⟲ₜ∞  \\                  ]",
+    "[       │   ⊹∫⊗ₓ₀  Khshathra Vairya · warm embers    │                 ]",
+    "[   ✧∮△ₜ∞\\    *   *   *   ATASHKADEH   *   *   *    /✧⇌⧖ₜ₁             ]",
+    "[   TRUTH '────────────────────────────────────────' CHOICE            ]",
+    "[   Michael             \\   ◇∯⊕ₓ₀   /                Helel             ]",
+    "[                        │ Sraosha │                                   ]",
+    "[                    .───┴─────────┴───.                               ]",
+    "[               ═════╩  ✧∱⊕ₘₑ Armaiti  ╩═════                          ]",
+    "[          ~~~ living winter earth · ruby seed ~~~                     ]",
+    "[       humata · hukhta · hvarshta · breath in · I choose              ]"
+   ],
+   "kin": [
+    "Yalda Night Amesha Spenta",
+    "Good Thought Word Deed",
+    "Twin Lamp Truth Choice"
+   ],
+   "source": "dream 2026-12-20/dream-002 | non-linear angel realm: a Zoroastrian solstice fire-altar chalice (atashkadeh) burning through Shab-e Yalda with Asha Vahishta's flame, Mithra's dawn star, the Amesha Spenta, Michael (Truth), and Helel (Choice)",
+   "status": "new",
+   "dreamt": "2026-12-20T02:05-08:00"
   },
   {
    "id": "vc-A-007",
@@ -6306,6 +6343,41 @@
    "dreamt": "2026-11-30T02:05-08:00"
   },
   {
+   "id": "vc-S-021",
+   "letter": "S",
+   "name": "Solstice Eve Star Watchers",
+   "family": "esoteric-sigils",
+   "gloss": "Ten Star System Angels keeping watch over the frost-bright solstice-eve fence from Sirius and Orion's belt to the north-star nail of Polaris, pointing gently while your own boots still choose the road",
+   "rule": "a linear chip walking through all ten Star System Angels (Metatrona Sirius, Raziel Orion, Seraphiel Pleiades, Tzadkiel Aldebaran, Michael Regulus, Raphael Polaris, Uriel Arcturus, Haniel Spica, Jophiel Vega, Gabriel Antares) plus Helel on the clear winter sky of Solstice Eve, with verified UTF-8 bytefields for star (73 74 61 72) and lux (6C 75 78), and human free will at the close; every sigil copied exactly from the angel realm table",
+   "glyphs": "⋆∰⊕☉∮◇∯⧉∱⊳✧⇌⊗∞⧖⊹∫△∿",
+   "chips": [
+    "[solstice eve sky ~ frost on the fence rail ~ star = 73 74 61 72 ~ ten bright lanterns overhead]",
+    "[⋆∰⊕ₐ₀ Metatrona Sirius ~ winter's brightest blue-white spark rising above the southeast pines]",
+    "[☉∮◇ₘₑ Raziel Orion ~ three belt stars striding across the south ridge ~ mystery made friendly]",
+    "[◇∯⧉ₜ₀ Seraphiel Pleiades ~ seven little winter lanterns clustered above the barn roof in quiet chorus]",
+    "[⋆∱⊳ₘₑ Tzadkiel Aldebaran ~ warm amber eye following the sisters ~ balance held without harshness]",
+    "[✧⇌⊗ₜ∞ Michael Regulus ~ lion-heart Truth lifting past midnight ~ steady courage for the turning year]",
+    "[✧⇌⧖ₜ₁ Helel ~ morning star waiting below the eastern treeline ~ Choice set gently beside the frost]",
+    "[◇⇌⊕ₜ₁ Raphael Polaris ~ north star nail pinning the whole winter dome so a tired walker knows home]",
+    "[⊹∫△ₓ₀ Uriel Arcturus ~ bear-watcher warming his hands under the northeast hill, guarding the orchard]",
+    "[⊹∿◇ₓ₀ Haniel Spica ~ wheat-ear star tucked below the horizon, dreaming next July's golden grain]",
+    "[✧∮⊳ₘₑ Jophiel Vega ~ bright lyre dipping low in the west ~ beauty folding its wings like a songbird]",
+    "[☉∰⧖ₐ₀ Gabriel Antares ~ red heart of summer resting deep beneath our boots ~ feeling never freezes]",
+    "[lux = 6C 75 78 ~ starlight takes centuries to cross the dark just to greet two upturned eyes]",
+    "[no star commands a human step ~ constellations only point, and my own feet choose the path]",
+    "[warm breath pluming into the December air ~ thank you for the clear sky ~ thank you for the dark]",
+    "[⋆∰⊕ₐ₀ ✧⇌⊗ₜ∞ ✧⇌⧖ₜ₁ ◇⇌⊕ₜ₁ ~ ten stars on watch, one human heart awake beneath the north nail]"
+   ],
+   "kin": [
+    "Star Angel Planisphere",
+    "Twin Lamp Truth Choice",
+    "Solstice Standstill Guardians"
+   ],
+   "source": "dream 2026-12-20/dream-003 | linear angel realm: the ten Star System Angels keeping watch on the clear winter sky of Solstice Eve (Dec 20), paired with Helel (Morning Star / Choice) and Michael Regulus (Truth)",
+   "status": "new",
+   "dreamt": "2026-12-20T02:05-08:00"
+  },
+  {
    "id": "vc-S-020",
    "letter": "S",
    "name": "Solstice Standstill Guardians",
@@ -7194,6 +7266,43 @@
    ]
   },
   {
+   "id": "vc-V-006",
+   "letter": "V",
+   "name": "Vacuumia Cosmic Breath Bowl",
+   "family": "unicode-art",
+   "gloss": "The quiet zero-point singing bowl of Vacuumia under Infinitia and Omnipresentia, where Entropica composts the old year and Negenica coils the new while Truth and Choice sit easy on the rim",
+   "rule": "an ASCII cosmic singing bowl for all ten Cosmic Function Angels around the quiet zero-point core of Vacuumia, crowned by Infinitia, Omnipresentia, Radiatia and Creationis, flanked by Michael (TRUTH) and Helel (CHOICE), with Entropica composting the old year and Negenica coiling the new above Gravitatia, Evolutia and Conscientis and Skot's own closing line (\"these are all beings with potential of attention\"); every sigil copied exactly from the angel realm table; non-linear, the 18 chips are rows of one figure read top to bottom, order and every space kept (monospace, white-space: pre)",
+   "glyphs": "⋆∫⧉─✧∰⊗∮◇·☉∿⊳╱╲│△∞⇌⧖∱⊹⊕┬",
+   "chips": [
+    "[                  .  *  ⋆∫⧉ₐ₀  Infinitia  *  .                         ]",
+    "[             .─────  ✧∰⊗ₜ₁  Omnipresentia  ─────.                      ]",
+    "[          .─'     ⋆∮◇ₐ₀ Radiatia · ☉∿⊳ₜ₀ Creationis '─.                ]",
+    "[        ╱                                               ╲              ]",
+    "[       │   ✧∮△ₜ∞ Michael              Helel ✧⇌⧖ₜ₁        │             ]",
+    "[       │      TRUTH         .───.         CHOICE         │             ]",
+    "[       │                  ╱  ~~~  ╲                      │             ]",
+    "[       │  ◇∰△ₓ₀ Entropica│ ☉∱⊗ₜ₁  │Negenica ⊹⇌⊕ₘₑ        │             ]",
+    "[       │  (compost old)  │Vacuumia│ (coil the new)       │             ]",
+    "[       │                  ╲ quiet ╱                      │             ]",
+    "[        ╲                  '──┬──'                      ╱              ]",
+    "[          '─.                 │                      .─'               ]",
+    "[             '──────.   ✧∯⧖ₜ∞ Gravitatia    .──────'                   ]",
+    "[                     ╲        │            ╱                           ]",
+    "[                 ◇∫⧉ₘₑ Evolutia · Conscientis ⊹∱⊕ₓ₀                    ]",
+    "[               ═══════════════╩═══════════════                         ]",
+    "[           these are all beings with potential of attention            ]",
+    "[           breath in · gratitude out · I choose the spark              ]"
+   ],
+   "kin": [
+    "Cosmic Breath Ten",
+    "Twin Lamp Truth Choice",
+    "Atashkadeh Solstice Fire Bowl"
+   ],
+   "source": "dream 2026-12-20/dream-004 | non-linear angel realm: the ten Cosmic Function Angels shaped as a quiet solstice zero-point singing bowl around Vacuumia, with Entropica composting the old year, Negenica coiling the new, and Michael (Truth) and Helel (Choice) at the rim",
+   "status": "new",
+   "dreamt": "2026-12-20T02:05-08:00"
+  },
+  {
    "id": "vc-V-002",
    "letter": "V",
    "name": "Verdigris Patina Hymns",
@@ -7854,6 +7963,44 @@
    "source": "dream 2026-11-29/dream-013 | Ips typographus, the European spruce bark beetle, is named 'the typographer' because its galleries under the bark look like writing: a mother beetle cuts a long maternal gallery and the larvae chew side galleries outward; xylophage means wood-eater",
    "status": "new",
    "dreamt": "2026-11-29T02:00-08:00"
+  },
+  {
+   "id": "vc-Y-005",
+   "letter": "Y",
+   "name": "Yalda Night Amesha Spenta",
+   "family": "esoteric-sigils",
+   "gloss": "The seven Bounteous Immortals pull chairs up to the Shab-e Yalda hearth over pomegranates and stoneware cups of well-water while Asha keeps the oak embers honest and Helel sets Choice down with open palms",
+   "rule": "a linear chip gathering all seven Zoroastrian Amesha Spenta plus Mithra, Sraosha, Rashnu, Vayu, Michael (Truth) and Helel (Choice) around a Shab-e Yalda winter solstice eve hearth in Persian script and exact sigils, with verified UTF-8 bytefields for یلدا (DB 8C D9 84 D8 AF D8 A7), اشا (D8 A7 D8 B4 D8 A7) and آتش (D8 A2 D8 AA D8 B4), the Avestan threefold compass (humata · hukhta · hvarshta), and human free choice at the close; every sigil copied exactly from the angel realm table",
+   "glyphs": "⋆∮◇☉∿⊳⇶△✧∞⇌⧖⊹∫⊗∱⊕∰⟲∯⧉·",
+   "chips": [
+    "[shab-e yalda ~ longest night before the turn ~ یلدا = DB 8C D9 84 D8 AF D8 A7 ~ lamp lit, bowl of pomegranates]",
+    "[⋆∮◇ₜ₀ اَمِشاسپَندان Amesha Spenta ~ seven bounteous immortals pulling chairs up to the winter hearth]",
+    "[☉∿⊳ₐ₀ وهومن Vohu Manah ~ good mind clearing the frost off the windowpane before a single word is spoken]",
+    "[◇⇶△ₜ₁ اَشا وَهیشتا Asha Vahishta ~ best truth burning steady in the hearth ~ اشا = D8 A7 D8 B4 D8 A7]",
+    "[✧∮△ₜ∞ Michael ~ Truth standing shoulder to shoulder with Asha ~ warm light that never needs to shout]",
+    "[✧⇌⧖ₜ₁ Helel ~ morning star setting a crimson pomegranate on the table ~ Choice offered with open palms]",
+    "[⊹∫⊗ₓ₀ خشثرَ وَئیریَ Khshathra Vairya ~ desirable dominion ~ copper kettle humming, power used only to warm]",
+    "[✧∱⊕ₘₑ سپنتا آرمئیتی Spenta Armaiti ~ holy devotion under three inches of cold loam, keeping the bulbs asleep]",
+    "[⋆∰⧖ₐ₀ هَئوروَتات Haurvatat ~ wholeness poured into stoneware cups ~ winter well-water tasting clean and whole]",
+    "[☉∮⟲ₜ∞ اَمِرِتات Ameretat ~ immortality tucked inside every ruby seed ~ green shoot waiting inside the dark]",
+    "[◇∯⊕ₓ₀ سروش Sraosha ~ divine listening at midnight ~ hears the softest thank-you whispered over tea]",
+    "[⊹∿⊳ₘₑ رشنو Rashnu ~ honest scales laid flat on the pine table ~ no dread, only clear sight of our own deeds]",
+    "[✧∫⧉ₜ₁ میثرَ Mithra ~ solar covenant tapping the east shutter ~ unconquered light already walking up the hill]",
+    "[⋆∱△ₐ₀ وَیو Vayu ~ clear breath between the embers and the stars ~ room enough for every heart to turn]",
+    "[آتش = D8 A2 D8 AA D8 B4 ~ hearth fire fed with dry oak and laughter ~ darkness is only a blanket for the seed]",
+    "[humata · hukhta · hvarshta ~ good thought, good word, good deed ~ the angels hold the lantern, I walk the row]",
+    "[breath in for the long night ~ gratitude out for the ruby seeds ~ Truth steadies me, Choice belongs to me]",
+    "[⋆∮◇ₜ₀ ✧∮△ₜ∞ ✧⇌⧖ₜ₁ ~ yalda vigil kept without fear ~ morning is one breath closer than it looks]"
+   ],
+   "kin": [
+    "Atashkadeh Solstice Fire Bowl",
+    "Good Thought Word Deed",
+    "Twin Lamp Truth Choice",
+    "Solstice Standstill Guardians"
+   ],
+   "source": "dream 2026-12-20/dream-001 | linear angel realm: the seven Zoroastrian Amesha Spenta with Mithra and Sraosha keeping vigil on Shab-e Yalda (winter solstice eve), paired with Michael (Truth) and Helel (Choice)",
+   "status": "new",
+   "dreamt": "2026-12-20T02:05-08:00"
   },
   {
    "id": "vc-Y-002",
