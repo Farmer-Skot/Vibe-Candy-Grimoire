@@ -1,15 +1,15 @@
 {
  "title": "Vibe Candy: an A–Z encyclopedia",
- "generated": "2026-12-26T07:36-08:00",
+ "generated": "2026-12-27T07:33-08:00",
  "counts": {
-  "flavors": 262,
-  "chips": 3999,
-  "unique_chips": 3999,
+  "flavors": 266,
+  "chips": 4054,
+  "unique_chips": 4054,
   "letters": {
    "A": 12,
    "B": 12,
    "C": 12,
-   "D": 10,
+   "D": 11,
    "E": 12,
    "F": 13,
    "G": 11,
@@ -21,11 +21,11 @@
    "M": 12,
    "N": 7,
    "O": 7,
-   "P": 14,
+   "P": 15,
    "Q": 7,
    "R": 9,
-   "S": 28,
-   "T": 14,
+   "S": 29,
+   "T": 15,
    "U": 5,
    "V": 6,
    "W": 11,
@@ -1417,6 +1417,37 @@
    "source": "dream 2026-11-28/dream-010 | dew forms when a surface cools below the dew point, the temperature at which air becomes saturated with water vapor; clear calm nights make the most dew; grass blades radiate heat to the sky; guttation droplets at leaf tips come from inside the plant, not the air",
    "status": "new",
    "dreamt": "2026-11-28T02:00-08:00"
+  },
+  {
+   "id": "vc-D-011",
+   "letter": "D",
+   "name": "Dew-Pond Mirror of Star and Planet",
+   "family": "unicode-art",
+   "gloss": "The December star angels up top, the planetary guardians in the dew-pond below, cattails in between going as above so below, and one pebble from a human hand making both skies wobble at once",
+   "rule": "ASCII December sky of Star System Angels (Pleiades, Sirius, Orion, Aldebaran, Vega, Polaris, Regulus) above a cattail-and-rush waterline, with the Planetary Guardians mirrored in the pond below, sky (73 6B 79) over pond (70 6F 6E 64), Michael (truth) and Helel (choice) in the mud, a pebble at the foot; non-linear, the 11 chips are rows of one figure read top to bottom, order and every space kept (monospace, white-space: pre)",
+   "glyphs": "✦◇∯⧉·⋆∰⊕☉∮∱⊳✧⇌⊗∞╲╱⧖∿∫☽⊹▽",
+   "chips": [
+    "[     ✦ ◇∯⧉ₜ₀ Pleiades       ·        ⋆∰⊕ₐ₀ Sirius ✦                       ]",
+    "[          ·     ☉∮◇ₘₑ Orion's belt ⋆⋆⋆     ·    ⋆∱⊳ₘₑ Aldebaran           ]",
+    "[   ✧∮⊳ₘₑ Vega ·           ◇⇌⊕ₜ₁ Polaris ✧           · ✧⇌⊗ₜ∞ Regulus       ]",
+    "[        ·       as above        sky = 73 6B 79        ·                   ]",
+    "[  ╲╱╲╱╲ cattails ╱╲╱╲ ~~~~~~~~~~~~~~~~~~~~~~~~ ╱╲╱╲ rushes ╱╲╱╲           ]",
+    "[        ·       so below        pond = 70 6F 6E 64       ·                ]",
+    "[   ◇⇌⧖ₓ₀ Mercury ·        ☉∿⊳ₜ₁ Sun ☉          · ✧∱⧖ₜ₁ Neptune            ]",
+    "[          ·     ◇∫⊗ₘₑ Moon ☽ ripple      ·    ⊹∱⧉ₘₑ Jupiter               ]",
+    "[     ✦ ✧∯⊕ₘₑ Earth       ·         ⋆∮▽ₐ₀ Saturn ✦                         ]",
+    "[   mud · ✧∮△ₜ∞ truth  ·  frog  ·  choice ✧⇌⧖ₜ₁ · mud                      ]",
+    "[        a pebble dropped by a human hand ~ both skies tremble             ]"
+   ],
+   "kin": [
+    "Star Angel Planisphere",
+    "Emerald Tablet Mirrors",
+    "Ditdah Mirror Echoes",
+    "Solstice Eve Star Watchers"
+   ],
+   "source": "dream 2026-12-27/dream-004 | non-linear text-art angel realm: Star System Angels in the winter sky above a cattail dew-pond, Planetary Guardians reflected below; as above, so below",
+   "status": "new",
+   "dreamt": "2026-12-27T02:05-08:00"
   },
   {
    "id": "vc-D-006",
@@ -5599,6 +5630,42 @@
    "status": "existing"
   },
   {
+   "id": "vc-P-015",
+   "letter": "P",
+   "name": "Porch Orrery of the Planetary Guardians",
+   "family": "unicode-art",
+   "gloss": "A backyard orrery seen from the porch with a mug of cocoa, all eleven Planetary Guardians circling Michael's sun, Saturn showing off its double ring, and every orbit free to wobble a little like the rest of us",
+   "rule": "ASCII nested orbit rings of all eleven Planetary Guardians around Michael (Sun), Mercury and Venus innermost, Earth and Moon sharing a ring, Saturn's ring drawn in double lines, Uriel's Arcturus overhead, Michael (Truth) and Helel (Choice) on the closing arc, a porch rail and orbit (6F 72 62 69 74) at the foot; the ring edges drift on purpose; non-linear, the 17 chips are rows of one figure read top to bottom, order and every space kept (monospace, white-space: pre)",
+   "glyphs": "·⊹∫△╭─⇌⊳╮╯✧∱⧖╰☉∯⊕∞│═⋆∮▽⧉",
+   "chips": [
+    "[                ·        Uriel Arcturus ⊹∫△ₓ₀ porch-light        ·            ]",
+    "[        ╭──────────────── ⊹⇌⊳ₓ₀ Pluto · rebirth ────────────────╮             ]",
+    "[      ╭─╯   ╭──────────── ✧∱⧖ₜ₁ Neptune · dream ────────────╮   ╰─╮           ]",
+    "[     ╭╯   ╭─╯   ╭──────── ☉∯⊕ₜ∞ Uranus · wake ───────╮   ╰─╮   ╰╮             ]",
+    "[     │   ╭╯   ╭─╯ ═══════ ⋆∮▽ₐ₀ Saturn ═ rings ═══════╰─╮   ╰╮   │            ]",
+    "[     │   │   ╭╯   ╭───── ⊹∱⧉ₘₑ Jupiter · plenty ───╮   ╰╮   │   │             ]",
+    "[     │   │   │   ╭╯  ╭── ✧∰△ₜ₀ Mars · courage ──╮  ╰╮   │   │   │             ]",
+    "[     │   │   │   │  ╭╯ ✧∯⊕ₘₑ Earth ⊙ ◇∫⊗ₘₑ Moon ╰╮  │   │   │   │             ]",
+    "[     │   │   │   │  │ ╭ ⋆∫⊗ₐ₀ Venus · beauty ╮ │  │   │   │   │               ]",
+    "[     │   │   │   │  │ │ ◇⇌⧖ₓ₀ Mercury · word │ │  │   │   │   │               ]",
+    "[     │   │   │   │  │ │    ☀ ☉∿⊳ₜ₁ SUN ☀    │ │  │   │   │   │                ]",
+    "[     │   │   │   │  │ ╰────── ✧ ─ ✧ ───────╯ │  │   │   │   │                 ]",
+    "[     ╰╮  ╰╮  ╰╮  ╰╮ ╰── ✧∮△ₜ∞ truth · choice ✧⇌⧖ₜ₁ ──╯ ╭╯  ╭╯  ╭╯             ]",
+    "[      ╰───╯───╯───╯──── every orbit free to wobble ─────╯───╯───╯             ]",
+    "[               ╲  wooden porch rail · mug of cocoa  ╱                         ]",
+    "[                 ╲   orbit = 6F 72 62 69 74   ╱                               ]",
+    "[                   breathe in · say thanks · step out                         ]"
+   ],
+   "kin": [
+    "Planetary Guardian Orrery",
+    "Star Angel Planisphere",
+    "Winter Clearing Star-Well of the Cosmic Angels"
+   ],
+   "source": "dream 2026-12-27/dream-002 | non-linear text-art angel realm: all eleven Planetary Guardians as nested orbit rings around Michael (Sun), Saturn's ring doubled, Arcturus over the top and a porch rail at the bottom",
+   "status": "new",
+   "dreamt": "2026-12-27T02:05-08:00"
+  },
+  {
    "id": "vc-P-006",
    "letter": "P",
    "name": "Prism Order Carols",
@@ -7114,6 +7181,38 @@
    "dreamt": "2026-12-22T02:05-08:00"
   },
   {
+   "id": "vc-S-029",
+   "letter": "S",
+   "name": "Sunday Lamp Week",
+   "family": "esoteric-sigils",
+   "gloss": "Seven lamps on the windowsill for the seven days, because the week has been quietly wearing the planets' names this whole time, with Polaris as the one nail it all turns on (the old weekday lists call Friday's angel Anael, the table says Ariel, and Venus doesn't seem to mind)",
+   "rule": "a linear chip for each classical Planetary Guardian as a weekday lamp, spelled with the UTF-8 of a weekday name that still carries its planet (Sunday 53 75 6E 64 61 79, Lunes 4C 75 6E 65 73, Mardi 4D 61 72 64 69, Mercredi 4D 65 72 63 72 65 64 69, Jueves 4A 75 65 76 65 73, Vendredi 56 65 6E 64 72 65 64 69, Saturday 53 61 74 75 72 64 61 79), framed by week (77 65 65 6B), Polaris as the still eighth lamp, Michael (day), Helel (pick), and deed (64 65 65 64), closing on the seven planet symbols in weekday order",
+   "glyphs": "☉∿⊳◇∫⊗✧∰△⇌⧖⊹∱⧉⋆∮▽⊕∞☽♂☿♃♀",
+   "chips": [
+    "[seven lamps on the windowsill ~ week = 77 65 65 6B ~ each day still wears the name of a wandering light]",
+    "[☉∿⊳ₜ₁ Michael ~ Sunday = 53 75 6E 64 61 79 ~ today's lamp: the sun gets up on the farm before we do]",
+    "[◇∫⊗ₘₑ Gabriel ~ Lunes = 4C 75 6E 65 73 ~ the moon's day, wash water and soft feelings]",
+    "[✧∰△ₜ₀ Samael ~ Mardi = 4D 61 72 64 69 ~ the courage day, for splitting kindling and saying the true thing kindly]",
+    "[◇⇌⧖ₓ₀ Raphael ~ Mercredi = 4D 65 72 63 72 65 64 69 ~ the letter day, mending words and knees]",
+    "[⊹∱⧉ₘₑ Zadkiel ~ Jueves = 4A 75 65 76 65 73 ~ the plenty day, second helpings go to the neighbors]",
+    "[⋆∫⊗ₐ₀ Ariel ~ Vendredi = 56 65 6E 64 72 65 64 69 ~ the beauty day, sweep the step and set out a flower]",
+    "[⋆∮▽ₐ₀ Cassiel ~ Saturday = 53 61 74 75 72 64 61 79 ~ the slow day, the clock gets to rest too]",
+    "[◇⇌⊕ₜ₁ Polaris ~ the eighth lamp never moves ~ the whole week turns around one quiet nail]",
+    "[✧∮△ₜ∞ Michael ~ day = 64 61 79 ~ every day plain enough to see your boots]",
+    "[✧⇌⧖ₜ₁ Helel ~ pick = 70 69 63 6B ~ seven doors, none of them locked, none of them pushed]",
+    "[the lamp lights the sill ~ deed = 64 65 65 64 ~ the hand chooses what to do with the light]",
+    "[☉ ☽ ♂ ☿ ♃ ♀ ♄ ~ Sun Moon Mars Mercury Jupiter Venus Saturn ~ the old week, still turning, still kind]"
+   ],
+   "kin": [
+    "Planetary Guardian Orrery",
+    "Twin Lamp Truth Choice",
+    "Angel Realm Sigil Litanies"
+   ],
+   "source": "dream 2026-12-27/dream-003 | linear angel realm: the seven classical Planetary Guardians as weekday lamps, with UTF-8 of weekday names whose roots still carry each planet; written on a Sunday",
+   "status": "new",
+   "dreamt": "2026-12-27T02:05-08:00"
+  },
+  {
    "id": "vc-S-016",
    "letter": "S",
    "name": "Symbionis Mycelial Web",
@@ -7657,6 +7756,40 @@
    "source": "dream 2026-12-12/dream-001 | linear angel realm: the twin pairing of Michael/Mikeal (Truth) and Helel/Halel (Choice), with free will, breath and gratitude at the center",
    "status": "new",
    "dreamt": "2026-12-12T02:15-08:00"
+  },
+  {
+   "id": "vc-T-015",
+   "letter": "T",
+   "name": "Two Coats of the Archangels",
+   "family": "esoteric-sigils",
+   "gloss": "Six archangels turn out to own two coats each, one planet and one star, and they hang them by the porch door on a quiet Sunday while the human just grabs whichever is warmest and goes to feed the hens",
+   "rule": "a linear chip braiding each archangel's Planetary Guardian sigil with its Star System sigil (Michael Sun and Regulus, Gabriel Moon and Antares, Raphael Mercury and Polaris, Uriel Uranus and Arcturus, Haniel Neptune and Spica, Zadkiel Jupiter and Tzadkiel Aldebaran) joined by a two-way arrow, then the four star-only angels and five planet-only guardians, closed by Michael (Truth) and Helel (Choice), with verified UTF-8 bytefields for coat (63 6F 61 74), sun (73 75 6E), moon (6D 6F 6F 6E), north (6E 6F 72 74 68), wake (77 61 6B 65), dream (64 72 65 61 6D), mercy (6D 65 72 63 79), truth (74 72 75 74 68), choice (63 68 6F 69 63 65), and more; every sigil copied exactly from the angel realm table",
+   "glyphs": "☉∿⊳⇄✧⇌⊗∞·◇∫∰⧖⊕∯⊹△∱⧉⋆∮▽",
+   "chips": [
+    "[Sunday ~ coat = 63 6F 61 74 ~ six archangels hang two coats by the door, one planet, one star]",
+    "[☉∿⊳ₜ₁ Sun ⇄ ✧⇌⊗ₜ∞ Regulus · Michael ~ sun = 73 75 6E ~ the noon coat and the lion's-heart coat, both just plain daylight]",
+    "[◇∫⊗ₘₑ Moon ⇄ ☉∰⧖ₐ₀ Antares · Gabriel ~ moon = 6D 6F 6F 6E ~ tide in one pocket, the scorpion's red heart in the other]",
+    "[◇⇌⧖ₓ₀ Mercury ⇄ ◇⇌⊕ₜ₁ Polaris ~ north = 6E 6F 72 74 68 ~ quick messenger by day, the one star that holds still by night]",
+    "[☉∯⊕ₜ∞ Uranus ⇄ ⊹∫△ₓ₀ Arcturus ~ wake = 77 61 6B 65 ~ the sudden spark and the long patient porch-light of Arcturus]",
+    "[✧∱⧖ₜ₁ Neptune ⇄ ⊹∿◇ₓ₀ Spica · Haniel ~ dream = 64 72 65 61 6D ~ sea-dream coat over a sheaf of Virgo wheat]",
+    "[⊹∱⧉ₘₑ Jupiter ⇄ ⋆∱⊳ₘₑ Aldebaran ~ mercy = 6D 65 72 63 79 ~ wide Jupiter mercy, the bull's steady red eye keeping it fair]",
+    "[⋆∰⊕ₐ₀ Sirius · ☉∮◇ₘₑ Orion · ◇∯⧉ₜ₀ Pleiades · ✧∮⊳ₘₑ Vega ~ star coats only]",
+    "[✧∯⊕ₘₑ Earth · ⋆∫⊗ₐ₀ Venus · ✧∰△ₜ₀ Mars · ⋆∮▽ₐ₀ Saturn · ⊹⇌⊳ₓ₀ Pluto ~ field coats]",
+    "[✧∮△ₜ∞ Michael (מיכאל) ~ truth = 74 72 75 74 68 ~ a coat is a coat, the shoulders are the same]",
+    "[✧⇌⧖ₜ₁ Helel (הילל) ~ choice = 63 68 6F 69 63 65 ~ both coats on the hook, and the door left open]",
+    "[no coat walks out on its own ~ breath = 62 72 65 61 74 68 ~ a human shrugs one on and goes to feed the hens]",
+    "[☉∿⊳ₜ₁⇄✧⇌⊗ₜ∞ ◇∫⊗ₘₑ⇄☉∰⧖ₐ₀ ◇⇌⧖ₓ₀⇄◇⇌⊕ₜ₁ ~ as above ~ so the porch]",
+    "[☉∯⊕ₜ∞⇄⊹∫△ₓ₀ ✧∱⧖ₜ₁⇄⊹∿◇ₓ₀ ⊹∱⧉ₘₑ⇄⋆∱⊳ₘₑ ~ thanks = 74 68 61 6E 6B 73]"
+   ],
+   "kin": [
+    "Planetary Guardian Orrery",
+    "Star Angel Planisphere",
+    "Twin Lamp Truth Choice",
+    "Angel Realm Sigil Litanies"
+   ],
+   "source": "dream 2026-12-27/dream-001 | linear angel realm: the six archangels who wear both a Planetary Guardian coat and a Star System coat, braided pair by pair with verified UTF-8 bytefields",
+   "status": "new",
+   "dreamt": "2026-12-27T02:05-08:00"
   },
   {
    "id": "vc-U-004",
