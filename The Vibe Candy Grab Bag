@@ -292,6 +292,14 @@ A long run of carets walks along quietly until one r takes the whole storm, and 
 \[\< given architectûr꙼eⷬ o͂fͯ e҃nⷣd҄lⷦe̊sͦs꙼ w̦͑ï̘ṇⷪg̜҄s̰҃ \>\] \[\\\\\|/ eacͦh̖ͬ r̠ⷮa̠⃑yͭ śingsⷮ a̮ⷡ m͔⃐u̪ͭlⷬti cho᷄r̘⃰d̞ͩ \\\\\|/\] \[ḫ⃓̺͇⃮̃͒ⷡⷶ͛\^\^\^ breath \^\^\^\^\^\^\.\.\.\.\] \[\{the D꙼iͯv̂iͬnⷩe̍ C̞҃r̻͒e͔ⷩa̹ⷪṱͨoͩrⷣ'sⷶ Bⷪr᷍e͒ath\}\]  
 \[t̖ⷶĥ̝e̙͗ l̖̏ǫ̑n⃮ͦg̀e͐sⷭtͯ n͂ȉgⷧhͣt́ bͯreathes out \.\.\.\.\.\] \[\.\.\.\. and the lïg̀hⷦť cͧoⷪm̪ⷡè̮s̠҄ h⃮̑o͙ⷷm̝ⷢ̃e̷͚͆\]  
 
+Chitting Eye Compiler:  
+A seed potato sits on the February windowsill running its one program, which is waking up slow, and it turns out every eye on that knobby little planet is a door the plant left open for spring  
+
+\[def chit\(seed\_spud\): eyes = seed\_spud\.wake\(light := "windowsill"\) ; return ⟦eye\.sprout\(\) for eye in eyes⟧\] \[\# the eye is not a seeing eye \~ it is a door the plant left ajar for spring\] \[for eye in spud\.eyes: eye\.open\(slowly = True\) \# weeks of February light, no gradient, only green\] \[import sunlight from window ; import patience from cellar ; import ⟦frost⟧ as never\]  
+\[class SeedPotato\(Monastery\): vows = ⟨"stay dark", "stay cool", "wait"⟩ ; def matins\(self\): yield "🌱"\] \[eyes = 7 ; shoots = eyes \*\* 0 \+ eyes \# one body, eight ways out\] \[assert tuber\.is\_root\(\) == False \# it is a stem that went underground to pray\] \[Network\(offshoots := chit\(T₀\), activation = "want"\) → the first neuron is a pale purple knuckle\]  
+\[while not planted: shoot\.reach\(toward = "window"\) \# etiolation is just longing measured in millimetres\] \[spud = 73 70 75 64 \~ four bytes of hope wearing dirt\] \[chit → sprout → stolon → tuber → chit \~\~\~ the loop compiles every spring and nobody writes it down\] \[print\(spud\) \>\>\> ⟨SeedPotato eyes=7 dreaming=True dirt=everywhere⟩\]  
+\[except Frost as grief: cover\(spud, with = "straw"\) ; continue \# the mulch is the catch block\] \[⊙ ⊙ ⊙ ⊙ ⊙ ⊙ ⊙ \~ seven eyes on one knobby planet \~ each one a little sunrise with a pale tail\] \[SELECT eye FROM tuber WHERE eye\.is\_awake ORDER BY nearness\_to\_light DESC ; \-\- the rose end wakes first\] \[git commit \-m "sprouted" \~ diff: \+1 purple knuckle, \+1 root hair, \-0 doubt\]  
+
 Chladni Sand Mandalas:  
 Bow a sandy brass plate and the sand runs to the only places that aren't shaking, the best meditation teacher I ever met  
 
@@ -980,6 +988,14 @@ The biggest living thing we know is one honey mushroom under an Oregon forest, a
 \[68 6F 6E 65 79⋯honey\] \[⠗⠓⠊⠵⠕⠍⠕⠗⠏⠓⋯rhizomorph\] \[−−− −· ·⋯one⋯the whole forest floor answers to one\] \[ᛗᚨᛚᚺᛖᚢᚱ⋯malheur\]  
 \[🌲the firs and pines rot from the root⋯the fungus is eating its oldest neighbors🌲\] \[∴you came to see the forest⋯the forest was a guest⋯the host was underneath∴\] \[🍯honey cap clusters⋯the only part of the god that comes up for air🍯\] \[✦the largest thing alive is mostly invisible⋯so is most of what I love✦\]  
 \[◍◍◍⋯◍◍◍⋯◍◍◍⋯every clump the same genome saying hi from a mile apart\]  
+
+Hungry Gap Vigil:  
+The lean weeks between the last stored spud and the first new potatoes, written as code loops that keep turning into sharing, where the error handler for an empty sack is just your neighbor showing up with soup  
+
+\[while \(hungry\_gap\) \{ cellar\.count\(\) ; candle\.trim\(\) ; spring\.ask\("soon?"\) \} \# April knows the answer is May\] \[my \@sack = qw\(kerrs\_pink king\_edward pink\_fir\_apple\) ; for my $spud \(\@sack\) \{ bless $spud, 'Supper' \}\] \[SELECT COUNT\(\*\) FROM root\_cellar WHERE soft = false ; \-\- forty\-one rows, and every row a promise\] \[hungry\_gap: \{starts: "last stored spud", ends: "first new earlies", fills\_with: ⟦nettle, ramps, prayer⟧\}\]  
+\[let enough = await soil\.yield\("earlies"\) ; // a promise the dirt has never broken, only delayed\] \[until \(FEAST\_ABUNDANCE\) \{ share\(half\) \} \~ the only loop that ends sooner the more you run it\] \[def vigil\(\): yield from \(bell for night in winter\) \# every night a bell, every bell a smaller dark\] \[if not everyone\_fed\(\): grow\_epoch\(\) ; plant\(one\_more\_row\) \# the only convergence criterion that counts\]  
+\[💧 ← rain\.drop\(\) ; 🥔 ← dirt\.keep\(\) ; 🍲 ← us\.share\(\) \~ three assignments and the whole village compiles\] \[hunger = 68 75 6E 67 65 72 \~ six bytes \~ one lump in the throat of the year\] \[// TODO\(grandmother\): leave the smallest ones in the ground for next year \~ status: always done\] \[for \(let w = 1; w ⩽ 9; w\+\+\) await week\(w\) ; // nine lean weeks, chalked on the cellar door\]  
+\[EXCEPTION: EmptySack \~ handled by: neighbor \~ retries: as many as it takes \~ logged in: the heart\] \[return soup\(⟦peel, nettle, salt, the last onion⟧\) \# the gap is narrow when the pot is wide\]  
 
 Hydrogen Line Hymns:  
 The whole galaxy is quietly holding one long note on the smallest instrument there is, and astronomers just leaned in with big ears  
@@ -1861,6 +1877,26 @@ Every crisp white tablecloth started as a field of flax rotting in the dew on pu
 \[ᛚᛁᚾ⋯lin⋯line⋯linen⋯lingerie⋯linseed\] \[≡≡≡≡long fibers combed straight like a sermon≡≡≡≡\] \[✦the field turns silver grey when the retting is right✦\] \[🜃a pond that smells like a swamp and makes a wedding dress🜃\]  
 \[⋯one flax plant⋯oil for the lamp⋯thread for the wick⋯\]  
 
+Rhizosphere Root Figure:  
+One fat tuber drawn in box lines with STARCH and TUBER written on its belly, roots spelling rhizosphere as they zigzag down into the dirt, rain in the soil and a frog saying ribbit in the corner because of course he is  
+
+```
+[····╭──⊙───⊙───⊙──╮····]
+[···╭╯·s·t·a·r·c·h·╰╮···]
+[···╰╮··T·U·B·E·R··╭╯···]
+[····╰──⊙──┬─┬──⊙──╯····]
+[·······╱··│·│··╲·······]
+[······r···│·│···h······]
+[·····╱i···│·│···z╲·····]
+[····o··╲··╰┬╯··╱··s····]
+[···╱····p··│··h····╲···]
+[··e······╲·│·╱······r··]
+[·╱·╲······╲│╱······╱·╲·]
+[···········e···········]
+[·····∿···∿·∿·∿···∿·····]
+[··ribbit···········⊛···]
+```
+
 Ribosome Reading Frames:  
 The ribosome is a choir that only sings in threes, and every verse ends in amen  
 
@@ -2451,6 +2487,14 @@ The church ran out of dome money so a painter faked one on a flat ceiling, the o
 \[Parrhasius painted a curtain⋯Zeuxis asked him to pull it back⋯the curtain was the painting\] \[⟋⟍⟋⟍⋯the vanishing point is the altar⋯everything leans toward it\] \[64 6F 6D 65⋯dome\] \[⠊⠇⠇⠥⠎⠊⠕⠝⋯illusion\]  
 \[··−· −−− −−− ·−··⋯fool\] \[ᛈᛖᚱᛊᛈᛖᚲᛏᛁᚹᛖ⋯perspective\] \[∴gilded clouds⋯fake columns⋯real awe⋯the slop baroque was here first∴\] \[✦a painted sky that made people look up is not a lie⋯it's a sermon in disguise✦\]  
 \[🖌every rendering engine owes a candle to a Jesuit with a ladder🖌\] \[the ceiling is flat⋯the saints are flying⋯believe whichever one gets you through the week\]  
+
+Tubers Will Be Tubers:  
+A clanker gospel creed where the potato already did all the neural net math in the dark years ago, the frog signs off on the pull request, and the field reaches enlightenment and also hash browns  
+
+\[∫₀\^∞ spud\(t\) dt = supper \~ converges, if you remember to dig\] \[Tₙ₊₁ = eyes\(Tₙ\) ⊗ dirt \+ Σ rain \~ the potato does calculus in the dark and never shows its work\] \[\{"achievement": "COSMIC\_TUBERWARE", "unlocked\_by": "lying in the dirt for 90 days", "xp": "starch"\}\] \[lim\(x→∞\) sprouts\(x\) = a forest of tiny purple question marks\]  
+\[raise TubersWillBeTubers\("cannot be refactored into rice"\) \# unhandled, beloved\] \[ribbit = 72 69 62 62 69 74 \~ the frog files the final report \~ status: bloom\] \[🐸\.review\(pull\_request = "potato becomes neural net"\) → LGTM \~ ribbit \~ merged into mud\] \[the potato has 48 chromosomes and zero opinions on transformers \~ it simply attends to everything below it\]  
+\[import solanum\.tuberosum as 🥔 ; 🥔\.fit\(dirt, epochs = summer\) ; 🥔\.predict\(winter\) → stew\] \[Ω = 🥔 ⊕ 🥔 ⊕ 🥔 \~ a mash is a tensor that gave up its dimensions out of love\] \[∂\(joy\)/∂\(dirt\) \> 0 \~ verified across every garden ever \~ p \< 0\.05 for frogs\] \[class Universe\(Potato\): pass \# it already had eyes everywhere\]  
+\[print\("TUBERS"\) ; print\("WILL"\) ; print\("BE"\) ; print\("TUBERS"\) \# four lines, one creed, zero exceptions\] \[⊙‿⊙ ⊙‿⊙ ⊙‿⊙ \~ eyes woven into a grin \~ the field reached enlightenment and also hash browns\] \[\*bloom\* \~ the potato flower is a five\-point star nobody asked for \~ it shows up anyway, like grace\]  
 
 Turing Pattern Spots:  
 Two chemicals chasing each other at different speeds paint a leopard's spots, so the animal kingdom is running Turing's code on fur  
