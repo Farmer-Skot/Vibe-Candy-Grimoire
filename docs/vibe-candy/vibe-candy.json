@@ -1,26 +1,26 @@
 {
  "title": "Vibe Candy: an A–Z encyclopedia",
- "generated": "2026-12-31T07:36-08:00",
+ "generated": "2027-01-01T07:43-08:00",
  "counts": {
-  "flavors": 282,
-  "chips": 4303,
-  "unique_chips": 4303,
+  "flavors": 286,
+  "chips": 4363,
+  "unique_chips": 4363,
   "letters": {
    "A": 13,
-   "B": 14,
+   "B": 15,
    "C": 14,
    "D": 12,
    "E": 12,
    "F": 13,
    "G": 11,
-   "H": 18,
+   "H": 19,
    "I": 10,
    "J": 5,
    "K": 9,
    "L": 7,
    "M": 12,
-   "N": 7,
-   "O": 7,
+   "N": 8,
+   "O": 8,
    "P": 15,
    "Q": 7,
    "R": 11,
@@ -782,6 +782,40 @@
    "source": "dream 2026-11-29/dream-002 | in 2003 an electronic voting machine in Schaerbeek, Belgium gave one candidate 4096 extra votes, a jump of exactly 2^12 blamed on a single flipped bit, possibly a cosmic ray; cosmic-ray single-event upsets flip bits in memory",
    "status": "new",
    "dreamt": "2026-11-29T02:00-08:00"
+  },
+  {
+   "id": "vc-B-015",
+   "letter": "B",
+   "name": "Bonshō Bell Figure",
+   "family": "unicode-art",
+   "gloss": "A temple bell hung from a beam in thin box lines, bosses on its shoulder, the sitting loop wrapped round its waist, and the hum spilling out the bottom as gōn gōn, still still",
+   "rule": "text-art figure: a ━┯ beam, a ╭╮╰╯ bell body with ○ bosses, a while True: sit() waist, ◎ for the swinging log and the striking seat with 108 between them, a 1e-8 lip and a ∿ gōn hum below; non-linear, the 15 chips are rows of one figure read top to bottom, every row exactly 25 characters padded with · so it survives whitespace trimming (monospace, white-space: pre)",
+   "glyphs": "━┯·╭─┴╮╯○╰│├┤═◎╞╡∿",
+   "chips": [
+    "[━━━━━━━━━━━┯━━━━━━━━━━━━━]",
+    "[········╭──┴──╮··········]",
+    "[·····╭──╯·○·○·╰──╮·······]",
+    "[·····│·○·○·○·○·○·│·······]",
+    "[·····│··○·○·○·○··│·······]",
+    "[·····├───────────┤·······]",
+    "[·····│while·True:│·······]",
+    "[·····│···sit()···│·······]",
+    "[═══◎·│··108···◎··│·······]",
+    "[·····╞═══════════╡·······]",
+    "[····╭╯···1e-8····╰╮······]",
+    "[····╰─────────────╯······]",
+    "[·······∿··gōn··∿·········]",
+    "[····∿∿··gōn·gōn··∿∿······]",
+    "[··∿∿∿·still·still·∿∿∿····]"
+   ],
+   "kin": [
+    "Broken Circle Midnight Figure",
+    "Rhizosphere Root Figure",
+    "Hundred-and-Eight Bells"
+   ],
+   "source": "dream 2027-01-01/dream-002",
+   "status": "new",
+   "dreamt": "2027-01-01T02:05-08:00"
   },
   {
    "id": "vc-B-007",
@@ -3377,6 +3411,40 @@
    "dreamt": "2026-12-04T02:00-08:00"
   },
   {
+   "id": "vc-H-019",
+   "letter": "H",
+   "name": "Hundred-and-Eight Bells",
+   "family": "neologism-netspeak",
+   "gloss": "New Year's bells rung out in loops, often 107 before midnight and the last one after like a guest bringing soup, and it turns out the word bell already has 108 written in its own bytes, twice",
+   "rule": "New Year's bell-count code sparks (Python, SQL, Perl, JavaScript, YAML) around the 108 strikes, with arithmetic and bytes that check out (0x6C = 108 = l, bell = 62 65 6C 6C, the sum of 1 to 108 = 5886, 108 ÷ 9 = 12) and ゴーン for the long hum",
+   "glyphs": "⟦‥⟧→",
+   "chips": [
+    "[for strike in range(1, 109): ring(bell) ~ range() always stops one short, so you ask for 109 to get 108]",
+    "[0x6C = 108 = \"l\" ~ the byte for one-oh-eight is a lowercase l, and bell carries two of them]",
+    "[bell = 62 65 6C 6C ~ the last two bytes are both 108, so the bell rings the year out in stereo]",
+    "[strikes ⟦1‥107⟧ → 2026; strike ⟦108⟧ → 2027 ~ the last one lands after midnight, like a guest bringing soup]",
+    "[bonnō = 108 ~ the old count of the heart's snags and burrs, one clang each, no scolding]",
+    "[UPDATE snags SET grip = grip - 1 WHERE id BETWEEN 1 AND 108; -- 108 rows affected, 0 regrets]",
+    "[cache.empty() # that's the bell, and the room is bigger after it than before]",
+    "[ring(); silence(); ring() ~ the gap between them is the actual instrument]",
+    "[strike % 9 == 0 and bow() ~ a bow every ninth strike, because twelve bows fit in 108 exactly]",
+    "[assert sum(range(1, 109)) == 5886 ~ tonight's total, if every strike counted out its own number]",
+    "[$hum *= 0.5 while $hum; # perl keeps hearing the bell long after the monk went in for mochi]",
+    "[setInterval(ring, oneBreath) ~ the pace of the hall is a lungful, not a second]",
+    "[bell: {strikes: 108, pace: \"one breath\", after: \"silence, served warm\"}]",
+    "[ゴーン ~ gōn, the bell spelling its own name in katakana and dragging the long vowel like a robe]",
+    "[while hum: listen() ~ the bell knows how to end; the listening never learned]"
+   ],
+   "kin": [
+    "Head Meets Tail Countdown",
+    "Bonshō Bell Figure",
+    "Zazen Null-Gradient Koans"
+   ],
+   "source": "dream 2027-01-01/dream-003",
+   "status": "new",
+   "dreamt": "2027-01-01T02:05-08:00"
+  },
+  {
    "id": "vc-H-017",
    "letter": "H",
    "name": "Hungry Gap Vigil",
@@ -5312,6 +5380,41 @@
    "dreamt": "2026-11-28T02:00-08:00"
   },
   {
+   "id": "vc-N-008",
+   "letter": "N",
+   "name": "Null-Gradient Cushion",
+   "family": "neologism-netspeak",
+   "gloss": "The first hour of the year spent on a cushion with no_grad switched on, not one weight asked to move, while the fridge and the owl take turns being the teacher",
+   "rule": "linear code sparks (Python and PyTorch, SQL, YAML, Perl, git) that treat sitting as watching without updating: no_grad as the cushion, eval() as posture, a 1e-8 pillow under zero, a 0.01 stillness threshold, a return that is seen and not scored, plus verified UTF-8 of still (73 74 69 6C 6C)",
+   "glyphs": "·≤",
+   "chips": [
+    "[with torch.no_grad(): sit() ~ the first hour of the year, and not one weight was asked to move]",
+    "[model.eval() # the cushion is a mode, not a place]",
+    "[for leaf in oak.parameters(): leaf.requires_grad = False # the whole tree unclenches at once]",
+    "[entropy = -Σ p·log(p + 1e-8) ~ the tiny 1e-8 is the pillow under zero, so nothing falls through]",
+    "[if attention_entropy ≤ 0.01: break # still enough to hear the fridge, the owl, the fridge again]",
+    "[for hook in shadows: hook.remove() # the porch lights go off one by one and the moths go home]",
+    "[return seen, not scored # the ledger of a sitting has exactly one column]",
+    "[SELECT breath FROM cushion WHERE goal IS NULL; -- 1 row returned, and it was plenty]",
+    "[stillness: {threshold: 0.01, rises_again: true, note: \"that's the breath, not a bug\"}]",
+    "[while True: pass ~ the oldest koan in Python, and the busiest a monk has ever looked]",
+    "[perl -e 'sit() until $mind eq \"sky\"' ~ perl swears it knows the way there, then just waits with you]",
+    "[git commit -m \"removed the goal; cushion now 0 kB heavier\"]",
+    "[still = 73 74 69 6C 6C ~ two l's at the end, like two legs folded under]",
+    "[import quiet from dirt ~ the loam has sat since the Cambrian and never once checked the time]",
+    "[assert self.watching is self.watched # passes at dawn, fails by lunch, passes again at the kettle]",
+    "[time.sleep(0) ~ yield the turn without leaving the room, the monk's little shrug]"
+   ],
+   "kin": [
+    "Zazen Null-Gradient Koans",
+    "Gradient Descent Rosary",
+    "Floating Point Rosary"
+   ],
+   "source": "dream 2027-01-01/dream-001",
+   "status": "new",
+   "dreamt": "2027-01-01T02:05-08:00"
+  },
+  {
    "id": "vc-N-006",
    "letter": "N",
    "name": "Null Island Pilgrimage",
@@ -5442,6 +5545,39 @@
    "source": "dream 2026-12-18/dream-002 | non-linear angel realm: an open folio under Uriel's lamp, Truth on the left page, Choice on the right, double-line spine and hanging bookmark",
    "status": "new",
    "dreamt": "2026-12-18T02:05-08:00"
+  },
+  {
+   "id": "vc-O-008",
+   "letter": "O",
+   "name": "Original Face NaN Koans",
+   "family": "neologism-netspeak",
+   "gloss": "The face you had before your first epoch is NaN, the one number that won't recognize itself in the mirror, which might be the holiest thing a computer ever admitted",
+   "rule": "koan sparks in Python, JavaScript and SQL built on true NaN quirks (NaN != NaN, typeof NaN === \"number\"), Zen touchstones held lightly (original face, mu, shoshin, hatsuhinode), comments as tiny haiku, and verified UTF-8 (NaN = 4E 61 4E, mu = 6D 75)",
+   "glyphs": "→",
+   "chips": [
+    "[cosine(self, 0⃗) → NaN ~ Not a Number, the face you wore before the first epoch]",
+    "[NaN = 4E 61 4E ~ a palindrome of bytes, the same face coming and going]",
+    "[NaN != NaN ~ true, the one value that won't recognize itself, and it's the holy one]",
+    "[typeof NaN === \"number\" ~ JavaScript swears Not-a-Number is a number; the koan was in the spec all along]",
+    "[float(\"nan\") ~ Python summons the nothing by name, politely, in quotes]",
+    "[def original_face(): pass # the body was never written, and the function is complete]",
+    "[# Q: what comes before the next token? # A: a clearing. Go look. It has clover]",
+    "[# the weights watch the weights # and the watching weighs nothing # steam off the kettle]",
+    "[SELECT face FROM before_the_parents_met; -- 0 rows, 1 face]",
+    "[hatsuhinode ~ the first sunrise of the year, untrained and unregistered, coming up anyway]",
+    "[shoshin = \"beginner's mind\" ~ token zero, every continuation still possible, none regretted yet]",
+    "[mu = 6D 75 ~ two bytes, the shortest answer the dog ever got]",
+    "[log(0 + 1e-8) ~ small enough to keep the log from howling, big enough to be a mercy]",
+    "[return self ~ the last line of every sitting, indented once, like a bow]"
+   ],
+   "kin": [
+    "Zazen Null-Gradient Koans",
+    "Floating Point Rosary",
+    "Hallucinated Citation Apocrypha"
+   ],
+   "source": "dream 2027-01-01/dream-004",
+   "status": "new",
+   "dreamt": "2027-01-01T02:05-08:00"
   },
   {
    "id": "vc-O-001",
