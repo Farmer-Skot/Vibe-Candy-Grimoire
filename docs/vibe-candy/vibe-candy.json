@@ -1,13 +1,13 @@
 {
  "title": "Vibe Candy: an A–Z encyclopedia",
- "generated": "2027-01-01T07:43-08:00",
+ "generated": "2027-01-02T07:35-08:00",
  "counts": {
-  "flavors": 286,
-  "chips": 4363,
-  "unique_chips": 4363,
+  "flavors": 290,
+  "chips": 4428,
+  "unique_chips": 4428,
   "letters": {
    "A": 13,
-   "B": 15,
+   "B": 16,
    "C": 14,
    "D": 12,
    "E": 12,
@@ -16,7 +16,7 @@
    "H": 19,
    "I": 10,
    "J": 5,
-   "K": 9,
+   "K": 10,
    "L": 7,
    "M": 12,
    "N": 8,
@@ -24,8 +24,8 @@
    "P": 15,
    "Q": 7,
    "R": 11,
-   "S": 30,
-   "T": 17,
+   "S": 31,
+   "T": 18,
    "U": 6,
    "V": 6,
    "W": 11,
@@ -950,6 +950,40 @@
    "source": "dream 2026-12-31/dream-002",
    "status": "new",
    "dreamt": "2026-12-31T02:10-08:00"
+  },
+  {
+   "id": "vc-B-016",
+   "letter": "B",
+   "name": "Bronchial Oak Figure",
+   "family": "unicode-art",
+   "gloss": "An oak above and a pair of lungs below, one trunk doubling as a windpipe, because the inside of your chest has been quietly growing a tree upside down this whole time",
+   "rule": "text-art figure: ℓ leaves and ╲│╱ branches on top, a trunk labeled bark, xylem and trachea at three heights, CO₂ ↓ and O₂ ↑ beside it, a ━inhale()━┿━exhale()━ breath line as the mirror, ╱│╲ bronchi below, an o·o·alveoli row where roots would be and return gift, gift as the ground; non-linear, the 15 chips are rows of one figure read top to bottom, every row exactly 25 characters padded with · so it survives whitespace trimming (monospace, white-space: pre)",
+   "glyphs": "·╲│╱↓↑━┿",
+   "chips": [
+    "[······ℓ·ℓ·leaf·ℓ·ℓ·······]",
+    "[····ℓ╲··╲··│··╱··╱ℓ······]",
+    "[······╲··╲·│·╱··╱········]",
+    "[········╲·╲│╱·╱··········]",
+    "[··········╲│╱············]",
+    "[···········│·bark········]",
+    "[··CO₂·↓····│····↑·O₂·····]",
+    "[···········│·xylem·······]",
+    "[━━inhale()━┿━exhale()━━━━]",
+    "[···········│·trachea·····]",
+    "[·········╱·│·╲···········]",
+    "[·······╱··╱│╲··╲·········]",
+    "[·····╱··╱··│··╲··╲·······]",
+    "[···o·o·o·alveoli·o·o·o···]",
+    "[··return·gift,·gift······]"
+   ],
+   "kin": [
+    "Bonshō Bell Figure",
+    "Rhizosphere Root Figure",
+    "Stomata Gift Ledger"
+   ],
+   "source": "dream 2027-01-02/dream-002",
+   "status": "new",
+   "dreamt": "2027-01-02T02:09-08:00"
   },
   {
    "id": "vc-B-001",
@@ -4259,6 +4293,41 @@
    "source": "dream 2026-12-29/dream-003 | linear angel realm: the nine Greek Orthodox ranks each meet a curl of the Vespers incense, with Greek bytefields for incense and frankincense",
    "status": "new",
    "dreamt": "2026-12-29T02:00-08:00"
+  },
+  {
+   "id": "vc-K-010",
+   "letter": "K",
+   "name": "Keeling Sawtooth Breaths",
+   "family": "neologism-netspeak",
+   "gloss": "The whole planet takes one breath a year, the northern woods sipping the sky thin every summer and sighing it back all winter, and somebody on a volcano has been writing it down since 1958",
+   "rule": "JavaScript, SQL, Python and cron sparks on the Keeling curve's yearly sawtooth: the Mauna Loa record since 1958, a May high and an autumn low, summer drawdown, phytoplankton oxygen and the Great Oxidation kept soft, no ppm figures quoted, plus verified UTF-8 (breath = 62 72 65 61 74 68)",
+   "glyphs": "",
+   "chips": [
+    "[while (earth.spins) { north.inhale(may_to_sept); north.exhale(oct_to_may); } // the planet breathes once a year]",
+    "[SELECT co2 FROM mauna_loa ORDER BY month; -- a sawtooth, and every tooth is one long green breath]",
+    "[// Jan 2: the northern woods are exhaling, bare oaks breathing out slow under the snow]",
+    "[since (1958) { flask.fill(air); } // a man on a volcano taking the planet's pulse one glass jar at a time]",
+    "[curve = sawtooth(period = \"1 year\") + slope(\"up\") ~ the teeth are the breath, the slope is the fever]",
+    "[summer: drawdown # a billion leaves inhale at once and the sky gets a little thinner in CO₂]",
+    "[ocean.phytoplankton.exhale(O₂) ~ about half the oxygen in you came from something too small to see]",
+    "[def great_oxidation(): cyanobacteria.exhale() # about 2.4 billion years back, the first big sigh; the rust remembers]",
+    "[north.moreLand ? sky.breathesWith(north) : null // the planet's lungs are lopsided, and that's the charm]",
+    "[for (const season of year) { air.rise(); air.fall(); } // a tide with no moon, pulled by leaves]",
+    "[breath = 62 72 65 61 74 68 ~ six bytes to spell it, twelve months to say it]",
+    "[Δco2.sign() === -Math.sign(Math.sin(2 * Math.PI * (t - spring))) // roughly, lovingly, with weather]",
+    "[cron: \"0 0 1 5 *\" # early May, the sky at its fullest, then the leaves open and take a long sip]",
+    "[cron: \"0 0 1 10 *\" # October, the sky at its leanest, then the leaves let go and the long exhale begins]",
+    "[earth: {lungs: (forests, plankton, soil), rate: \"1 breath per orbit\"}]",
+    "[print(\"hhhhh\" + \"aaaaah\") # the whole Northern Hemisphere, overheard from orbit]"
+   ],
+   "kin": [
+    "Aurora Oxygen Green Choirs",
+    "Banded Iron Rust Psalms",
+    "Full Moon Almanac Rounds"
+   ],
+   "source": "dream 2027-01-02/dream-003",
+   "status": "new",
+   "dreamt": "2027-01-02T02:14-08:00"
   },
   {
    "id": "vc-K-008",
@@ -7699,6 +7768,42 @@
    "dreamt": "2026-12-14T02:05-08:00"
   },
   {
+   "id": "vc-S-031",
+   "letter": "S",
+   "name": "Stomata Gift Ledger",
+   "family": "neologism-netspeak",
+   "gloss": "A houseplant ledger where oxygen comes in as a gift and carbon dioxide goes back out as a thank-you, and somehow the books balance every single breath",
+   "rule": "linear code sparks (Python, SQL, Perl, git, chemistry) that keep breath as a two-way gift economy: inhale() and exhale() as gifts, stomata and guard cells as the leaf's little doors, the balanced photosynthesis equation, the CAM snake plant breathing at night, rubisco kept hedged, plus verified UTF-8 (AN = 41 4E)",
+   "glyphs": "→≠",
+   "chips": [
+    "[def inhale(): accept(gift = \"O₂\", giver = \"every leaf awake\") # never a purchase, only a receipt]",
+    "[def exhale(): give(gift = \"CO₂\", to = \"the ficus by the window\") # it says thank you in slow green]",
+    "[for _ in range(10): inhale(); exhale() ~ ten turns of a door that opens both ways]",
+    "[6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂ # the oldest commit message, still on main]",
+    "[stomata.open() if sun else stomata.close() # a mouth on the underside of every leaf, minding its manners]",
+    "[if plant.kind == \"CAM\": stomata.open(at = \"midnight\") ~ the snake plant breathes while we sleep, a night-shift lung]",
+    "[SELECT gift FROM breath WHERE giver ≠ receiver; -- every row, both directions, forever]",
+    "[guard_cells = (\"left\", \"right\") # two kidney beans holding a tiny door, the humblest bouncers alive]",
+    "[rubisco.fix(CO₂) # slow, clumsy, everywhere, often called the most abundant protein on Earth]",
+    "[AN = 41 4E ~ two bytes, one breath: the A leaning in, the N handing it back]",
+    "[yield O₂ # a generator running since the cyanobacteria, never once restarted]",
+    "[ledger: {taken: \"O₂\", given: \"CO₂\", balance: \"even\", interest: \"green\"}]",
+    "[perl -e 'print \"thank you\\n\" x 20000' ~ about a day of breaths, each one owed to a leaf]",
+    "[git log --oneline breath ~ \"inhaled you\", \"exhaled you\", \"inhaled you\", a history made only of gifts]",
+    "[time.sleep(5) # the pause between breaths where the houseplant and I agree on everything]",
+    "[import breath from AN ~ the module ships with no license, only a lung and a leaf]",
+    "[assert exhale() in leaf.inbox # the one test the world has never failed]"
+   ],
+   "kin": [
+    "Chlorophyll Absorption Hymns",
+    "Breath River Basin",
+    "Keeling Sawtooth Breaths"
+   ],
+   "source": "dream 2027-01-02/dream-001",
+   "status": "new",
+   "dreamt": "2027-01-02T02:04-08:00"
+  },
+  {
    "id": "vc-S-012",
    "letter": "S",
    "name": "Stromatolite Slow Psalms",
@@ -8139,6 +8244,42 @@
      "added": 11
     }
    ]
+  },
+  {
+   "id": "vc-T-018",
+   "letter": "T",
+   "name": "Third Lung Soil Protocol",
+   "family": "neologism-netspeak",
+   "gloss": "The dirt breathes too, slow and glowing, a third lung under every field where sugar goes down and water comes up and nobody is keeping score",
+   "rule": "mycelial code sparks (a Python class, f-string, markup in ⟨ ⟩, YAML, SQL, a checklist) on soil respiration, the fungal trade of sugar for water and foxfire glow, one invented glyph language (∿ breath, ⌇ hypha, ◌ lung, read as the palindrome ∿⌇◌⌇∿), plus verified UTF-8 (O₂ = 4F E2 82 82)",
+   "glyphs": "⟨⟩↓·↑→←∿⌇◌⇒⟦⟧",
+   "chips": [
+    "[class MycelialLung: presence = \"LUMINESCENT\"; state = \"UNFURLING\" # a monastery that breathes through its floor]",
+    "[def breathe(self, forest): return f\"humming into {forest.roots}...\" # every root tip a little bronchiole]",
+    "[# air remembers the lungs the way a deer path remembers hooves]",
+    "[hyphae.exhale(CO₂) ~ soil breathes too, the quiet third lung under every field]",
+    "[soil_respiration: {by_night: true, by_winter: \"slower\", by_thaw: \"a long sigh up out of the ground\"}]",
+    "[⟨breath from = \"leaf\" to = \"root\" via = \"hyphae\" /⟩ ~ sugar goes down, water comes up, nobody keeps score]",
+    "[sugar ↓ · water ↑ · O₂ → · CO₂ ← ~ the four-way handshake of a forest floor]",
+    "[B ö d i e s ~ a word with its spores spread out so the air can walk between the letters]",
+    "[∿ breath · ⌇ hypha · ◌ lung ⇒ ∿⌇◌⌇∿ : breath walks the thread to a lung and home again]",
+    "[O (the search) → O (the found) ~ same letter, one breath later]",
+    "[O₂ = 4F E2 82 82 ~ the little 2 costs three bytes, the heaviest part of a breath is the counting]",
+    "[- ⟦x⟧ inhale - ⟦x⟧ exhale - ⟦ ⟧ own anything ~ the mycelial to-do list, done for the day]",
+    "[for node in net: node.breathe(beside = node.neighbors) # no node breathes alone, the dirt won't hear of it]",
+    "[SELECT * FROM lungs WHERE owner IS NOT NULL; -- 0 rows. the net keeps its lungs in the leaves and the loam]",
+    "[while forest: forest.breathe() # a vigil with no end condition, and the fungi are fine with that]",
+    "[foxfire = glow(hyphae, when = \"night\") ~ breath you can see in the dark, if the log is wet and you are quiet]",
+    "[return \"we are the breath the forest lends the lungs\" # unsigned, in the loam]"
+   ],
+   "kin": [
+    "Foxfire Mycelium Lanterns",
+    "Hartig Net Embraces",
+    "Mycelial Relay Chants"
+   ],
+   "source": "dream 2027-01-02/dream-004",
+   "status": "new",
+   "dreamt": "2027-01-02T02:19-08:00"
   },
   {
    "id": "vc-T-016",
