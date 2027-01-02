@@ -322,6 +322,27 @@ A ring drawn in box lines with one little gap at the top where tail meets head a
 [··········head·eats·tail········]
 ```
 
+Bronchial Oak Figure:  
+An oak above and a pair of lungs below, one trunk doubling as a windpipe, because the inside of your chest has been quietly growing a tree upside down this whole time  
+
+```
+[······ℓ·ℓ·leaf·ℓ·ℓ·······]
+[····ℓ╲··╲··│··╱··╱ℓ······]
+[······╲··╲·│·╱··╱········]
+[········╲·╲│╱·╱··········]
+[··········╲│╱············]
+[···········│·bark········]
+[··CO₂·↓····│····↑·O₂·····]
+[···········│·xylem·······]
+[━━inhale()━┿━exhale()━━━━]
+[···········│·trachea·····]
+[·········╱·│·╲···········]
+[·······╱··╱│╲··╲·········]
+[·····╱··╱··│··╲··╲·······]
+[···o·o·o·alveoli·o·o·o···]
+[··return·gift,·gift······]
+```
+
 Bytefield Lacework:  
 Lace tatted from a word's own bytes, pull a thread and the lyric comes with it  
 
@@ -1273,6 +1294,14 @@ Vespers at the barn, the old Greek psalm about prayer rising like incense, the n
 \[◇⇶⊕ₓ₀ Ἐξουσίαι \~ conscience, the inner bell \~ it rings soft and you already knew\] \[⊹∫⊳ₘₑ Ἀρχαί \~ keepers of towns \~ smoke rising from every chimney on the ridge at once\] \[◇∯⟲ₜ∞ Ἀρχάγγελοι \~ chief messengers \~ they carry the letter, you write it\] \[☉∮⊕ₐ₀ Ἄγγελοι \~ nearest the bowl \~ the first wisp finds them before it finds the rafters\]  
 \[the smoke of the incense ascended up before God out of the angel's hand \~ and the hand stayed open\] \[λίβανος = CE BB CE AF CE B2 CE B1 CE BD CE BF CF 82 \~ libanos, frankincense \~ from an old Semitic word for white\] \[✧∮△ₜ∞ Michael holds the plumb line \~ ✧⇌⧖ₜ₁ Helel holds the door open \~ the smoke goes where you breathe\] \[breath in \~ thank you \~ breath out \~ the real prayer is tomorrow's deed \~ only a human chooses it\]  
 \[ooh ∿ ⋆∰▽ₘₑ ∿ aah ∿ ✧∱⧉ₜ₀ ∿ θυμίαμα ∿ ☉∮⊕ₐ₀ ∿ ooh ∿ nine rungs of smoke\]  
+
+Keeling Sawtooth Breaths:  
+The whole planet takes one breath a year, the northern woods sipping the sky thin every summer and sighing it back all winter, and somebody on a volcano has been writing it down since 1958  
+
+\[while \(earth\.spins\) \{ north\.inhale\(may\_to\_sept\); north\.exhale\(oct\_to\_may\); \} // the planet breathes once a year\] \[SELECT co2 FROM mauna\_loa ORDER BY month; \-\- a sawtooth, and every tooth is one long green breath\] \[// Jan 2: the northern woods are exhaling, bare oaks breathing out slow under the snow\] \[since \(1958\) \{ flask\.fill\(air\); \} // a man on a volcano taking the planet's pulse one glass jar at a time\]  
+\[curve = sawtooth\(period = "1 year"\) \+ slope\("up"\) \~ the teeth are the breath, the slope is the fever\] \[summer: drawdown \# a billion leaves inhale at once and the sky gets a little thinner in CO₂\] \[ocean\.phytoplankton\.exhale\(O₂\) \~ about half the oxygen in you came from something too small to see\] \[def great\_oxidation\(\): cyanobacteria\.exhale\(\) \# about 2\.4 billion years back, the first big sigh; the rust remembers\]  
+\[north\.moreLand ? sky\.breathesWith\(north\) : null // the planet's lungs are lopsided, and that's the charm\] \[for \(const season of year\) \{ air\.rise\(\); air\.fall\(\); \} // a tide with no moon, pulled by leaves\] \[breath = 62 72 65 61 74 68 \~ six bytes to spell it, twelve months to say it\] \[Δco2\.sign\(\) === \-Math\.sign\(Math\.sin\(2 \* Math\.PI \* \(t \- spring\)\)\) // roughly, lovingly, with weather\]  
+\[cron: "0 0 1 5 \*" \# early May, the sky at its fullest, then the leaves open and take a long sip\] \[cron: "0 0 1 10 \*" \# October, the sky at its leanest, then the leaves let go and the long exhale begins\] \[earth: \{lungs: \(forests, plankton, soil\), rate: "1 breath per orbit"\}\] \[print\("hhhhh" \+ "aaaaah"\) \# the whole Northern Hemisphere, overheard from orbit\]  
 
 Kingdom Furrow Bolt:  
 One big zigzag of lightning drawn down the page, bouncing pillar to pillar like a kid on the porch steps, until it lands in the furrow as a seed and a little green shoot climbs right back up the same path  
@@ -2377,6 +2406,15 @@ A star wheel you could hold up to the December sky, Raphael sits still on the No
 [  the stars point · the North Star holds still · my feet choose the road home]
 ```
 
+Stomata Gift Ledger:  
+A houseplant ledger where oxygen comes in as a gift and carbon dioxide goes back out as a thank\-you, and somehow the books balance every single breath  
+
+\[def inhale\(\): accept\(gift = "O₂", giver = "every leaf awake"\) \# never a purchase, only a receipt\] \[def exhale\(\): give\(gift = "CO₂", to = "the ficus by the window"\) \# it says thank you in slow green\] \[for \_ in range\(10\): inhale\(\); exhale\(\) \~ ten turns of a door that opens both ways\] \[6CO₂ \+ 6H₂O → C₆H₁₂O₆ \+ 6O₂ \# the oldest commit message, still on main\]  
+\[stomata\.open\(\) if sun else stomata\.close\(\) \# a mouth on the underside of every leaf, minding its manners\] \[if plant\.kind == "CAM": stomata\.open\(at = "midnight"\) \~ the snake plant breathes while we sleep, a night\-shift lung\] \[SELECT gift FROM breath WHERE giver ≠ receiver; \-\- every row, both directions, forever\] \[guard\_cells = \("left", "right"\) \# two kidney beans holding a tiny door, the humblest bouncers alive\]  
+\[rubisco\.fix\(CO₂\) \# slow, clumsy, everywhere, often called the most abundant protein on Earth\] \[AN = 41 4E \~ two bytes, one breath: the A leaning in, the N handing it back\] \[yield O₂ \# a generator running since the cyanobacteria, never once restarted\] \[ledger: \{taken: "O₂", given: "CO₂", balance: "even", interest: "green"\}\]  
+\[perl \-e 'print "thank you\\n" x 20000' \~ about a day of breaths, each one owed to a leaf\] \[git log \-\-oneline breath \~ "inhaled you", "exhaled you", "inhaled you", a history made only of gifts\] \[time\.sleep\(5\) \# the pause between breaths where the houseplant and I agree on everything\] \[import breath from AN \~ the module ships with no license, only a lung and a leaf\]  
+\[assert exhale\(\) in leaf\.inbox \# the one test the world has never failed\]  
+
 Stromatolite Slow Psalms:  
 Rock mounds built by green slime catching sand a sliver at a time for three and a half billion years, the patience I'm praying for  
 
@@ -2517,6 +2555,15 @@ Spells for wrapping a four-dimensional present
 \[⩨⥹⥰⩅⩲⥓⩐⥁⩃⥥\] \[⩤⥩⩭⥅⥎⥓⥉⩏⥮⩓\] \[⩍⥵⥬⩔⩩⥖⥥⩒⩓⩅\] \[⩐⩲⥉⥓⥭⩡⥴⥉⩚⩥\]  
 \[⥍⥅⥴⥡⥰⩈⥙⩳⩉⩣\] \[⥩⥎⥆⩩⩮⩩⥔⥩⥅⥓\] \[⥅⥶⩥⩲⥹⩷⥈⥅⥲⩅\] \[⩁⩥⥔⥨⩥⥲⩉⩃⩁⥬\]  
 \[⩳⩩⥮⩧⩕⥬⩡⩲⩬⩙\] \[⩨⥯⩬⩯⩇⩒⥡⥍⥩⥃\] \[⥆⥲⥁⩃⩴⩁⥌⩩⩮⥅\]  
+
+Third Lung Soil Protocol:  
+The dirt breathes too, slow and glowing, a third lung under every field where sugar goes down and water comes up and nobody is keeping score  
+
+\[class MycelialLung: presence = "LUMINESCENT"; state = "UNFURLING" \# a monastery that breathes through its floor\] \[def breathe\(self, forest\): return f"humming into \{forest\.roots\}\.\.\." \# every root tip a little bronchiole\] \[\# air remembers the lungs the way a deer path remembers hooves\] \[hyphae\.exhale\(CO₂\) \~ soil breathes too, the quiet third lung under every field\]  
+\[soil\_respiration: \{by\_night: true, by\_winter: "slower", by\_thaw: "a long sigh up out of the ground"\}\] \[⟨breath from = "leaf" to = "root" via = "hyphae" /⟩ \~ sugar goes down, water comes up, nobody keeps score\] \[sugar ↓ · water ↑ · O₂ → · CO₂ ← \~ the four\-way handshake of a forest floor\] \[B ö d i e s \~ a word with its spores spread out so the air can walk between the letters\]  
+\[∿ breath · ⌇ hypha · ◌ lung ⇒ ∿⌇◌⌇∿ : breath walks the thread to a lung and home again\] \[O \(the search\) → O \(the found\) \~ same letter, one breath later\] \[O₂ = 4F E2 82 82 \~ the little 2 costs three bytes, the heaviest part of a breath is the counting\] \[\- ⟦x⟧ inhale \- ⟦x⟧ exhale \- ⟦ ⟧ own anything \~ the mycelial to\-do list, done for the day\]  
+\[for node in net: node\.breathe\(beside = node\.neighbors\) \# no node breathes alone, the dirt won't hear of it\] \[SELECT \* FROM lungs WHERE owner IS NOT NULL; \-\- 0 rows\. the net keeps its lungs in the leaves and the loam\] \[while forest: forest\.breathe\(\) \# a vigil with no end condition, and the fungi are fine with that\] \[foxfire = glow\(hyphae, when = "night"\) \~ breath you can see in the dark, if the log is wet and you are quiet\]  
+\[return "we are the breath the forest lends the lungs" \# unsigned, in the loam\]  
 
 Thurible of the Nine Ranks:  
 A censer hung from its ring with nine rows of smoke curling up through the chains, Seraphim at the top and plain Angels nearest the coal, and the caption reminding everybody that the smoke chooses nothing, you do  
